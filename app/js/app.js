@@ -229,7 +229,7 @@
     else if(t.dataset.turn)turn(Number(t.dataset.turn));
     else if(t.matches('a[href]')&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&!t.hasAttribute('download')&&t.target!=='_blank'){
       const url=new URL(t.href,location.origin);if(url.origin!==location.origin)return;
-      e.preventDefault();if(t.hasAttribute('data-install-nav')&&installPrompt&&!standalone())install();else go(url.pathname+url.search);
+      e.preventDefault();go(url.pathname+url.search);
     }
   });
   document.addEventListener('submit',e=>{if(e.target.id==='login-form'){e.preventDefault();email=document.querySelector('#email').value.trim();store.set('email',email);route();}});
