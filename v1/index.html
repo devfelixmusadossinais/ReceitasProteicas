@@ -658,9 +658,8 @@ document.documentElement.classList.add('js');
 
   /* carrossel automático */
   var imgs=[['/pag_morango_lima_mini.webp',780,1104],['/pag_cafe_aveia_mini.webp',780,1104],['/pag_milkshake_banana_mini.webp',780,1104],['/pag_espinafres_kiwi_mini.webp',780,1104],['/pag_manga_vegetal_pt_mini.webp',780,1104]];
-  for(var i=1;i<=8;i++)imgs.push(['/v1/img/rec-'+i+'.webp',640,855]);
   var car=document.getElementById('car'),html=imgs.map(function(a){return '<figure><img src="'+a[0]+'" width="'+a[1]+'" height="'+a[2]+'" loading="lazy" alt="Página de uma receita"></figure>'}).join('');
-  car.innerHTML=html+html;
+  car.innerHTML=html+html+html+html;
   var still=false,slow=matchMedia('(prefers-reduced-motion: reduce)').matches,pause=true,last=0,idle,pos=2;
   function half(){return car.scrollWidth/2}
   function tick(ts){
