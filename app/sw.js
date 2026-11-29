@@ -1,5 +1,5 @@
 const BASE='/app';
-const VERSION='batidas-v3';
+const VERSION='batidas-v4';
 const SHELL=VERSION+'-app', PAGES=VERSION+'-pages';
 const APP=['/','/index.html','/css/app.css','/js/config.js','/js/app.js','/manifest.webmanifest','/data/library.json','/data/search-index.json','/data/sumarios.json','/files/assets/icon-192.png','/files/assets/icon-512.png','/files/assets/vitrine-cozinha-perfeita.webp'].map(p=>BASE+p);
 const INDEX=BASE+'/index.html';
