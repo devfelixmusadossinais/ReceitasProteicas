@@ -255,6 +255,86 @@ footer a{color:#e9d5ff}
 .final .fimg img{width:100%;aspect-ratio:1;object-fit:cover}
 #toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);z-index:60;background:#1e1b4b;color:#fff;font-size:13px;font-weight:600;border-radius:14px;padding:12px 18px;max-width:calc(100% - 32px);box-shadow:0 14px 30px -10px #000a;opacity:0;pointer-events:none;transition:opacity .25s var(--ease),transform .3s var(--ease)}
 #toast.on{opacity:1;transform:translate(-50%,0)}
+/* ===== AJUSTES v1c ===== */
+.dlist{padding:0;margin:20px 0 0}
+.sec{padding:34px 0}
+.hero{padding:24px 0 32px}
+@media (min-width:700px){.sec{padding:50px 0}}
+.orn{margin:8px auto 10px}
+.rule{margin-top:10px}
+.lead{margin-top:8px}
+.cta-wrap{margin-top:20px}
+
+/* movimento mais fluido: entrada suave e "expandir" ao tocar */
+.js .rv{opacity:0;transform:translateY(28px) scale(.95)}
+.js .rv.in{opacity:1;transform:none;transition:opacity .8s var(--ease),transform .95s var(--ease)}
+.ben,.cat,.fc,.bcard,.steps li,.chain li,.dlist li,.sheet,.plan,.car figure,.gcard,.cm figure{transition:transform .38s cubic-bezier(.34,1.45,.64,1),box-shadow .3s var(--ease);-webkit-tap-highlight-color:transparent;will-change:transform}
+.ben:active,.cat:active,.fc:active,.bcard:active,.steps li:active,.chain li:active,.dlist li:active,.sheet:active,.car figure:active,.cm figure:active{transform:scale(1.06) translateY(-4px);box-shadow:0 22px 34px -14px #7c3aed80;z-index:3;position:relative}
+.plan:active,.gcard:active{transform:scale(1.02)}
+@media (hover:hover) and (pointer:fine){
+  .ben:hover,.cat:hover,.fc:hover,.bcard:hover,.steps li:hover,.chain li:hover,.dlist li:hover,.sheet:hover,.car figure:hover,.cm figure:hover{transform:scale(1.045) translateY(-4px);box-shadow:0 24px 36px -16px #7c3aed80;z-index:3;position:relative}
+}
+.chain li{border-radius:0}
+
+/* faixa e carrossel nunca ficam parados (so mais devagar em "reduzir movimento") */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:smooth}
+  .strip .track{animation:marq 70s linear infinite}
+  .cta{animation:pulseS 3.2s ease-in-out infinite}
+  .js .rv{transform:translateY(12px)}
+  .js .rv.in{transition:opacity .6s ease,transform .6s ease}
+  .up{animation:pop .35s var(--ease)}
+}
+@keyframes pulseS{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+
+/* app: 3 telemoveis + resumo menor */
+.appbox{display:block;text-align:center;padding:22px 16px 20px;margin-top:6px}
+.phones3{display:flex;justify-content:center;align-items:flex-end;margin:0 auto 20px;max-width:360px}
+.mk{flex:0 0 33%;border-radius:20px;background:#0f172a;padding:4px;box-shadow:0 2px 0 #ffffff1a inset,0 20px 28px -14px #0f172ab3}
+.mk img{border-radius:16px;width:100%}
+.mk.l{transform:translateX(13%) rotate(-5deg) scale(.9)}
+.mk.c{flex-basis:38%;position:relative;z-index:2}
+.mk.r{transform:translateX(-13%) rotate(5deg) scale(.9)}
+.abody h3{font-size:clamp(17px,4.6vw,20px);text-align:center}
+.abody p{font-size:12.5px;text-align:center;margin-top:6px}
+.abody .chips{justify-content:center}
+.abody .chips span{font-size:11px;padding:5px 10px}
+.abody p.dev{font-size:11.5px;color:#6b7280;margin-top:10px}
+
+/* plano premium com titulos dos bonus */
+.plan li>div{flex:1}
+.plan .bl{padding-left:14px;margin-top:6px}
+.plan .bl span{font-size:12px}
+
+/* comentarios */
+.cm{display:grid;gap:10px;margin-top:20px;text-align:left}
+.cm figure{background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px 12px;box-shadow:0 14px 22px -18px #be185d99;margin:0;overflow:hidden}
+.cm img{width:100%;height:auto}
+@media (min-width:700px){.cm{grid-template-columns:1fr 1fr}}
+
+/* ultima chamada: foto inteira, sem cortar */
+.final .fimg{width:100%;max-width:440px;margin:18px auto 0;border-radius:22px;overflow:hidden;box-shadow:0 24px 40px -18px #000;background:#fff1f7}
+.final .fimg img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+
+/* pop-up compacto, com entrada de "oferta especial" */
+dialog{padding:12px}
+dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn .3s ease}
+@keyframes fadeIn{from{opacity:0}}
+.up{width:min(330px,100%);max-height:calc(100dvh - 24px);overflow:auto;padding:16px 16px 12px;border-radius:22px;animation:popIn .55s cubic-bezier(.34,1.45,.64,1)}
+@keyframes popIn{0%{opacity:0;transform:translateY(46px) scale(.86)}100%{opacity:1;transform:none}}
+.up .spec{display:inline-block;background:linear-gradient(90deg,#fde68a,#f59e0b);color:#451a03;font-size:10.5px;font-weight:800;letter-spacing:.06em;border-radius:99px;padding:4px 12px;animation:glow 2.2s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 #f59e0b66}50%{box-shadow:0 0 0 7px #f59e0b00}}
+.up h3{font-size:17px;margin-top:8px;padding:0 6px}
+.up .pimg{margin:10px auto 0;width:78%;max-height:none;aspect-ratio:auto;border-radius:14px;background:none}
+.up .pimg img{width:100%;height:auto;max-height:104px;object-fit:contain}
+.up ul{margin-top:10px;gap:5px}
+.up li{font-size:12.5px}
+.up .pb{margin-top:10px;padding:8px}
+.up .pb b{font-size:34px}
+.up .pb small,.up .pb em{font-size:11px}
+.up .cta{margin-top:10px;font-size:12.5px;padding:13px 10px}
+.up .no{margin-top:8px;font-size:12px}
+.up .x{width:30px;height:30px;font-size:18px}
 
 </style>
 </head>
@@ -281,11 +361,11 @@ footer a{color:#e9d5ff}
         <li>App no telemóvel, com pesquisa por ingrediente e PDF</li>
       </ul>
       <a class="cta" href="#planos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1.6 1.6 0 0 0 1.6 1.3h8.1a1.6 1.6 0 0 0 1.6-1.2L21 8H6"/></svg>Quero os meus 200 batidos</a>
-      <p class="micro">Acesso imediato por email · Pagamento único · Garantia de 15 dias</p>
+      
     </div>
 
     <div class="flash">
-      <div class="fc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></i><b>Acesso imediato</b><small>Recebe já no seu email</small></div>
+      <div class="fc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></i><b>Acesso imediato</b><small>No telemóvel e no email, na hora da compra</small></div>
       <div class="fc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L15.5 10"/></svg></i><b>Compra 100% segura</b><small>Pagamento protegido pela Hotmart</small></div>
       <div class="fc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 14l-1.5 7 5-2.5 5 2.5-1.5-7"/></svg></i><b>15 dias de garantia</b><small>100% do dinheiro de volta</small></div>
     </div>
@@ -350,18 +430,19 @@ footer a{color:#e9d5ff}
 
 <section class="sec white">
   <div class="wrap center">
+    <span class="eyebrow">Como é organizado · passo a passo</span>
     <div class="orn"><svg viewBox="0 0 24 24"><use href="#orn"/></svg></div>
     <h2 class="t">200 receitas. 1 página cada. <em>Zero adivinhação.</em></h2><span class="rule"></span>
     <p class="lead">Cada batido vem completo, do primeiro ingrediente à garrafa.</p>
     <div class="inside">
       <div class="sheet rv"><img src="/pag_morango_lima.webp" width="1054" height="1492" loading="lazy" alt="Página de uma receita com foto, tempo, proteína, calorias, ingredientes e 6 passos"></div>
       <ul class="chain rv">
-        <li>Foto do batido pronto</li>
-        <li>Tempo e porções</li>
-        <li>Proteína e calorias</li>
-        <li>Ingredientes com medidas</li>
-        <li>6 passos com foto</li>
-        <li>Dica prática</li>
+        <li class="rv">Foto do batido pronto</li>
+        <li class="rv">Tempo e porções</li>
+        <li class="rv">Proteína e calorias</li>
+        <li class="rv">Ingredientes com medidas</li>
+        <li class="rv">6 passos com foto</li>
+        <li class="rv">Dica prática</li>
       </ul>
     </div>
   </div>
@@ -370,12 +451,16 @@ footer a{color:#e9d5ff}
 <section class="sec rose">
   <div class="wrap">
     <div class="appbox rv">
-      <div class="mock"><img src="/v1/img/app-lista.webp" width="780" height="1688" loading="lazy" alt="Lista das 200 receitas com foto, por capítulo, no telemóvel"></div>
+      <div class="phones3">
+        <div class="mk l"><img src="/v1/img/app-inicio.webp" width="780" height="1688" loading="lazy" alt="Ecrã inicial da área de membros"></div>
+        <div class="mk c"><img src="/v1/img/app-lista.webp" width="780" height="1688" loading="lazy" alt="Lista das 200 receitas com foto, por capítulo"></div>
+        <div class="mk r"><img src="/v1/img/app-leitor.webp" width="780" height="1688" loading="lazy" alt="Receita aberta no leitor do telemóvel"></div>
+      </div>
       <div class="abody">
         <h3>As 200 receitas no seu telemóvel, a um toque</h3>
-        <p>Instale a área de membros no ecrã inicial, sem loja de aplicações. Veja as receitas por capítulo, com foto, pesquise por nome ou ingrediente e retome onde parou. O livro inteiro também em PDF.</p>
+        <p>Instale a área de membros no ecrã inicial, sem loja de aplicações. Veja as receitas por capítulo, com foto, pesquise por ingrediente e retome onde parou. O livro inteiro também em PDF.</p>
         <div class="chips"><span>Organizado por receita</span><span>Pesquisa por ingrediente</span><span>PDF para descarregar</span><span>Instala no telemóvel</span></div>
-        <p style="font-size:12.5px;color:#6b7280;margin-top:12px">Aceda no telemóvel, no tablet ou no computador.</p>
+        <p class="dev">Aceda no telemóvel, no tablet ou no computador.</p>
       </div>
     </div>
   </div>
@@ -434,9 +519,8 @@ footer a{color:#e9d5ff}
       <p class="was">Era <s>€85,50</s></p>
       <div class="big">€19,90</div>
       <ul>
-        <li>200 batidos proteicos em 8 categorias</li>
-        <li>App no telemóvel + PDF para descarregar</li>
-        <li>5 bónus exclusivos (valem €38,50)</li>
+        <li><div>200 batidos em 8 categorias + 5 bónus exclusivos<div class="bl"><span>Lista de Compras Inteligente de 7 Dias</span><span>Guia com 30 Substituições de Ingredientes</span><span>20 Lanches Proteicos Práticos de Pré e Pós-Treino</span><span>Planeador Semanal para Imprimir</span><span>20 Batidos Express de 3 Ingredientes</span></div></div></li>
+        <li>No telemóvel ou em PDF para descarregar</li>
         <li>Acesso vitalício + atualizações grátis</li>
         <li>Pagamento único, sem mensalidades</li>
       </ul>
@@ -464,12 +548,18 @@ footer a{color:#e9d5ff}
 <section class="sec rose">
   <div class="wrap center">
     <div class="orn"><svg viewBox="0 0 24 24"><use href="#orn"/></svg></div>
-    <h2 class="t">Comentários sobre <em>materiais digitais</em></h2><span class="rule"></span>
-    <p class="lead">Mensagens partilhadas por quem já recebeu materiais em formato digital.</p>
-    <div class="chat">
-      <div class="slot">[PROVA REAL AQUI: print 1]</div>
-      <div class="slot">[PROVA REAL AQUI: print 2]</div>
-      <div class="slot">[PROVA REAL AQUI: print 3]</div>
+    <h2 class="t">Comentários de quem já recebeu <em>os nossos materiais</em></h2><span class="rule"></span>
+    <div class="cm">
+      <figure class="rv"><img src="/v1/img/c1.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
+      <figure class="rv"><img src="/v1/img/c2.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
+      <figure class="rv"><img src="/v1/img/c3.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
+      <figure class="rv"><img src="/v1/img/c4.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
+      <figure class="rv"><img src="/v1/img/c5.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
+      <figure class="rv"><img src="/v1/img/c6.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
+      <figure class="rv"><img src="/v1/img/c7.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
+      <figure class="rv"><img src="/v1/img/c8.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
+      <figure class="rv"><img src="/v1/img/c9.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
+      <figure class="rv"><img src="/v1/img/c10.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
     </div>
   </div>
 </section>
@@ -508,7 +598,7 @@ footer a{color:#e9d5ff}
     <p>200 batidos por €9,90 ou mais um dia abaixo da sua meta de proteína.</p>
     <div class="fimg"><img src="/v1/img/premium.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='/banner_hero_200.webp'"></div>
     <div class="cta-wrap"><a class="cta" href="#planos">Quero garantir o meu plano agora</a></div>
-    <p class="micro">Acesso imediato por email · Pagamento único · Garantia de 15 dias</p>
+    
   </div>
 </section>
 
@@ -523,19 +613,17 @@ footer a{color:#e9d5ff}
 <dialog id="up">
   <div class="up">
     <button type="button" class="x" id="upx" aria-label="Fechar">×</button>
+    <span class="spec">🎁 Oferta especial desbloqueada</span>
     <h3>ESPERA! Leve o Premium por €14,90.</h3>
-    <p class="ap">Por só mais €5, leva tudo o que está no Premium.</p>
     <div class="pimg"><img src="/v1/img/premium.webp" alt="" onerror="this.onerror=null;this.src='/banner_hero_200.webp'"></div>
     <ul>
       <li>Os 200 batidos, o app e o PDF</li>
       <li>+ 5 bónus que valem €38,50</li>
       <li>+ 40 receitas extra: lanches e batidos express</li>
-      <li>+ Lista de compras, substituições e planeador</li>
     </ul>
     <div class="pb"><small>Era <s>€19,90</s> · hoje por</small><b>€14,90</b><em>Só mais €5 do que o Básico</em></div>
     <a class="cta" href="#planos" data-todo="upsell">Quero o Premium por €14,90</a>
     <a class="no" href="https://pay.hotmart.com/L108715526S">Não, quero só o Básico de €9,90</a>
-    <p class="micro">Oferta válida só nesta janela · Garantia de 15 dias</p>
   </div>
 </dialog>
 <div id="toast" role="status"></div>
@@ -563,10 +651,10 @@ document.documentElement.classList.add('js');
   for(var i=1;i<=8;i++)imgs.push(['/v1/img/rec-'+i+'.webp',640,855]);
   var car=document.getElementById('car'),html=imgs.map(function(a){return '<figure><img src="'+a[0]+'" width="'+a[1]+'" height="'+a[2]+'" loading="lazy" alt="Página de uma receita"></figure>'}).join('');
   car.innerHTML=html+html;
-  var still=matchMedia('(prefers-reduced-motion: reduce)').matches,pause=true,last=0,idle,pos=2;
+  var still=false,slow=matchMedia('(prefers-reduced-motion: reduce)').matches,pause=true,last=0,idle,pos=2;
   function half(){return car.scrollWidth/2}
   function tick(ts){
-    if(!pause&&!still){var dt=ts-last;if(dt>0&&dt<80){pos+=dt*0.04;if(pos>=half())pos-=half();car.scrollLeft=pos;}}
+    if(!pause&&!still){var dt=ts-last;if(dt>0&&dt<80){pos+=dt*(slow?0.022:0.04);if(pos>=half())pos-=half();car.scrollLeft=pos;}}
     last=ts;requestAnimationFrame(tick);
   }
   var stop=function(){pause=true;clearTimeout(idle);idle=setTimeout(function(){pos=car.scrollLeft;pause=!seen},2600)};
@@ -578,6 +666,7 @@ document.documentElement.classList.add('js');
   /* pop-up de upsell + avisos de link em falta */
   var up=document.getElementById('up'),toast=document.getElementById('toast'),tt;
   function say(msg){toast.textContent=msg;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},3600)}
+  document.addEventListener('touchstart',function(){},{passive:true});
   document.getElementById('openUp').addEventListener('click',function(){up.showModal()});
   document.getElementById('upx').addEventListener('click',function(){up.close()});
   up.addEventListener('click',function(e){if(e.target===up)up.close()});
@@ -586,7 +675,7 @@ document.documentElement.classList.add('js');
   /* entrada */
   var els=[].slice.call(document.querySelectorAll('.rv'));
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-  var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.style.transitionDelay=Math.min(n++,6)*45+'ms';t.classList.add('in');io.unobserve(t);setTimeout(function(){t.style.transitionDelay=''},900);});},{rootMargin:'0px 0px -6% 0px',threshold:.06});
+  var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.style.transitionDelay=Math.min(n++,6)*45+'ms';t.classList.add('in');io.unobserve(t);setTimeout(function(){t.classList.remove('rv','in');t.style.transitionDelay=''},1300);});},{rootMargin:'0px 0px -6% 0px',threshold:.06});
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
