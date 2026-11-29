@@ -380,7 +380,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
         <li>Medidas exatas e 6 passos com foto</li>
         <li>App no telemóvel, com pesquisa por ingrediente e PDF</li>
       </ul>
-      <a class="cta" href="#planos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1.6 1.6 0 0 0 1.6 1.3h8.1a1.6 1.6 0 0 0 1.6-1.2L21 8H6"/></svg>Quero os meus 200 batidos</a>
+      <a class="cta" href="#planos" data-openup><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1.6 1.6 0 0 0 1.6 1.3h8.1a1.6 1.6 0 0 0 1.6-1.2L21 8H6"/></svg>Quero os meus 200 batidos</a>
       
     </div>
 
@@ -545,7 +545,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
         <li>Acesso vitalício + atualizações grátis</li>
         <li>Pagamento único, sem mensalidades</li>
       </ul>
-      <a class="cta" href="#planos" data-todo="premium">Eu quero o Premium</a>
+      <a class="cta" href="https://pay.hotmart.com/I108721848N?off=jc5ylz2h&checkoutMode=10">Eu quero o Premium</a>
       <div class="pseals"><span>🔒 Acesso imediato</span><span>🛡️ Compra segura</span><span>♾️ Garantia de 15 dias</span></div>
     </div>
 
@@ -689,6 +689,7 @@ document.documentElement.classList.add('js');
   function say(msg){toast.textContent=msg;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},3600)}
   document.addEventListener('touchstart',function(){},{passive:true});
   document.getElementById('openUp').addEventListener('click',function(){up.showModal()});
+  document.addEventListener('click',function(e){var a=e.target.closest('[data-openup]');if(!a)return;e.preventDefault();up.showModal()});
   document.getElementById('upx').addEventListener('click',function(){up.close()});
   up.addEventListener('click',function(e){if(e.target===up)up.close()});
   document.addEventListener('click',function(e){var a=e.target.closest('[data-todo]');if(!a)return;e.preventDefault();say('Link de checkout do Premium ainda não configurado (página de teste).')});

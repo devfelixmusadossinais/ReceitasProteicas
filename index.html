@@ -29,6 +29,10 @@
 <!--TRACK-END-->
 <!--TRACK-END-->
 <!--TRACK-END-->
+<!--TRACK-END-->
+<!--TRACK-END-->
+  
+  
   
   
   <!--V1X-START-->
@@ -87,7 +91,7 @@
   var tries=0,iv=setInterval(function(){var el=document.getElementById('ate');if(el){el.textContent=limite();clearInterval(iv)}else if(++tries>60)clearInterval(iv)},250);
   function toast(){var x=document.createElement('div');x.textContent='Link do Premium ainda não configurado.';x.style.cssText='position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:2147483600;background:#1e1b4b;color:#fff;font:600 13px system-ui;border-radius:14px;padding:12px 18px;max-width:calc(100% - 32px)';document.body.appendChild(x);setTimeout(function(){x.remove()},3400)}
   document.addEventListener('click',function(e){
-    var b=e.target.closest&&e.target.closest('#openUp');
+    var b=e.target.closest&&e.target.closest('#openUp,[data-openup]');
     if(b){e.preventDefault();window.__openUp&&window.__openUp();return}
     var p=e.target.closest&&e.target.closest('[data-todo="premium"]');
     if(p){e.preventDefault();if(window.PREMIUM_URL)location.href=window.PREMIUM_URL;else toast()}
@@ -95,7 +99,7 @@
 })();
 </script>
 <!--V1X-END-->
-  <script>window.PREMIUM_URL="";</script>
+  <script>window.PREMIUM_URL="https://pay.hotmart.com/I108721848N?off=jc5ylz2h&checkoutMode=10";</script>
   <script defer src="./assets/index-planos.js"></script>
   <link rel="stylesheet" href="./assets/index-B79RELa9.css">
 </head>
