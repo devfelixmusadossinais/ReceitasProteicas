@@ -335,6 +335,15 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
 .up .cta{margin-top:10px;font-size:12.5px;padding:13px 10px}
 .up .no{margin-top:8px;font-size:12px}
 .up .x{width:30px;height:30px;font-size:18px}
+/* ===== AJUSTES v1d ===== */
+.dorimg{aspect-ratio:auto;background:none}
+.dorimg img{position:static;width:100%;height:auto;display:block}
+.pkimg{margin:14px auto 0;max-width:340px;border-radius:18px;overflow:hidden;box-shadow:0 18px 30px -18px #be185dcc}
+.pkimg img{width:100%;height:auto;display:block}
+.up .pimg{width:62%;margin:8px auto 0}
+.up .pimg img{max-height:none;width:100%;height:auto;border-radius:12px}
+.final .fimg{max-width:300px;background:none}
+.final .fimg img{border-radius:22px}
 
 </style>
 </head>
@@ -379,7 +388,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
     <span class="eyebrow">Seja sincero</span>
     <div class="orn"><svg viewBox="0 0 24 24"><use href="#orn"/></svg></div>
     <h2 class="t">Quantas vezes por semana fica abaixo da sua meta de proteína?</h2>
-    <div class="dorimg rv"><span class="phd">Imagem da dor (ver prompt)</span><img src="/v1/img/dor.webp" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="dorimg rv"><img src="/v1/img/dor.webp" width="900" height="676" alt="Homem a olhar para o relógio na cozinha, atrasado, com um pote de whey e um shaker vazio na bancada" loading="lazy"></div>
     <ul class="dlist">
       <li class="rv"><b>✕</b>Sai de casa a correr e a proteína fica para depois.</li>
       <li class="rv"><b>✕</b>Bebe o mesmo whey com água há semanas e já enjoou.</li>
@@ -516,6 +525,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
       <span class="badge">★ MAIS ESCOLHIDO</span>
       <h3>Plano Premium</h3>
       <p class="psub">Os 200 batidos + 5 bónus</p>
+      <div class="pkimg"><img src="/v1/img/premium.webp" width="900" height="900" loading="lazy" alt="Livro 200 Batidos Proteicos, telemóvel com as receitas e os 5 bónus"></div>
       <p class="was">Era <s>€85,50</s></p>
       <div class="big">€19,90</div>
       <ul>
@@ -596,7 +606,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
     <span class="eyebrow">Última chamada</span>
     <h2>Amanhã este preço já não existe.</h2>
     <p>200 batidos por €9,90 ou mais um dia abaixo da sua meta de proteína.</p>
-    <div class="fimg"><img src="/v1/img/premium.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='/banner_hero_200.webp'"></div>
+    <div class="fimg"><img src="/v1/img/premium.webp" width="900" height="900" alt="Plano Premium: 200 batidos, telemóvel e 5 bónus" loading="lazy"></div>
     <div class="cta-wrap"><a class="cta" href="#planos">Quero garantir o meu plano agora</a></div>
     
   </div>
@@ -615,7 +625,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
     <button type="button" class="x" id="upx" aria-label="Fechar">×</button>
     <span class="spec">🎁 Oferta especial desbloqueada</span>
     <h3>ESPERA! Leve o Premium por €14,90.</h3>
-    <div class="pimg"><img src="/v1/img/premium.webp" alt="" onerror="this.onerror=null;this.src='/banner_hero_200.webp'"></div>
+    <div class="pimg"><img src="/v1/img/premium.webp" width="900" height="900" alt="Plano Premium: livro, telemóvel e 5 bónus"></div>
     <ul>
       <li>Os 200 batidos, o app e o PDF</li>
       <li>+ 5 bónus que valem €38,50</li>
