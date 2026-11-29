@@ -1,2 +1,9 @@
 [build]
   publish = "."
+
+# App do aluno em /app/: qualquer rota interna (/app/bonus, /app/ler/...) cai no index do app.
+# Arquivos que existem de verdade (css, js, imagens) continuam sendo servidos normalmente.
+[[redirects]]
+  from = "/app/*"
+  to = "/app/index.html"
+  status = 200
