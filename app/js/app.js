@@ -38,6 +38,7 @@
   }
   const getDoc = id => library.find(d => d.id === id);
   function consumeGrants() {
+    if (cfg.liberarExtras) ['cafes', 'air-fryer', 'marmitas'].forEach(v => granted.add(v));
     const url = new URL(location.href), value = url.searchParams.get('liberar');
     if (value !== null) {
       const valid = new Set(['cafes', 'air-fryer', 'marmitas', 'biblioteca']);
@@ -71,12 +72,13 @@
   function home() {
     const hour = new Date().getHours(), greeting = hour < 12 ? 'Bom dia!' : hour < 18 ? 'Boa tarde!' : 'Boa noite!';
     const d = getDoc('batidas'), rec = recentes(), cur = rec[0];
+    const rv = session.get('home-seen') ? '' : ' reveal'; session.set('home-seen');
     const caps = (sumarios.batidas?.secoes || []).length || 8;
-    const continuar = cur ? `<section class="section reveal"><h2 class="sh">Continuar lendo</h2><a class="continue" href="${BASE}/ler/${cur.d.id}?p=${cur.p}"><img class="cv" src="${cur.d.thumbnail}" alt=""><div class="cbody"><span class="eyebrow">CONTINUE DE ONDE PAROU</span><h3>${esc(cur.d.titulo)}</h3><p class="kind">${kindLabel(cur.d)}</p><p class="pg">Página ${cur.p} de ${cur.d.paginas}</p><div class="bar"><i style="--w:${pct(cur.p, cur.d.paginas)}%"></i></div><span class="btn">${icon('book')} Continuar</span></div></a></section>` : '';
-    const principal = `<section class="section reveal"><h2 class="sh">Livro principal</h2><article class="principal"><img class="cv" src="${d.thumbnail}" alt="${esc(d.titulo)}"><div class="pbody"><span class="eyebrow">SEU LIVRO</span><h3>${esc(d.titulo)}</h3><p>${esc(d.subtitulo)}</p><ul class="facts"><li><b>200</b>receitas</li><li><b>${caps}</b>capítulos</li><li><b>${d.paginas}</b>páginas</li></ul>${d.existe ? `<div class="actions"><a class="btn" href="${BASE}/livro/batidas">${icon('book')}Ver as 200 receitas</a><a class="btn ghost" href="${BASE}/ler/batidas?p=1">Abrir PDF inteiro</a></div>` : '<span class="soon">Em breve</span>'}</div></article></section>`;
-    const recentesHtml = rec.length > 1 ? `<section class="section reveal"><div class="section-head"><div><h2 class="sh">Abertos recentemente</h2></div></div><div class="rscroll">${rec.map(r => `<a class="rcard" href="${BASE}/ler/${r.d.id}?p=${r.p}"><div class="rcov"><img src="${r.d.thumbnail}" alt="" loading="lazy" decoding="async"><div class="bar thin"><i style="--w:${pct(r.p, r.d.paginas)}%"></i></div></div><h4>${esc(r.d.titulo)}</h4><small>Pág. ${r.p} de ${r.d.paginas}</small></a>`).join('')}</div></section>` : '';
-    const bonus = `<section class="section reveal"><div class="section-head"><div><h2 class="sh">Seus bônus</h2><p>Presentes que vieram com o seu livro.</p></div><a href="${BASE}/bonus">Ver todos ›</a></div>${grid(library.filter(x => x.tipo === 'bonus'), true)}</section>`;
-    const extras = `<section class="section reveal"><div class="section-head"><div><h2 class="sh">Seus livros extras</h2><p>Comprados à parte. Os ainda não liberados aparecem com cadeado.</p></div></div>${grid(library.filter(x => x.tipo === 'extra'), true)}</section>`;
+    const continuar = cur ? `<section class="section${rv}"><h2 class="sh">Continuar lendo</h2><a class="continue" href="${BASE}/ler/${cur.d.id}?p=${cur.p}"><span class="bk"><img class="cv" src="${cur.d.thumbnail}" alt=""></span><div class="cbody"><span class="eyebrow">CONTINUE DE ONDE PAROU</span><h3>${esc(cur.d.titulo)}</h3><p class="kind">${kindLabel(cur.d)}</p><p class="pg">Página ${cur.p} de ${cur.d.paginas}</p><div class="bar"><i style="--w:${pct(cur.p, cur.d.paginas)}%"></i></div><span class="btn">${icon('book')} Continuar</span></div></a></section>` : '';
+    const principal = `<section class="section${rv}"><h2 class="sh">Livro principal</h2><article class="principal"><span class="bk"><img class="cv" src="${d.thumbnail}" alt="${esc(d.titulo)}"></span><div class="pbody"><span class="eyebrow">SEU LIVRO</span><h3>${esc(d.titulo)}</h3><p>${esc(d.subtitulo)}</p><ul class="facts"><li><b>200</b>receitas</li><li><b>${caps}</b>capítulos</li><li><b>${d.paginas}</b>páginas</li></ul>${d.existe ? `<div class="actions"><a class="btn" href="${BASE}/livro/batidas">${icon('book')}Ver as 200 receitas</a><a class="btn ghost" href="${BASE}/ler/batidas?p=1">Abrir PDF inteiro</a></div>` : '<span class="soon">Em breve</span>'}</div></article></section>`;
+    const recentesHtml = rec.length > 1 ? `<section class="section${rv}"><div class="section-head"><div><h2 class="sh">Abertos recentemente</h2></div></div><div class="rscroll">${rec.map(r => `<a class="rcard" href="${BASE}/ler/${r.d.id}?p=${r.p}"><div class="rcov"><img src="${r.d.thumbnail}" alt="" loading="lazy" decoding="async"><div class="bar thin"><i style="--w:${pct(r.p, r.d.paginas)}%"></i></div></div><h4>${esc(r.d.titulo)}</h4><small>Pág. ${r.p} de ${r.d.paginas}</small></a>`).join('')}</div></section>` : '';
+    const bonus = `<section class="section${rv}"><div class="section-head"><div><h2 class="sh">Seus bônus</h2><p>Presentes que vieram com o seu livro.</p></div><a href="${BASE}/bonus">Ver todos ›</a></div>${grid(library.filter(x => x.tipo === 'bonus'), true)}</section>`;
+    const extras = `<section class="section${rv}"><div class="section-head"><div><h2 class="sh">Seus livros extras</h2><p>Comprados à parte. Os ainda não liberados aparecem com cadeado.</p></div></div>${grid(library.filter(x => x.tipo === 'extra'), true)}</section>`;
     const pack = library.filter(x => x.tipo === 'colecao' && allowed(x));
     shell(`<button class="bell" aria-label="Notificações">${icon('bell')}</button><div class="hello">${greeting}</div><h1>Seus livros</h1><p>${esc(email)}</p><a href="${BASE}/buscar" class="searchbox">${icon('search')}<span style="font-size:12px;padding:13px 0">Buscar receita ou ingrediente...</span></a>`, '', continuar + principal + recentesHtml + promo() + bonus + extras + (pack.length ? `<section class="section"><h2 class="sh">Biblioteca Completa</h2>${grid(pack, true)}</section>` : ''), { home: true });
   }
@@ -91,10 +93,16 @@
     document.querySelector('#counter').textContent = `${terms.length?found.length:all.length} receitas e páginas para explorar nos seus livros.`;
     document.querySelector('#results').innerHTML=found.map(r=>`<a class="result" href="${BASE}/ler/${r.doc}?p=${r.pagina}"><img class="rthumb" src="${thumbUrl(r.doc, r.pagina)}" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>${esc(nice(r.titulo))}</h3><p>${esc(getDoc(r.doc).titulo)} · Página ${r.pagina}</p><p>${esc(r.secao)}</p></div></a>`).join('');
   }
+  const packTag = { 'pack-smoothies':'PELA MANHÃ', 'pack-rap10':'REFEIÇÕES RÁPIDAS', 'pack-lanches-trabalho':'PARA LEVAR', 'pack-proteicas':'ECONOMIA', 'pack-cremes':'MAIS SABOR', 'pack-sopas':'JANTARES', 'pack-sorvetes':'SOBREMESAS', 'pack-sem-gluten':'SEM GLÚTEN', 'pack-congelamento':'ORGANIZAÇÃO', 'pack-anti-inflamatoria':'GUIA ESTRATÉGICO' };
+  const offerImg = f => f ? `${BASE}/files/vitrine/${f}` : '';
   function shop() {
-    const b = cfg.biblioteca, pack = library.filter(x => x.tipo === 'colecao');
+    const b = cfg.biblioteca;
     const mine = library.filter(x => allowed(x) && x.existe), extrasLocked = library.filter(x => x.tipo === 'extra' && !allowed(x));
-    shell('<h1>Loja</h1>', 'Mais livros e conteúdos para a sua rotina.', `<section class="section"><h2 class="sh">Ofertas especiais</h2>${promo()}${b.mostrar ? `<article class="shop-offer big"><span class="badge">-90%</span><h2>${esc(b.titulo)}</h2><p>320 receitas + 2 guias</p><div class="price-row"><div><div class="old">de ${money(b.anterior)}</div><div class="price">${money(b.preco)}</div></div>${granted.has('biblioteca') ? '' : purchase(b)}</div></article>${grid(pack, true)}` : ''}</section>${extrasLocked.length ? `<section class="section"><h2 class="sh">Livros extras</h2>${grid(extrasLocked, true)}</section>` : ''}<section class="section"><h2 class="sh">Outros livros</h2><div class="other-books">${cfg.outros.filter(x => x.mostrar).map(x => `<article class="shop-offer"><h3>${esc(x.titulo)}</h3><p class="price">${money(x.preco)}</p>${purchase(x)}</article>`).join('')}</div></section><section class="section"><h2 class="sh">Já são seus</h2>${grid(mine, true)}</section>`);
+    shell('<h1>Loja</h1>', 'Mais livros e conteúdos para a sua rotina.', `<section class="section"><h2 class="sh">Ofertas especiais</h2>${promo()}${b.mostrar ? `<article class="shop-offer big"><a class="offer-img" href="${BASE}/mais/biblioteca"><img src="${offerImg(b.imagem)}" alt="" loading="lazy" decoding="async"></a><div class="offer-body"><span class="badge">-90%</span><h2>${esc(b.titulo)}</h2><p>320 receitas + 2 guias</p><div class="price-row"><div><div class="old">de ${money(b.anterior)}</div><div class="price">${money(b.preco)}</div></div><a class="more" href="${BASE}/mais/biblioteca">Ver coleção ›</a></div></div></article>` : ''}</section>${extrasLocked.length ? `<section class="section"><h2 class="sh">Livros extras</h2>${grid(extrasLocked, true)}</section>` : ''}<section class="section"><h2 class="sh">Outros livros</h2><div class="other-books">${cfg.outros.filter(x => x.mostrar).map(x => `<article class="shop-offer other">${x.imagem ? `<img src="${offerImg(x.imagem)}" alt="${esc(x.titulo)}" loading="lazy" decoding="async">` : ''}<h3>${esc(x.titulo)}</h3><p class="price">${money(x.preco)}</p>${purchase(x)}</article>`).join('')}</div></section><section class="section"><h2 class="sh">Já são seus</h2>${grid(mine, true)}</section>`);
+  }
+  function libraryPage() {
+    const b = cfg.biblioteca, pack = library.filter(x => x.tipo === 'colecao');
+    shell('<h1>Biblioteca Completa</h1>', '320 receitas + 2 guias', `<a class="btn ghost small" href="${BASE}/loja">‹ Voltar à Loja</a><article class="lib-hero"><img src="${offerImg(b.imagem)}" alt="" decoding="async"><div class="lib-body"><span class="eyebrow">320 RECEITAS + 2 GUIAS</span><h2>${esc(b.titulo)}</h2><p>Para completar a rotina além das batidas: café da manhã, trabalho, lanches, jantares leves, sobremesas e a organização da semana.</p><div class="old">de ${money(b.anterior)}</div><div class="price">${money(b.preco)} <span class="off">90% OFF</span></div>${purchase(b, 'Quero a biblioteca')}<p class="fine">Pagamento único. Use o mesmo e-mail da sua compra: os livros aparecem aqui assim que o pagamento é confirmado.</p></div></article><section class="section"><h2 class="sh">O que vem na coleção</h2><p class="muted" style="margin:-6px 0 14px;font-size:12px">Toque num livro para ver os detalhes.</p><div class="books">${pack.map(d => { const un = allowed(d); return `<button class="book${un ? '' : ' locked'}" type="button" data-locked="${d.id}"><div class="cover"><img src="${d.thumbnail}" alt="${esc(d.titulo)}" loading="lazy" decoding="async">${un ? '' : `<span class="lock">${icon('lock')}</span>`}</div><small class="tag">${packTag[d.id] || ''}</small><h3>${esc(d.titulo)}</h3>${un ? '' : '<small class="hint">Bloqueado</small>'}</button>`; }).join('')}</div></section>`);
   }
   function steps(platform) {
     const data = platform==='iphone' ? [ ['share','Abra no Safari','Use o Safari no iPhone.'],['share','Toque em Compartilhar','Toque no ícone de Compartilhar.'],['plus','Adicionar à Tela de Início','Toque em “Adicionar à Tela de Início”.'],['plus','Confirme','Toque em “Adicionar”. O ícone do app aparece na tela do seu celular.'] ] : [ ['C','Abra no Chrome','Use o Google Chrome. Se você abriu por outro app (WhatsApp, Instagram), copie o link abaixo e cole no Chrome.'],['⋮','Toque nos três pontinhos','Ficam no canto de cima, à direita.'],['plus','Instalar app','Toque em “Instalar app” ou “Adicionar à tela inicial” (o nome muda um pouco de um celular para outro).'],['✓','Confirme','Toque em “Instalar”. O ícone do app aparece na tela do seu celular, junto com os outros apps.'] ];
@@ -114,11 +122,13 @@
     if(path.startsWith('/livro/')) bookPage(decodeURIComponent(path.split('/')[2]));
     else if(path==='/bonus') shell('<h1>Seus bônus</h1>','Materiais exclusivos que vieram com o seu livro.',grid(library.filter(d=>d.tipo==='bonus')));
     else if(path==='/buscar') searchPage();
+    else if(path==='/mais/biblioteca') libraryPage();
     else if(path==='/loja'||path==='/mais'||path.startsWith('/mais/')) shop();
     else if(path==='/instalar') installPage();
     else home();
     window.scrollTo(0,0);
     startPrompts();
+    enhance();
   }
   function bookPage(id) {
     const d = getDoc(id), sm = sumarios[id];
@@ -132,7 +142,7 @@
     const secHtml = secs.map((x, i) => { const c = chapter(x.titulo), unica = secs.length === 1; return `<section class="sec" id="sec-${i}">${unica ? '' : `<div class="sec-head"><div>${c.eyebrow ? `<span class="eyebrow">${esc(c.eyebrow.toUpperCase())}</span>` : ''}<h2>${esc(c.name)}</h2></div><small>${x.itens.length} receitas</small></div>`}<div class="rgrid">${x.itens.map(card).join('')}</div></section>`; }).join('');
     const nav = secs.length > 1 ? `<nav class="chapnav" aria-label="Capítulos">${secs.map((x, i) => `<button type="button" data-jump="sec-${i}">${esc(chapter(x.titulo).name)}</button>`).join('')}</nav>` : '';
     const fixas = (sm.fixas || []).filter(f => !/^cap[íi]tulo/i.test(f.titulo)).slice(0, 3);
-    shell(`<h1>${esc(d.titulo)}</h1>`, isRec ? `${total} receitas · ${d.paginas} páginas` : `${d.paginas} páginas`, `<div class="bsum"><img class="cv" src="${d.thumbnail}" alt=""><div class="bbody"><span class="eyebrow">${kindLabel(d).toUpperCase()}</span>${cont ? `<p class="pg">Você parou na página ${cont.p} de ${d.paginas}</p><div class="bar"><i style="--w:${pct(cont.p, d.paginas)}%"></i></div>` : `<p class="pg">${isRec ? 'Escolha uma receita ou abra o livro inteiro.' : 'Escolha uma página ou abra o livro inteiro.'}</p>`}<div class="actions"><a class="btn" href="${BASE}/ler/${d.id}?p=${cont ? cont.p : 1}">${icon('book')}${cont ? 'Continuar da página ' + cont.p : 'Abrir PDF inteiro'}</a>${cont ? `<a class="btn ghost" href="${BASE}/ler/${d.id}?p=1">Abrir PDF inteiro</a>` : ''}<a class="btn ghost" download="${esc(d.titulo)}.pdf" href="${d.download}">${icon('download')}Baixar PDF (${d.pdf_mb} MB)</a></div></div></div>${fixas.length ? `<div class="fixas">${fixas.map(f => `<a class="chip" href="${BASE}/ler/${d.id}?p=${f.pagina}">${esc(nice(f.titulo))}</a>`).join('')}</div>` : ''}${isRec && total > 12 ? `<label class="searchbox book-filter">${icon('search')}<input id="book-filter" type="search" placeholder="Buscar nesta lista..." autocomplete="off" aria-label="Buscar nesta lista"></label>` : ''}${nav}<p class="counter" id="book-count"></p><div id="book-list">${secHtml}</div><p class="empty-filter" id="book-empty" hidden>Nenhuma receita encontrada.</p>`);
+    shell(`<h1>${esc(d.titulo)}</h1>`, isRec ? `${total} receitas · ${d.paginas} páginas` : `${d.paginas} páginas`, `<div class="bsum"><span class="bk"><img class="cv" src="${d.thumbnail}" alt=""></span><div class="bbody"><span class="eyebrow">${kindLabel(d).toUpperCase()}</span>${cont ? `<p class="pg">Você parou na página ${cont.p} de ${d.paginas}</p><div class="bar"><i style="--w:${pct(cont.p, d.paginas)}%"></i></div>` : `<p class="pg">${isRec ? 'Escolha uma receita ou abra o livro inteiro.' : 'Escolha uma página ou abra o livro inteiro.'}</p>`}<div class="actions"><a class="btn" href="${BASE}/ler/${d.id}?p=${cont ? cont.p : 1}">${icon('book')}${cont ? 'Continuar da página ' + cont.p : 'Abrir PDF inteiro'}</a>${cont ? `<a class="btn ghost" href="${BASE}/ler/${d.id}?p=1">Abrir PDF inteiro</a>` : ''}<a class="btn ghost" download="${esc(d.titulo)}.pdf" href="${d.download}">${icon('download')}Baixar PDF (${d.pdf_mb} MB)</a></div></div></div>${fixas.length ? `<div class="fixas">${fixas.map(f => `<a class="chip" href="${BASE}/ler/${d.id}?p=${f.pagina}">${esc(nice(f.titulo))}</a>`).join('')}</div>` : ''}${isRec && total > 12 ? `<label class="searchbox book-filter">${icon('search')}<input id="book-filter" type="search" placeholder="Buscar nesta lista..." autocomplete="off" aria-label="Buscar nesta lista"></label>` : ''}${nav}<p class="counter" id="book-count"></p><div id="book-list">${secHtml}</div><p class="empty-filter" id="book-empty" hidden>Nenhuma receita encontrada.</p>`);
   }
   function go(path) {
     const run = () => { history.pushState({}, '', (path === BASE || path.startsWith(BASE + '/')) ? path : BASE + path); route(); };
@@ -177,12 +187,14 @@
     if(installPrompt&&!inApp()) {
       const deferred=installPrompt;installPrompt=null;
       try {await deferred.prompt();const choice=await deferred.userChoice;if(choice.outcome==='dismissed')dismissInstall();else overlay.innerHTML='';}catch {installSheet();}
-    } else if(rel()==='/instalar'){const m=document.querySelector('#install-msg');if(m){m.hidden=false;document.querySelector('#install-steps')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});}else installSheet();}
-    else installSheet();
+    } else {
+      const m = document.querySelector('#install-msg');
+      if (m) { m.hidden = false; document.querySelector('#install-steps')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); } else installSheet();
+    }
   }
-  function installSheet() {
-    if(standalone())return;
-    overlay.innerHTML=`<div class="modal-bg"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="install-title"><button class="close" data-dismiss-install aria-label="Fechar">×</button><h2 id="install-title">Instale o app no seu celular</h2>${inApp()?`<p>Abra no Chrome/Safari para instalar</p><button class="btn wide" data-copy>Copiar link</button>`:installPrompt?`<button class="btn wide" data-install>Instalar agora</button>`:ios()?steps('iphone'):`${steps('android')}<button class="btn wide" data-copy>Copiar link</button>`}</section></div>`;
+  function installSheet(platform = ios() ? 'iphone' : 'android') {
+    if (standalone()) return;
+    overlay.innerHTML = `<div class="modal-bg"><section class="modal sheet-install" role="dialog" aria-modal="true" aria-labelledby="install-title"><button class="close" data-dismiss-install aria-label="Fechar">×</button><h2 id="install-title">Instale o app no seu celular</h2><p class="lead">Deixe seus livros a um toque, direto na tela inicial. Não precisa baixar nada na loja de aplicativos.</p>${inApp() ? '<p class="install-msg">Você está dentro de outro app. Abra este link no Chrome (Android) ou no Safari (iPhone) para instalar.</p>' : `<button class="btn wide" data-install>${icon('download')} Instalar agora</button><p class="install-msg" id="install-msg" hidden>Seu navegador não abre a instalação com um toque. Siga os passos abaixo para o seu celular.</p>`}<div class="tabs"><button data-sheet-platform="iphone" class="${platform === 'iphone' ? 'selected' : ''}">iPhone</button><button data-sheet-platform="android" class="${platform === 'android' ? 'selected' : ''}">Android</button></div><div class="steps" id="install-steps">${steps(platform)}</div><div class="linkbox"><small>Link do seu app</small><div class="linkrow"><span>${esc(location.host + BASE + '/')}</span><button class="btn" type="button" data-copy>Copiar</button></div></div></section></div>`;
     overlay.querySelector('.close').focus();
   }
   function scheduleInstall(){clearTimeout(installTimer);if(!standalone()&&!reader&&Date.now()-store.get('install-dismissed',0)>3*86400000&&!session.get('install-shown'))installTimer=setTimeout(()=>{if(!overlay.innerHTML&&!reader&&email&&Date.now()-store.get('install-dismissed',0)>3*86400000){session.set('install-shown');installSheet();}},3000);}
@@ -204,6 +216,7 @@
     else if(t.matches('[data-go-store]')){overlay.innerHTML='';go('/loja');}
     else if(t.matches('[data-close-info]')){overlay.innerHTML='';scheduleInstall();}
     else if(t.dataset.jump){document.getElementById(t.dataset.jump)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
+    else if(t.dataset.sheetPlatform)installSheet(t.dataset.sheetPlatform);
     else if(t.matches('[data-close-offer]')){overlay.innerHTML='';scheduleInstall();}
     else if(t.matches('[data-dismiss-install]'))dismissInstall();
     else if(t.matches('[data-install]'))install();
@@ -226,6 +239,34 @@
     if(!reader||/INPUT|TEXTAREA/.test(e.target.tagName))return;
     if(e.key==='ArrowRight'){e.preventDefault();turn(1);}if(e.key==='ArrowLeft'){e.preventDefault();turn(-1);}
   });
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let io = null, tiltEl = null;
+  function enhance() {
+    if (io) io.disconnect();
+    if (!('IntersectionObserver' in window)) return;
+    const items = [...document.querySelectorAll('.books .book, .rgrid .rc, .rscroll .rcard')];
+    items.forEach(el => el.classList.add('pre'));
+    io = new IntersectionObserver(entries => {
+      let n = 0;
+      entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top || a.boundingClientRect.left - b.boundingClientRect.left).forEach(e => {
+        const el = e.target; el.style.transitionDelay = (calm.matches ? 0 : Math.min(n++, 8) * 45) + 'ms'; el.classList.add('in'); io.unobserve(el);
+        setTimeout(() => { el.classList.remove('pre', 'in'); el.style.transitionDelay = ''; }, 900);
+      });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
+    items.forEach(el => io.observe(el));
+  }
+  function untilt() { if (tiltEl) { tiltEl.style.transform = ''; tiltEl = null; } }
+  document.addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse' || calm.matches) return;
+    const el = e.target.closest ? e.target.closest('.book .cover, .bk, .rc') : null;
+    if (tiltEl && tiltEl !== el) untilt();
+    if (!el) return;
+    tiltEl = el;
+    const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+    el.style.transform = `perspective(820px) rotateX(${(-y * 7).toFixed(2)}deg) rotateY(${(x * 9).toFixed(2)}deg) translateY(-3px)`;
+  }, { passive: true });
+  document.addEventListener('pointerleave', untilt, true);
+  addEventListener('blur', untilt);
   addEventListener('popstate',route);
   consumeGrants();
   Promise.all([BASE+'/data/library.json',BASE+'/data/search-index.json'].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error(url);return r.json();})).concat(fetch(BASE+'/data/sumarios.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(([docs,index,sum])=>{sumarios=sum||{};library=docs.map(fixPaths);search=index;route();}).catch(()=>{app.innerHTML='<main class="empty"><h1>200 Batidas Proteicas</h1><button class="btn" onclick="location.reload()">Entrar</button></main>';});
