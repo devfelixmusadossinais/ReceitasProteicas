@@ -1,0 +1,1402 @@
+[
+  {
+    "doc": "batidas",
+    "pagina": 5,
+    "titulo": "RECEITA 001 · BANANA E CANELA",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 70 g de banana-prata madura\n• 2 g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 6,
+    "titulo": "RECEITA 002 · MAÇÃ CREMOSA",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 100 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 30 g de leite em pó desnatado\n• 90 g de maçã com casca\n• 2 gde canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 7,
+    "titulo": "RECEITA 003 · MAMÃO COM GENGIBRE",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 110 gde mamão formosa\n• 3 gde gengibre ralado"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 8,
+    "titulo": "MORANGO LEVE",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 100 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 30 g de leite em pó desnatado\n• 100 g de morango"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 9,
+    "titulo": "RECEITA 005 · MANGA COM CANELA",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 80 g de manga palmer\n• 2 g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 10,
+    "titulo": "MELÃO GELADO",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 100 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 30 g de leite em pó desnatado\n• 120 g de melão"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 11,
+    "titulo": "RECEITA 007 · GOIABA COM AVEIA",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 90 g de goiaba vermelha\n• 10 g de aveia em flocos finos"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 12,
+    "titulo": "RECEITA 008 · PÊRA E CACAU",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 100 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 30 g de leite em pó desnatado\n• 90 g de pêra\n• 8 g de cacau 100% em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 13,
+    "titulo": "RECEITA 009 · ACEROLA REFRESCANTE",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 80 g de polpa de acerola sem açúcar\n• 50 g de banana-prata madura"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 14,
+    "titulo": "RECEITA 010 · MARACUJÁ CREMOSO",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 100 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 30 g de leite em pó desnatado\n• 60 g de polpa de maracujá sem açúcar\n• 50 g de banana-prata madura"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 15,
+    "titulo": "RECEITA 011 · CAFÉECACAU",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 80 ml de café coado frio\n• 8 g de cacau 100% em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 16,
+    "titulo": "RECEITA 012 · BANANA COM CAFÉ",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 100 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 30 g de leite em pó desnatado\n• 65 g de banana-prata madura\n• 70 ml de café coado frio"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 17,
+    "titulo": "RECEITA 013 · ABACATE E CACAU",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 55 g de abacate\n• 8 g de cacau 100% em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 18,
+    "titulo": "RECEITA 014 · MELANCIA E HORTELÃ",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 140 g de melancia sem sementes\n• 2 g de hortelã fresca"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 19,
+    "titulo": "RECEITA 091 · PÊSSEGO E BAUNILHA",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n50 g de leite em pó desnatado\n• 100 gde pêssego sem caroço\no I ml de essência de baunilha"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 20,
+    "titulo": "RECEITA 092 · AMORA LIMÃO",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "0 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 100 g de amora\n0 5 ml de suco de limão"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 21,
+    "titulo": "RECEITA 093 · ABACAXI CAPM-SANTO",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 50 g de leite em pó desnatado\n0 230 ml de infusão de capim-santo\nfria e coada\n0 100 g de abacaxi sem casca"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 22,
+    "titulo": "RECEITA 094 · MAÇÃVERDE COM HORTELÃ",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "0 230 ml de água gelada\n• 50 g de leite em pó desnatado\n0 100 g de maçã verde sem sementes\n• 1 g de folhas de hortelã"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 23,
+    "titulo": "RECEITA 095 · MARACUJÁCOM GENGIBRE",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "0 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 70 g de polpa de maracujá sem açúcar\n0 | g de gengibre fresco ralado"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 24,
+    "titulo": "RECEITA 096 · MELÃO COM LIMÃO",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n0 130 g de melão sem casca e sementes\n• 5 ml de suco de limão"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 25,
+    "titulo": "RECEITA 097 · AMEIXA FRESCA CANELA",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 5() g de leite em pó desnatado\n• 100 g de ameixa fresca sem caroço\no I g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 26,
+    "titulo": "RECEITA 098 · PERACOM CARDAMOMO",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "0 230 ml de água gelada\n0 50 g de leite em pó desnatado\n0 100 g de pera sem sementes\n0 0,2 g de cardamomo em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 27,
+    "titulo": "MELANCIA COM GENGIBRE",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n0 50 g de leite em pó desnatado\n• 150 g de melancia sem sementes\n• 1 g de gengibre fresco ralado"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 28,
+    "titulo": "RECEITA 100 · ACEROLA COM HORTELÃ",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 100 g de polpa de acerola sem açúcar\n• 1 g de folhas de hortelã"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 29,
+    "titulo": "RECEITA 101 · FRAMBOESA COM IOGURTE",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 100 g de framboesa"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 30,
+    "titulo": "RECEITA 102 · MANGA COM LIMÃO",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n0 50 g de leite em pó desnatado\n0 90 g de manga sem casca e caroço\n0 5 ml de suco de limão"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 31,
+    "titulo": "RECEITA 103 · MAMÃO COM MARACUJÁ",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "• 230 ml de água gelada\n• 50 g de leite em pó desnatado\n• 90 g de mamão sem casca e sementes\n0 50 g de polpa de maracujá sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 32,
+    "titulo": "ABACAXI COM LARANJA",
+    "secao": "CAPíTULO 01 · CUTTING",
+    "ingredientes": "0 230 ml de água gelada\n0 50 g de leite em pó desnatado\n0 90 g de abacaxi sem casca\n0 60 ml de suco de laranja sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 34,
+    "titulo": "RECEITA 015 · BANANA E AMENDOIM",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 55 g de leite em pó integral\n• 25 g de leite em pó desnatado\n• 100 g de banana-prata madura\n0 20 g de amendoim torrado sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 35,
+    "titulo": "RECEITA 016 · MAMÃO COM AVEIA",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 90 ml de água gelada\n• 170 g de iogurte natural\n• 45 g de leite em pó integral\n• 45 g de aveia em flocos finos\n• 140 g de mamão formosa"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 36,
+    "titulo": "RECEITA 017 · MANGA E AMENDOIM",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 55 g de leite em pó integral\n• 25 g de leite em pó desnatado\n• 30 g de aveia em flocos finos\n• 100 g de manga palmer.\n• 20 gde amendoim torrado sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 37,
+    "titulo": "RECEITA 018 · MAÇÃ E CANELA",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 90 ml de água gelada\n• 170 g de iogurte natural\n• 45 g de leite em pó integral\n• 30 g de aveia em flocos finos\n• 110 g de maçã com casca\n• 2 g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 38,
+    "titulo": "RECEITA 019 · ABACATE COM CACAU",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 55 g de leite em pó integral\n• 25 g de leite em pó desnatado\n• 30 g de aveia em flocos finos\n• 90 g de abacate\n• 10 g de cacau 100% em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 39,
+    "titulo": "RECEITA 020 · BANANA CHOCOLATE",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 90 ml de água gelada\n• 170 g de iogurte natural\n• 45 g de leite em pó integral\n• 30 g de aveia em flocos finos\n• 100 g de banana-prata madura\n• 10 g de cacau 100% em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 40,
+    "titulo": "RECEITA 021 · MORANGO E AVEIA",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 55 g de leite em pó integral\n• 25 g de leite em pó desnatado\n• 45 g de aveia em flocos finos\n• 120 g de morango"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 41,
+    "titulo": "RECEITA 022 · CAFÉ COM AMENDOIM",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 90 ml de água gelada\n• 170 g de iogurte natural\n• 45 g de leite em pó integral\n• 30 g de aveia em flocos finos\n• 90 ml de café coado frio\n• 20 g de amendoim torrado sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 42,
+    "titulo": "RECEITA 023 · MAMÃO E BANANA",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 55 g de leite em pó integral\n• 25 g de leite em pó desnatado\n• 30 g de aveia em flocos finos\n• 90 g de mamão formosa\n• 80 g de banana-prata madura"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 43,
+    "titulo": "MANGA E BANANA",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 90 ml de água gelada\n• 170 g de iogurte natural\n• 45 g de leite em pó integral\n• 30 g de aveia em flocos finos\n• 90 g de manga palmer\n• 80 g de banana-prata madura"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 44,
+    "titulo": "RECEITA 025 · GOIABA E AMENDOIM",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 55 g de leite em pó integral\n• 25 g de leite em pó desnatado\n• 30 g de aveia em flocos finos $\n• 110 g de goiaba vermelha\n• 20 g de amendoim torrado sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 45,
+    "titulo": "RECEITA 026 · PÊRA COM AVEIA",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 90 ml de água gelada\n• 170 g de iogurte natural\n• 45 g de leite em pó integral\n• 45 g de aveia em flocos finos\n• 120 gde pêra"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 46,
+    "titulo": "RECEITA 027 · CAFÉ COM CACAU",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 55 g de leite em pó integral\n• 25 g de leite em pó desnatado\n• 30 g de aveia em flocos finos\n• 90 ml de café coado frio\n• 12 g de cacau 100% empó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 47,
+    "titulo": "BANANA E MEL",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 90 ml de água gelada\n• 170 gde iogurte natural 4\n• 45 gde leite em pó integral\n• 30 g de aveia em flocos finos\n• 90 g de banana-prata madura\n• 15 gdemel"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 48,
+    "titulo": "RECEITA 105 · coco CASTANHA-DE-CAJU",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 35 g de leite em pó desnatado\n0 20 g de aveia em flocos finos\n0 15 g de coco ralado sem açúcar\n• 20 g de castanha-de-caju sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 49,
+    "titulo": "RECEITA 106 · MANGA CASTANHA-DE-CAJU",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "0 220 ml de água gelada\n0 35 g de leite em pó integral\n0 35 g de leite em pó desnatado\n• 20 g de aveia em flocos finos\n0 100 g de manga sem casca e caroço\n0 20 g de castanha-de-caju sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 50,
+    "titulo": "RECEITA 107 · MAMÃO corvi coco",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "0 220 ml de água gelada\n0 35 g de leite em pó integral\n0 35 g de leite em pó desnatado\n0 20 g de aveia em flocos finos\n• 120 gde mamão sem casca e sementes\n0 15 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 51,
+    "titulo": "RECEITA 108 · GOIABA cortll COCO",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "0 220 ml de água gelada\n0 35 g de leite em pó integral\n0 35 g de leite em pó desnatado\n0 20 g de aveia em flocos finos\n• 100 g de goiaba sem sementes\n0 15 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 52,
+    "titulo": "RECEITA 109 · ABACATE COM TÂMARAS",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "0 220 ml de água gelada\n0 35 g de leite em pó integral\n0 35 g de leite em pó desnatado\n0 20 g de aveia em flocos finos\n0 90 g de polpa de abacate\n• 25 g de tâmara sem caroço"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 53,
+    "titulo": "RECEITA 110 · MORANGO CASTANHA-DE-CAJU",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 35 g de leite em pó integral\n0 35 g de leite em pó desnatado\n• 20 g de aveia em flocos finos\n• 120 g de morango sem folhas\n• 20 g de castanha-de-caju sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 54,
+    "titulo": "RECEITA 111 · MAÇÃ PASTADEAMENDOIM",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "220 ml de água gelada\no\n35 g de leite em pó integral\nO\n35 g de leite em pó desnatado\n20 g de aveia em flocos finos\n100 g de maçã sem sementes\n20 g de pasta de amendoim integral"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 55,
+    "titulo": "BANANA PASTA DE GERGELIM",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n0 35 g de leite em pó integral\n• 35 g de leite em pó desnatado\n• 20 g de aveia em flocos finos\n• 90 g de banana-prata sem casca\n• 15 gde pasta de gergelim (tahine)"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 56,
+    "titulo": "RECEITA 113 · PERA PASTA DE AMENDOIM",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 35 gde leite em pó integral\n• 35 g de leite em pó desnatado\n20 g de aveia em flocos finos\n0 110 g de pera sem sementes\n• 20 g de pasta de amendoim integral"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 57,
+    "titulo": "RECEITA 114 · MANGA COM",
+    "secao": "CAPÍTULO 02 · BULKING",
+    "ingredientes": "• 220 ml de água gelada\n• 35 g de leite em pó integral\n0 35 g de leite em pó desnatado\n0 20 g de aveia em flocos finos\n• 90 g de manga sem casca e caroço\n0 25 g de damasco seco picado"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 59,
+    "titulo": "RECEITA 029 · CAFÉ GELADO CLÁSSICO",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 110 ml decafécoadofrio\n• 130 ml de água gelada\n• 55 g de leite em pó desnatado\n• 2 ml de essência de baunilha"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 60,
+    "titulo": "RECEITA 030 · CAFÉ E CANELA",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 100 ml de café coado frio\n• 70 ml de água gelada\n• 170 g de iogurte desnatado\n• 35 g de leite em pó desnatado\n• 2 g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 61,
+    "titulo": "RECEITA 031 · MOCHA GELADO",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 110 ml de café coado frio\n• 130 ml de água gelada\n• 55 g de leite em pó desnatado\n• 10 g de cacau em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 62,
+    "titulo": "RECEITA 032 · PROFFEE DE BANANA",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 100 ml de café coado frio\n• 70 ml de água gelada\n• 170 g de iogurte desnatado\n• 35 g de leite em pó desnatado\n• 80 g de banana"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 63,
+    "titulo": "RECEITA 033 · CAFÉ COM AVEIA",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 110 ml de café coado frio\n• 130 ml de água gelada\n• 55 g de leite em pó desnatado\n• 20 gde aveia em flocos\n• 2 g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 64,
+    "titulo": "RECEITA 034 · CAPUCCINO DE CACAU",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 110 ml de café coado frio\n• 130 ml de água gelada\n• 35 g de leite em pó integral\n• 30 g de leite em pó desnatado\n• 10 g de cacau em pó\n• 2 g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 65,
+    "titulo": "RECEITA 035 · CAFÉ COM AMENDOIM",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 110 ml decafécoadofrio\n• 130 ml de água gelada\n• 55 g de leite em pó desnatados...\n• 18 g de amendoim torrado sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 66,
+    "titulo": "RECEITA 036 · CAFÉ COM BAUNILHA",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 110 ml decafé coado frio\n• 130 ml de água gelada\n• 35 g de leite em pó integral\n• 30 g de leite em pó desnatado\n• 2 ml de essência de baunilha"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 67,
+    "titulo": "RECEITA 037 · CAFÉ E MEL",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 100 ml de café coado frio\n• 70 ml de água gelada\n• 170 g de iogurte desnatado\n• 35 g de leite em pó desnatado\n• 12 gde mel"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 68,
+    "titulo": "RECEITA 038 · MOCHA COM BANANA",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 110 ml de café coado frio\n• 130 ml de água gelada\n• 55 g de leite em pó desnatado\n• 70 g de banana\n• 8 g de cacau em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 69,
+    "titulo": "RECEITA 039 · CAFÉ COM IOGURTE",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 100 ml de café coado frio\n• 70 ml de água gelada\n• 170 g de iogurte desnatado\n• 35 g de leite em pó desnatado\n• 6 g de cacau em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 70,
+    "titulo": "RECEITA 040 · CAFÉ CREMOSO DE AVEIA",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 110 ml de café coado frio\n• 130 ml de água gelada\n• 35 g de leite em pó integral\n• 30 g de leite em pó desnatado\n• 25 g de aveia em flocos\n• 2 g de canela empó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 71,
+    "titulo": "RECEITA 115 · CAFÉ COM COCO",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 100 ml de café coado frio sem açúcar\n• 130 ml de água gelada\n• 55 g de leite em pó desnatado\n0 12 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 72,
+    "titulo": "RECEITA 116 · CAFÉ COM CASTANHA-DE-CAJU",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 100 ml de café coado frio sem açúcar\n• 130 ml de água gelada\n• 55 g de leite em pó desnatado\n• 18 g de castanha-de-caju sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 73,
+    "titulo": "RECEITA 117 · CAFÉ COM AVELÃ",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "0 100 ml de café coado frio sem açúcar\n0 130 ml de água gelada\n• 55 g de leite em pó desnatado\n0 15 g de avelã torrada sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 74,
+    "titulo": "RECEITA 118 · CAFÉ COM",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "0 100 ml de café coado frio sem açúcar\n• 130 ml de água gelada\n0 55 g de leite em pó desnatado\n0 25 g de tâmara sem caroço"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 75,
+    "titulo": "RECEITA 119 · CAFÉ COM AMEIXA SECA",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 100 ml de café coado frio sem açúcar\n• 130 ml de água gelada\n0 55 g de leite em pó desnatado\n• 25 g de ameixa seca sem caroço"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 76,
+    "titulo": "RECEITA 120 · CAFÉ COM RASPAS DE LARANJA",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "0 100 ml de café coado frio sem açúcar\n0 130 ml de água gelada\n0 55 g de leite em pó desnatado\n• 1 g de raspas de laranja, só a parte colorida"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 77,
+    "titulo": "RECEITA 121 · CAFÉ COM CARDAMOMO",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 100 ml de café coado frio sem açúcar\n• 130 ml de água gelada\n0 55 g de leite em pó desnatado\n• 0,2 g de cardamomo em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 78,
+    "titulo": "RECEITA 122 · CAFÉ COM GENGIBRE",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "• 100 ml de café coado frio sem açúcar\n• 130 ml de água gelada\n• 55 g de leite em pó desnatado\n• 1 g de gengibre fresco ralado"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 79,
+    "titulo": "RECEITA 123 · CAFÉ COM PASTA DE GERGELIM",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "0 100 ml de café coado frio sem açúcar\n• 130 ml de água gelada\n0 55 g de leite em pó desnatado\n0 15 g de pasta de gergelim (tahine)"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 80,
+    "titulo": "RECEITA 124 · MOCHA coM coco",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "0 100 ml de café coado frio sem açúcar\n0 130 ml de água gelada\n0 55 g de leite em pó desnatado\n0 8 g de cacau 100% em pó\n• 12 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 81,
+    "titulo": "RECEITA 125 · CAFÉ COM BANANA E COCO",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "0 100 ml de café coado frio sem açúcar\n0 130 ml de água gelada\n• 55 g de leite em pó desnatado\n0 70 g de banana-prata sem casca\n• 10 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 82,
+    "titulo": "RECEITA 126 · MOCHA AMÊNDOAS",
+    "secao": "CAPíTULO 03 · CAFÉEPROFFEE",
+    "ingredientes": "0 100 ml de café coado frio sem açúcar\n0 130 ml de água gelada\n• 55 g de leite em pó desnatado\n0 8 g de cacau 100% em pó\n• 15 g de amêndoa sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 84,
+    "titulo": "RECEITA 041 · BANANA COM AVEIA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 200 ml de água gelada\n• 50 gde leite em pó desnatado\n• 80 g de banana\n• 20 g de aveia em flocos"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 85,
+    "titulo": "RECEITA 042 · MORANGO COM IOGURTE",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 100 g de morango\n• 70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 86,
+    "titulo": "RECEITA 043 · MANGA E CANELA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g deleite em pó desnatado\n• 100 gde manga em cubos\n• 2 gde canela empó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 87,
+    "titulo": "MAMÃO E LIMÃO",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 200 ml de água gelada\n• 55 gde leite em pó desnatado\n• 120 gde mamão\n• I colher(chá) de sucodelimão"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 88,
+    "titulo": "RECEITA 045 · ABACAXI E HORTELÃ",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 120 g de abacaxi\n• 4 folhas de hortelã"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 89,
+    "titulo": "RECEITA 046 · GOIABA CREMOSA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 120 g de goiaba\n• 70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 90,
+    "titulo": "RECEITA 047 · MAÇÃ COM CANELA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 100 gde maçã\n• 2 g de canela em pó\n• 70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 91,
+    "titulo": "RECEITA 048 · PERA E AVEIA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 100 g de pera\n• 20 g de aveia em flocos"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 92,
+    "titulo": "RECEITA 049 · ACEROLA E BANANA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 100 g de polpa de acerola\n• 70 g de banana"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 93,
+    "titulo": "RECEITA 050 · MARACUJÁ IOGURTE",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 80 g de polpa de maracujá\n• 70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 94,
+    "titulo": "RECEITA 051 · MELÃO REFRESCANTE",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 150 g de melão em cubos"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 95,
+    "titulo": "RECEITA 052 · MELANCIA COM HORTELÃ",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 180 ml de água gelada\n• 55 g de leite em pó desnatado\n• 180 g de melancia sem sementes\n• 4 folhas de hortelã"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 96,
+    "titulo": "RECEITA 053 · BANANA E CACAU",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 80 g de banana\n• 10 gdecacau empó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 97,
+    "titulo": "RECEITA 054 · Mix DE FRUTAS",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "200 ml de água gelada\n55 g de leite em pó desnatado\n50 g de banana\n70 g de morango\n50 g de manga\n•"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 98,
+    "titulo": "RECEITA 127 · BANANACOM ABACAXI",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n0 60 g de banana-prata sem casca\n0 80 g de abacaxi sem casca"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 99,
+    "titulo": "RECEITA 128 · MANGACOM MARACUJA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 80 g de manga sem casca e caroço\n0 5() g de polpa de maracujá sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 100,
+    "titulo": "RECEITA 129 · ABACAXI MARACUJÁ",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "0 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n0 90 g de abacaxi sem casca\n• 40 g de polpa de maracujá sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 101,
+    "titulo": "RECEITA 130 · MAÇÃ COM GOIABA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 70 g de maçã sem sementes\n• 70 g de goiaba sem sementes"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 102,
+    "titulo": "RECEITA 131 · PERA COM PÊSSEGO",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n0 70 g de pera sem sementes\n0 70 g de pêssego sem caroço"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 103,
+    "titulo": "RECEITA 132 · KIWI corti BANANA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "0 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n0 70 gde kiwi sem casca\n• 60 g de banana-prata sem casca"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 104,
+    "titulo": "RECEITA 133 · ABACATE corvi LIMÃO",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "0 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n0 80 g de polpa de abacate\n0 5 ml de suco de limão"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 105,
+    "titulo": "RECEITA 134 · MELÃO COM MORANGO",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "0 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n0 80 g de melão sem casca e sementes\n• 70 g de morango sem folhas"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 106,
+    "titulo": "RECEITA 135 · MELANCIA COM ABACAXI",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 90 g de melancia sem sementes\n0 60 g de abacaxi sem casca"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 107,
+    "titulo": "RECEITA 136 · ACEROLACOM MANGA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "0 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n0 70 g de polpa de acerola sem açúcar\n• 70 g de manga sem casca e caroço"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 108,
+    "titulo": "RECEITA 137 · GOIABA MARACUJÁ",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n0 90 g de goiaba sem sementes\n• 40 g de polpa de maracujá sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 109,
+    "titulo": "RECEITA 138 · MAMÃO COM LARANJA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "0 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 100 g de mamão sem casca e sementes\n• 50 ml de suco de laranja sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 110,
+    "titulo": "RECEITA 139 · BANANA AMORA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 60 g de banana-prata sem casca\n0 80 g de amora"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 111,
+    "titulo": "RECEITA 140 · FRA BOESA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n0 70 g de maçã sem sementes\n• 70 gde framboesa"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 112,
+    "titulo": "RECEITA 141 · PÊSSEGO COM MARACUJÁ",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "• 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 90 g de pêssego sem caroço\n• 40 g de polpa de maracujá sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 113,
+    "titulo": "RECEITA 142 · AMEIXA FRESCA COM PERA",
+    "secao": "CAPíTULO 04 · FRUTAS",
+    "ingredientes": "0 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 70 g de ameixa fresca sem caroço\n0 70 g de pera sem sementes"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 115,
+    "titulo": "RECEITA 055 · MILKSHAKE DE CHOCOLATE",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 200 ml de água bem gelada\n• 55 g de leite em pó desnatado\n• 15 g de cacau em pó\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 116,
+    "titulo": "RECEITA 056 · MORANGO E - CHOCOLATE",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 80 g de morango\n8 g de cacau em pó\n• 70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 117,
+    "titulo": "RECEITA 057 · CREME DE BANANA E CANELA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 200 ml de água gelada\n• 35 gde leite em pó integral\n• leite em pó desnatado\n• 80 gde banana\n• 2 gde canela empó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 118,
+    "titulo": "RECEITA 058 · BAUNILHA COM AVEIA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 20 g de aveia em flocos\n• 2 ml de essência de baunilha"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 119,
+    "titulo": "RECEITA 059 · SABOR PAÇOCA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 20 g de amendoim torrado sem sal\n• 5 g de cacau em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 120,
+    "titulo": "RECEITA 060 · CHOCOLATE E AMENDOIM",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 200 ml de água gelada\n• 35 gde leite empó integral\n• 30 g de leite em pó desnatado\n• 18 gde amendoim torrado sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 121,
+    "titulo": "RECEITA 061 · DOCE DE BANANA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 100 gde banana madura\n• 2 gde canela em pó\n• 70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 122,
+    "titulo": "RECEITA 062 · MILKSHAKE DE MORANGO",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 200 ml de água bem gelada\n• 55 g de leite em pó desnatado\n• 120 g de morango\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 123,
+    "titulo": "RECEITA 063 · MOCHA DE SOBREMESA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 110 ml de café coado frio\n• 130 ml de água gelada\n• 35 g de leite em pó integral 'S\n• 30 g de leite em pó desnatado\n• 12 g de cacau em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 124,
+    "titulo": "RECEITA 064 · MANGA COM BAUNILHA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 90 g de manga em cubos\n• 2 ml de essência de baunilha\n• 70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 125,
+    "titulo": "RECEITA 065 · CHOCOLATE corvl AVEIA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 25 g de aveia em flocos\n• 10 g de cacau em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 126,
+    "titulo": "RECEITA 066 · MELE CANELA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 200 ml de água gelada\n• 35 gde leite em pó integral\n• 30 g de leite em pó desnatado\n• 15 gde mel\n• 2 gde canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 127,
+    "titulo": "RECEITA 143 · coM coco",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "0 220 ml de água gelada\n• 55 g de leite em pó desnatado\n0 10 gde cacau 100% em pó\n• 12 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 128,
+    "titulo": "RECEITA 144 · coco coM BAUNILHA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 220 ml de água gelada\n• 55 g de leite em pó desnatado\n• 15 g de coco ralado sem açúcar\n0 1 ml de essência de baunilha"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 129,
+    "titulo": "RECEITA 145 · CHEESECAKE DE GOIABA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "0 100 ml de água gelada\n0 100 g de iogurte natural desnatado\n0 60 g de ricota fresca\n• 30 g de leite em pó desnatado\n0 100 g de goiaba sem sementes"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 130,
+    "titulo": "RECEITA 146 · CHEESECAKE DE FRUAS VERMELHAS",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "0 100 ml de água gelada\n• 100 g de iogurte natural desnatado\n0 60 g de ricota fresca\n0 30 g de leite em pó desnatado\n0 50 g de morango sem folhas\n0 50 g de amora"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 131,
+    "titulo": "RECEITA 147 · MAÇÃ COM DOCE DE LEITE",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "0 220 ml de água gelada\n0 55 g de leite em pó desnatado\n0 90 g de maçã sem sementes\n0 20 g de doce de leite"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 132,
+    "titulo": "RECEITA 148 · BATIDA DE ARROZ-DOCE",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "0 220 ml de água gelada\n0 55 g de leite em pó desnatado\n0 60 g de arroz cozido sem sal, frio\no I g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 133,
+    "titulo": "RECEITA 149 · BATIDA DE CURAU",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 220 ml de água gelada\n0 55 g de leite em pó desnatado\n• 70 g de milho cozido sem sal, frio\n0 | g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 134,
+    "titulo": "RECEITA 150 · ABÓBORA coM coco",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 220 ml de água gelada\n0 55 g de leite em pó desnatado\n• 80 g de abóbora cabotiá cozida e fria\n• 12 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 135,
+    "titulo": "RECEITA 151 · ALFARROBA coM coco",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "0 220 ml de água gelada\n• 55 g de leite em pó desnatado\n• 12 gde alfarroba em pó\n0 10 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 136,
+    "titulo": "RECEITA 152 · MORANGO COM COCO",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "• 220 ml de água gelada\n0 55 g de leite em pó desnatado\n0 100 g de morango sem folhas\n0 12 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 137,
+    "titulo": "RECEITA 153 · ABACAXI COM COCO",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "0 220 ml de água gelada\n• 55 g de leite em pó desnatado\ng de abacaxi sem casca\n• 12 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 138,
+    "titulo": "RECEITA 154 · MANJAR DE coco corti AMEIXA",
+    "secao": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+    "ingredientes": "0 220 ml de água gelada\n• 55 g de leite em pó desnatado\n• 12 g de coco ralado sem açúcar\n• 25 g de ameixa seca sem caroço"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 140,
+    "titulo": "RECEITA 067 · BANANA VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 80 g de banana\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 141,
+    "titulo": "RECEITA 068 · MORANGO VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 100 g de morango\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 142,
+    "titulo": "RECEITA 069 · CACAU VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 12 g de cacau empó\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 143,
+    "titulo": "RECEITA 070 · MANGA VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 100 g de mangaemcubos\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 144,
+    "titulo": "RECEITA 071 · CAFÉ VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 50 ml de café coado frio\n• 40 g de extrato de soja em pó\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 145,
+    "titulo": "RECEITA 072 · MAMÃO VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 120 g de mamão\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 146,
+    "titulo": "AVEIA VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 25 g de aveia em flocos\n• 2 gde canela empó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 147,
+    "titulo": "RECEITA 074 · AMENDOIM VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "0 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 18 g de amendoim torrado sem sal\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 148,
+    "titulo": "RECEITA 075 · ABACAXI VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 120 g de abacaxi\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 149,
+    "titulo": "RECEITA 076 · MAÇÃ E CANELA VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 100 gde maçã\n• 2 g de canela em pó\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 150,
+    "titulo": "MARACUJÁ VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 80 g de polpa de maracujá\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 151,
+    "titulo": "RECEITA 078 · PERA VEGETAL",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 100 g de pera\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 152,
+    "titulo": "RECEITA 155 · CAJU LIMAO",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "0 200 ml de bebida de soja sem açúcar\n0 40 g de extrato de soja em pó\n0 100 gde caju sem castanha\n0 5 ml de suco de limão"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 153,
+    "titulo": "RECEITA 156 · UVA ROXA CREMOSA",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n• 120 g de uva roxa sem sementes"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 154,
+    "titulo": "RECEITA 157 · AÇAÍ COM BANANA",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "0 200 ml de bebida de soja sem açúcar\n0 40 g de extrato de soja em pó\n• 80 g de polpa de açaí sem açúcar\n• 60 g de banana-prata sem casca"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 155,
+    "titulo": "RECEITA 158 · CUPUACUCOM BAUNILHA",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n0 40 g de extrato de soja em pó\n0 90 g de polpa de cupuaçu sem açúcar\n• I ml de essência de baunilha"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 156,
+    "titulo": "RECEITA 159 · GRAVIOLA corvl coco",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n0 40 g de extrato de soja em pó\n0 100 g de polpa de graviola sem açúcar\n0 10 gde coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 157,
+    "titulo": "RECEITA 160 · FRUTASVERMELHAS COM CHIA",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n0 60 g de morango sem folhas\n• 40 g de amora\n0 5 g de chia"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 158,
+    "titulo": "RECEITA 161 · MANGA COM coco",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n0 40 g de extrato de soja em pó\n• 100 g de manga sem casca e caroço\n• 10 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 159,
+    "titulo": "RECEITA 162 · PERA corotf coco",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "0 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n110 g de pera sem sementes\n0 10 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 160,
+    "titulo": "ABACAXI ACEROLA",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "0 200 ml de bebida de soja sem açúcar\n0 40 g de extrato de soja em pó\n0 70 g de abacaxi sem casca\n0 60 g de polpa de acerola sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 161,
+    "titulo": "RECEITA 164 · MORANGO COM MARACUJÁ",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n0 40 g de extrato de soja em pó\n• 90 g de morango sem folhas\n• 40 g de polpa de maracujá sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 162,
+    "titulo": "RECEITA 165 · MELÃO COM MANGA",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "0 200 ml de bebida de soja sem açúcar\n0 40 g de extrato de soja em pó\n0 70 g de melão sem casca e sementes\n0 70 g de manga sem casca e caroço"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 163,
+    "titulo": "RECEITA 166 · PITAYA copti BANANA",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n0 40 gde extrato de soja em pó\n0 80 g de polpa de pitaya\n• 60 g de banana-prata sem casca"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 164,
+    "titulo": "RECEITA 167 · MACÁ COM DAMASCO",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "• 200 ml de bebida de soja sem açúcar\n• 40 g de extrato de soja em pó\n0 90 g de maçã sem sementes\n0 20 g de damasco seco picado"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 165,
+    "titulo": "RECEITA 168 · AMORA COM COCO",
+    "secao": "CAPíTULO 06 · SEM LACTOSE",
+    "ingredientes": "0 200 ml de bebida de soja sem açúcar\n0 40 g de extrato de soja em pó\n0 100 g de amora\n0 10 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 167,
+    "titulo": "RECEITA 079 · BANANA, AVEIA E CACAU",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 80 g de banana\n• 20 g de aveia em flocos\n• 5 g de cacau em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 168,
+    "titulo": "RECEITA 080 · CHOCOLATE RÁPIDO",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 12 g de cacau em pó\n• 3 cubos de gelo"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 169,
+    "titulo": "RECEITA 081 · MORANGO E AMENDOIM",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 100 g de morango\n• 15 g de amendoim torrado sem sal\n• 70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 170,
+    "titulo": "RECEITA 082 · MANGA E IOGURTE",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 100 gde manga\n• 70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 171,
+    "titulo": "RECEITA 083 · MOCHA coM AVEIA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 100 ml de café coado frio\n• 100 ml de água gelada\n• 55 g de leite em pó desnatado\n• 15 g de aveia em flocos\n• 6 gdecacau empó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 172,
+    "titulo": "RECEITA 084 · ACEROLA E MORANGO",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 200 ml de água gelada\n• 55 gde leite em pó desnatado\n• 100 gde polpa de acerola\n• 80 g de morango"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 173,
+    "titulo": "RECEITA 085 · MAMÃO E CACAU",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 100 gde mamão\n• 8 g decacauem pó\n• 70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 174,
+    "titulo": "MELEAVEIA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 200 ml de água gelada\n• 35 g de leite em pó integral\n• 30 g de leite em pó desnatado\n• 20 g de aveia em flocos\n• 10 gde mel\n• 2 g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 175,
+    "titulo": "RECEITA 087 · GOIABAELIMÁO",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "170 g de iogurte natural desnatado\n40 g de leite em pó desnatado\n100 g de goiaba\n1 colher (chá) de suco de limão\n70 ml de água gelada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 176,
+    "titulo": "RECEITA 088 · ABACAXI E GENGIBRE",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 120 g de abacaxi\n• 2 gde gengibre fresco"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 177,
+    "titulo": "RECEITA 089 · CAFÉ, AMENDOIM E CANELA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 110 ml de café coado frio\n• 90 ml de água gelada\n• 35 g de leite em pó integral\n• 30 g de leite em pó desnatado\n• 15 g de amendoim torrado sem sal\n• 2 g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 178,
+    "titulo": "RECEITA 090 · MIX PÓS-TREINO",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 200 ml de água gelada\n• 55 g de leite em pó desnatado\n• 50 g de banana\n• 80 g de morango\n• 15 g de aveia em flocos"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 179,
+    "titulo": "RECEITA 169 · MANGA COM CENOURA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "0 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 100 g de manga sem casca e caroço\n• 40 g de cenoura crua ralada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 180,
+    "titulo": "RECEITA 170 · MAMÃO COM MORANGO",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "0 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 80 g de mamão sem casca e sementes\n• 80 g de morango sem folhas"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 181,
+    "titulo": "RECEITA 171 · ABACAXI coroa BETERRABA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "0 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 100 g de abacaxi sem casca\n• 30 g de beterraba crua ralada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 182,
+    "titulo": "RECEITA 172 · BANANA COM COCO",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 90 g de banana-prata sem casca\n• 10 g de coco ralado sem açúcar"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 183,
+    "titulo": "RECEITA 173 · PÊSSEGO COM BANANA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 80 g de pêssego sem caroço\n• 60 g de banana-prata sem casca"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 184,
+    "titulo": "LARANJACOM CENOURA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 100 ml de suco de laranja sem açúcar\n0 40 g de cenoura crua ralada"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 185,
+    "titulo": "RECEITA 175 · ACEROLA GOIABA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "70 ml de água gelada\n170 g de iogurte natural desnatado\n40 g de leite em pó desnatado\n70 g de polpa de acerola sem açúcar\n80 g de goiaba sem sementes"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 186,
+    "titulo": "RECEITA 176 · MANGACOM GOIABA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 70 g de manga sem casca e caroço\n• 80 g de goiaba sem sementes"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 187,
+    "titulo": "RECEITA 177 · PERA corti GENGIBRE",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 120 g de pera sem sementes\n• I g de gengibre fresco ralado"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 188,
+    "titulo": "RECEITA 178 · UVA corti BANANA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "• 70 ml de água gelada\n• 170 g de iogurte natural desnatado\n• 40 g de leite em pó desnatado\n• 80 g de uva roxa sem sementes\n• 60 g de banana-prata sem casca"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 189,
+    "titulo": "MAÇÃ COM MANGA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "0 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 80 g de maçã sem sementes\n• 70 g de manga sem casca e caroço"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 190,
+    "titulo": "RECEITA 180 · MAMÃO COM AMEIXA SECA",
+    "secao": "CAPíTULO 07 · PÓS-TREINO",
+    "ingredientes": "0 70 ml de água gelada\n0 170 g de iogurte natural desnatado\n0 40 g de leite em pó desnatado\n• 110 g de mamão sem casca e sementes\n• 20 g de ameixa seca sem caroço"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 192,
+    "titulo": "RECEITA 181 · BANANA COM ABACATEEWHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 200 ml de leite desnatado gelado\n0 30 g de whey protein de baunilha\n0 70 g de banana-prata sem casca\n0 60 g de polpa de abacate"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 193,
+    "titulo": "KIWI IOGURTE E WHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 200 ml de leite desnatado gelado\n0 30 g de whey protein de baunilha\n0 90 g de kiwi sem casca\n0 70 g de iogurte natural desnatado"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 194,
+    "titulo": "RECEITA 183 · TANGERINACOM IOGURTE EWHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "• 200 ml de leite desnatado gelado\n• 30 g de whey protein de baunilha\n• 100 g de gomos de tangerina sem sementes\n0 70 g de iogurte natural desnatado"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 195,
+    "titulo": "RECEITA 184 · MORANGO coM MANJERICAOEWHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "• 200 ml de leite desnatado gelado\n• 30 g de whey protein de baunilha\n• 100 g de morango sem folhas\n• I g de folhas de manjericão"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 196,
+    "titulo": "RECEITA 185 · GOIABA COM MORANGOEWHW",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 200 ml de leite desnatado gelado\n0 30 g de whey protein de baunilha\n• 60 g de goiaba sem sementes\n0 60 g de morango sem folhas"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 197,
+    "titulo": "RECEITA 186 · PÊSSEGO COM AVEIAEWHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 200 ml de leite desnatado gelado\n0 30 g de whey protein de baunilha\n0 100 g de pêssego sem caroço\n0 15 g de aveia em flocos finos"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 198,
+    "titulo": "RECEITA 187 · PERA AMÊNDOASEWffY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "• 200 ml de leite desnatado gelado\n0 30 g de whey protein de baunilha\n0 100 g de pera sem sementes\n0 15 g de amêndoa sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 199,
+    "titulo": "RECEITA 188 · CHOCOLATE COM AVELÃ E WHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 200 ml de leite desnatado gelado\n0 30 g de whey protein de chocolate\n0 15 g de avelã torrada sem sal\n0 5 g de cacau 100% em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 200,
+    "titulo": "RECEITA 189 · BANANA COM UVAS-PASSAS E WHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 200 ml de leite desnatado gelado\n• 30 g de whey protein de baunilha\n• 80 g de banana-prata sem casca\n• 15 g de uva-passa sem sementes"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 201,
+    "titulo": "RECEITA 190 · FIGO corti AMÊNDOAS E WHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "• 200 ml de leite desnatado gelado\n0 30 g de whey protein de baunilha\n0 100 g de figo fresco sem talo\n• 15 g de amêndoa sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 202,
+    "titulo": "RECEITA 191 · CAFÉ COM AMÊNDOASEWffY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "• 150 ml de leite desnatado gelado\n0 80 ml de café coado frio sem açúcar\n0 30 g de whey protein de baunilha\n• 15 g de amêndoa sem sal"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 203,
+    "titulo": "RECEITA 192 · MOCHA HORTELÃ E WHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 150 ml de leite desnatado gelado\n0 80 ml de café coado frio sem açúcar\n0 30 g de whey protein de chocolate\no I g de folhas de hortelã\n0 5 g de cacau 100% em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 204,
+    "titulo": "CAFÉ",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "• 150 ml de leite desnatado gelado\n• 80 ml de café coado frio sem açúcar\n• 30 g de whey protein de baunilha\n• 20 g de doce de leite"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 205,
+    "titulo": "RECEITA 194 · CAFÉ COM NOZES, CANELAEWHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "• 150 ml de leite desnatado gelado\n• 80 ml de café coado frio sem açúcar\n0 30 g de whey protein de baunilha\n• 15 g de nozes sem casca\n• 1 g de canela em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 206,
+    "titulo": "RECEITA 195 · CHEESECAKE DE LIMÃO corvi WHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 180 ml de leite desnatado gelado\n0 30 g de whey protein de baunilha\n0 60 g de ricota fresca\n• 10 ml de suco de limão"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 207,
+    "titulo": "RECEITA 196 · CHOCOLATE COM LAMNJAEWHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 200 ml de leite desnatado gelado\n• 30 g de whey protein de chocolate\n• 70 ml de suco de laranja sem açúcar\n• 5 g de cacau 100% em pó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 208,
+    "titulo": "RECEITA 197 · CHOCOLATE COM AMEIXA EWHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 200 ml de leite desnatado gelado\n• 30 g de whey protein de chocolate\n• 25 g de ameixa seca sem caroço\n0 5 gdecacau 100% empó"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 209,
+    "titulo": "RECEITA 198 · MILKSHAKE DE DOCE DE LEITE COM WHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 200 ml de leite desnatado gelado\n0 30 g de whey protein de baunilha\n0 25 g de doce de leite"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 210,
+    "titulo": "RECEITA 199 · ABACATECOM MORANGOEWHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "0 200 ml de leite desnatado gelado\n• 30 g de whey protein de baunilha\n0 70 g de polpa de abacate\n0 90 g de morango sem folhas"
+  },
+  {
+    "doc": "batidas",
+    "pagina": 211,
+    "titulo": "RECEITA 200 · BANANA COM BETERRABAEWHEY",
+    "secao": "CAPíTULO 08 · COM WHEY · PROTEIN",
+    "ingredientes": "• 200 ml de leite desnatado gelado\n0 30 g de whey protein de baunilha\n• 80 g de banana-prata sem casca\n0 30 g de beterraba crua ralada"
+  }
+]
