@@ -1,6 +1,6 @@
 // Links vazios escondem os botões de compra. Ajuste moeda e preços aqui.
 window.APP_CONFIG = {
-  moeda: 'BRL', localidade: 'pt-BR', popupEntrada: true,
+  moeda: 'BRL', localidade: 'pt-BR', popupEntrada: false,
   cozinha: { mostrar: true, titulo: 'App Cozinha Perfeita', preco: 47, anterior: 197, link: '' },
   biblioteca: { mostrar: true, titulo: 'Biblioteca Completa', preco: 47, anterior: 470, link: '' },
   outros: [

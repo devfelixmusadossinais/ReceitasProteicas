@@ -1,0 +1,3178 @@
+{
+  "batidas": {
+    "modo": "receitas",
+    "inicio": 5,
+    "fim": 211,
+    "fixas": [
+      {
+        "titulo": "BATIDAS PROTEICAS NA GARRAFA",
+        "pagina": 1
+      },
+      {
+        "titulo": "Como usar este guia",
+        "pagina": 2
+      },
+      {
+        "titulo": "Índice",
+        "pagina": 3
+      },
+      {
+        "titulo": "CUTTING",
+        "pagina": 4
+      },
+      {
+        "titulo": "BULKING",
+        "pagina": 33
+      },
+      {
+        "titulo": "CAFÉEPROFFEE",
+        "pagina": 58
+      },
+      {
+        "titulo": "FRUTAS",
+        "pagina": 83
+      },
+      {
+        "titulo": "SOBREMESAS E MILKSHAKE",
+        "pagina": 114
+      },
+      {
+        "titulo": "SEM LACTOSE",
+        "pagina": 139
+      },
+      {
+        "titulo": "PÓS-TREINO",
+        "pagina": 166
+      },
+      {
+        "titulo": "COM WHEY PROTEIN",
+        "pagina": 191
+      },
+      {
+        "titulo": "Método de cálculo",
+        "pagina": 212
+      },
+      {
+        "titulo": "Conservação e cuidados",
+        "pagina": 213
+      }
+    ],
+    "secoes": [
+      {
+        "id": "capitulo-01-cutting",
+        "titulo": "CAPíTULO 01 · CUTTING",
+        "itens": [
+          {
+            "titulo": "RECEITA 001 · BANANA E CANELA",
+            "pagina": 5,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 250,
+            "proteina_g": 18.3
+          },
+          {
+            "titulo": "RECEITA 002 · MAÇÃ CREMOSA",
+            "pagina": 6,
+            "tempo": "5 min",
+            "kcal": 229
+          },
+          {
+            "titulo": "RECEITA 003 · MAMÃO COM GENGIBRE",
+            "pagina": 7,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 231
+          },
+          {
+            "titulo": "MORANGO LEVE",
+            "pagina": 8,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 208,
+            "proteina_g": 17.8
+          },
+          {
+            "titulo": "RECEITA 005 · MANGA COM CANELA",
+            "pagina": 9,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 239,
+            "proteina_g": 17.7
+          },
+          {
+            "titulo": "MELÃO GELADO",
+            "pagina": 10,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 213,
+            "proteina_g": 17.7
+          },
+          {
+            "titulo": "RECEITA 007 · GOIABA COM AVEIA",
+            "pagina": 11,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 269,
+            "proteina_g": 19.7
+          },
+          {
+            "titulo": "RECEITA 008 · PÊRA E CACAU",
+            "pagina": 12,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 244,
+            "proteina_g": 190
+          },
+          {
+            "titulo": "RECEITA 009 · ACEROLA REFRESCANTE",
+            "pagina": 13,
+            "tempo": "5 min",
+            "kcal": 248,
+            "proteina_g": 18.5
+          },
+          {
+            "titulo": "RECEITA 010 · MARACUJÁ CREMOSO",
+            "pagina": 14,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 251,
+            "proteina_g": 18
+          },
+          {
+            "titulo": "RECEITA 011 · CAFÉECACAU",
+            "pagina": 15,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 199,
+            "proteina_g": 18.9
+          },
+          {
+            "titulo": "RECEITA 012 · BANANA COM CAFÉ",
+            "pagina": 16,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 242,
+            "proteina_g": 17.7
+          },
+          {
+            "titulo": "RECEITA 013 · ABACATE E CACAU",
+            "pagina": 17,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 252,
+            "proteina_g": 19.6
+          },
+          {
+            "titulo": "RECEITA 014 · MELANCIA E HORTELÃ",
+            "pagina": 18,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 227
+          },
+          {
+            "titulo": "RECEITA 091 · PÊSSEGO E BAUNILHA",
+            "pagina": 19,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 220,
+            "proteina_g": 18
+          },
+          {
+            "titulo": "RECEITA 092 · AMORA LIMÃO",
+            "pagina": 20,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 220,
+            "proteina_g": 18.8
+          },
+          {
+            "titulo": "RECEITA 093 · ABACAXI CAPM-SANTO",
+            "pagina": 21,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 230,
+            "proteina_g": 18.2
+          },
+          {
+            "titulo": "RECEITA 094 · MAÇÃVERDE COM HORTELÃ",
+            "pagina": 22,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 235,
+            "proteina_g": 17.7
+          },
+          {
+            "titulo": "RECEITA 095 · MARACUJÁCOM GENGIBRE",
+            "pagina": 23,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 210,
+            "proteina_g": 17.9
+          },
+          {
+            "titulo": "RECEITA 096 · MELÃO COM LIMÃO",
+            "pagina": 24,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 220,
+            "proteina_g": 18.3
+          },
+          {
+            "titulo": "RECEITA 097 · AMEIXA FRESCA CANELA",
+            "pagina": 25,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 235,
+            "proteina_g": 18.2
+          },
+          {
+            "titulo": "RECEITA 098 · PERACOM CARDAMOMO",
+            "pagina": 26,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 235
+          },
+          {
+            "titulo": "MELANCIA COM GENGIBRE",
+            "pagina": 27,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 230,
+            "proteina_g": 18.7
+          },
+          {
+            "titulo": "RECEITA 100 · ACEROLA COM HORTELÃ",
+            "pagina": 28,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 215,
+            "proteina_g": 18.3
+          },
+          {
+            "titulo": "RECEITA 101 · FRAMBOESA COM IOGURTE",
+            "pagina": 29,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 260,
+            "proteina_g": 21.5
+          },
+          {
+            "titulo": "RECEITA 102 · MANGA COM LIMÃO",
+            "pagina": 30,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 245,
+            "proteina_g": 17.7
+          },
+          {
+            "titulo": "RECEITA 103 · MAMÃO COM MARACUJÁ",
+            "pagina": 31,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 240,
+            "proteina_g": 18.5
+          },
+          {
+            "titulo": "ABACAXI COM LARANJA",
+            "pagina": 32,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 245,
+            "proteina_g": 18.6
+          }
+        ]
+      },
+      {
+        "id": "capitulo-02-bulking",
+        "titulo": "CAPÍTULO 02 · BULKING",
+        "itens": [
+          {
+            "titulo": "RECEITA 015 · BANANA E AMENDOIM",
+            "pagina": 34,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 701,
+            "proteina_g": 32.6
+          },
+          {
+            "titulo": "RECEITA 016 · MAMÃO COM AVEIA",
+            "pagina": 35,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 551,
+            "proteina_g": 25.8
+          },
+          {
+            "titulo": "RECEITA 017 · MANGA E AMENDOIM",
+            "pagina": 36,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 675,
+            "proteina_g": 31.7
+          },
+          {
+            "titulo": "RECEITA 018 · MAÇÃ E CANELA",
+            "pagina": 37,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 490,
+            "proteina_g": 22.9
+          },
+          {
+            "titulo": "RECEITA 019 · ABACATE COM CACAU",
+            "pagina": 38,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 591,
+            "proteina_g": 29.9
+          },
+          {
+            "titulo": "RECEITA 020 · BANANA CHOCOLATE",
+            "pagina": 39,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 549,
+            "proteina_g": 25.8
+          },
+          {
+            "titulo": "RECEITA 021 · MORANGO E AVEIA",
+            "pagina": 40,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 577,
+            "proteina_g": 30
+          },
+          {
+            "titulo": "RECEITA 022 · CAFÉ COM AMENDOIM",
+            "pagina": 41,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 550,
+            "proteina_g": 27.1
+          },
+          {
+            "titulo": "RECEITA 023 · MAMÃO E BANANA",
+            "pagina": 42,
+            "tempo": "5 min",
+            "kcal": 601,
+            "proteina_g": 28.6
+          },
+          {
+            "titulo": "MANGA E BANANA",
+            "pagina": 43,
+            "tempo": "5 min",
+            "kcal": 572,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "RECEITA 025 · GOIABA E AMENDOIM",
+            "pagina": 44,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 663,
+            "proteina_g": 32.5
+          },
+          {
+            "titulo": "RECEITA 026 · PÊRA COM AVEIA",
+            "pagina": 45,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 551,
+            "proteina_g": 25.4
+          },
+          {
+            "titulo": "RECEITA 027 · CAFÉ COM CACAU",
+            "pagina": 46,
+            "tempo": "5 min",
+            "kcal": 509,
+            "proteina_g": 29.2
+          },
+          {
+            "titulo": "BANANA E MEL",
+            "pagina": 47,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 563,
+            "proteina_g": 23.7
+          },
+          {
+            "titulo": "RECEITA 105 · coco CASTANHA-DE-CAJU",
+            "pagina": 48,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 590,
+            "proteina_g": 28.6
+          },
+          {
+            "titulo": "RECEITA 106 · MANGA CASTANHA-DE-CAJU",
+            "pagina": 49,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 565
+          },
+          {
+            "titulo": "RECEITA 107 · MAMÃO corvi coco",
+            "pagina": 50,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 530,
+            "proteina_g": 25.8
+          },
+          {
+            "titulo": "RECEITA 108 · GOIABA cortll COCO",
+            "pagina": 51,
+            "tempo": "5 min",
+            "kcal": 530,
+            "proteina_g": 25.9
+          },
+          {
+            "titulo": "RECEITA 109 · ABACATE COM TÂMARAS",
+            "pagina": 52,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 535,
+            "proteina_g": 25.5
+          },
+          {
+            "titulo": "RECEITA 110 · MORANGO CASTANHA-DE-CAJU",
+            "pagina": 53,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 530,
+            "proteina_g": 28.6
+          },
+          {
+            "titulo": "RECEITA 111 · MAÇÃ PASTADEAMENDOIM",
+            "pagina": 54,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 555,
+            "proteina_g": 28.6
+          },
+          {
+            "titulo": "BANANA PASTA DE GERGELIM",
+            "pagina": 55,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 555,
+            "proteina_g": 27.5
+          },
+          {
+            "titulo": "RECEITA 113 · PERA PASTA DE AMENDOIM",
+            "pagina": 56,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 560
+          },
+          {
+            "titulo": "RECEITA 114 · MANGA COM",
+            "pagina": 57,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 505,
+            "proteina_g": 25
+          }
+        ]
+      },
+      {
+        "id": "capitulo-03-cafeeproffee",
+        "titulo": "CAPíTULO 03 · CAFÉEPROFFEE",
+        "itens": [
+          {
+            "titulo": "RECEITA 029 · CAFÉ GELADO CLÁSSICO",
+            "pagina": 59,
+            "tempo": "5 min",
+            "kcal": 199,
+            "proteina_g": 19.1
+          },
+          {
+            "titulo": "RECEITA 030 · CAFÉ E CANELA",
+            "pagina": 60,
+            "tempo": "5 min",
+            "kcal": 196,
+            "proteina_g": 18.6
+          },
+          {
+            "titulo": "RECEITA 031 · MOCHA GELADO",
+            "pagina": 61,
+            "tempo": "5 min",
+            "kcal": 222,
+            "proteina_g": 21
+          },
+          {
+            "titulo": "RECEITA 032 · PROFFEE DE BANANA",
+            "pagina": 62,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 275,
+            "proteina_g": 19.6
+          },
+          {
+            "titulo": "RECEITA 033 · CAFÉ COM AVEIA",
+            "pagina": 63,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 278,
+            "proteina_g": 21.9
+          },
+          {
+            "titulo": "RECEITA 034 · CAPUCCINO DE CACAU",
+            "pagina": 64,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 305,
+            "proteina_g": 21.3
+          },
+          {
+            "titulo": "RECEITA 035 · CAFÉ COM AMENDOIM",
+            "pagina": 65,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 308,
+            "proteina_g": 23.1
+          },
+          {
+            "titulo": "RECEITA 036 · CAFÉ COM BAUNILHA",
+            "pagina": 66,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 283,
+            "proteina_g": 19.3
+          },
+          {
+            "titulo": "RECEITA 037 · CAFÉ E MEL",
+            "pagina": 67,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 233
+          },
+          {
+            "titulo": "RECEITA 038 · MOCHA COM BANANA",
+            "pagina": 68,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 286,
+            "proteina_g": 21.6
+          },
+          {
+            "titulo": "RECEITA 039 · CAFÉ COM IOGURTE",
+            "pagina": 69,
+            "tempo": "5 min",
+            "kcal": 210,
+            "proteina_g": 19.8
+          },
+          {
+            "titulo": "RECEITA 040 · CAFÉ CREMOSO DE AVEIA",
+            "pagina": 70,
+            "tempo": "5 min",
+            "kcal": 381,
+            "proteina_g": 22.8
+          },
+          {
+            "titulo": "RECEITA 115 · CAFÉ COM COCO",
+            "pagina": 71,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 280,
+            "proteina_g": 20
+          },
+          {
+            "titulo": "RECEITA 116 · CAFÉ COM CASTANHA-DE-CAJU",
+            "pagina": 72,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 305,
+            "proteina_g": 22.5
+          },
+          {
+            "titulo": "RECEITA 117 · CAFÉ COM AVELÃ",
+            "pagina": 73,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 295,
+            "proteina_g": 21.4
+          },
+          {
+            "titulo": "RECEITA 118 · CAFÉ COM",
+            "pagina": 74,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 270,
+            "proteina_g": 19.8
+          },
+          {
+            "titulo": "RECEITA 119 · CAFÉ COM AMEIXA SECA",
+            "pagina": 75,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 260,
+            "proteina_g": 19.7
+          },
+          {
+            "titulo": "RECEITA 120 · CAFÉ COM RASPAS DE LARANJA",
+            "pagina": 76,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 200,
+            "proteina_g": 19.2
+          },
+          {
+            "titulo": "RECEITA 121 · CAFÉ COM CARDAMOMO",
+            "pagina": 77,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 200,
+            "proteina_g": 19.2
+          },
+          {
+            "titulo": "RECEITA 122 · CAFÉ COM GENGIBRE",
+            "pagina": 78,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 200,
+            "proteina_g": 19.2
+          },
+          {
+            "titulo": "RECEITA 123 · CAFÉ COM PASTA DE GERGELIM",
+            "pagina": 79,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290
+          },
+          {
+            "titulo": "RECEITA 124 · MOCHA coM coco",
+            "pagina": 80,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 300,
+            "proteina_g": 21.6
+          },
+          {
+            "titulo": "RECEITA 125 · CAFÉ COM BANANA E COCO",
+            "pagina": 81,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 335,
+            "proteina_g": 20.8
+          },
+          {
+            "titulo": "RECEITA 126 · MOCHA AMÊNDOAS",
+            "pagina": 82,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 305,
+            "proteina_g": 23.5
+          }
+        ]
+      },
+      {
+        "id": "capitulo-04-frutas",
+        "titulo": "CAPíTULO 04 · FRUTAS",
+        "itens": [
+          {
+            "titulo": "RECEITA 041 · BANANA COM AVEIA",
+            "pagina": 84,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 338,
+            "proteina_g": 21.2
+          },
+          {
+            "titulo": "RECEITA 042 · MORANGO COM IOGURTE",
+            "pagina": 85,
+            "tempo": "5 min",
+            "kcal": 262
+          },
+          {
+            "titulo": "RECEITA 043 · MANGA E CANELA",
+            "pagina": 86,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 271,
+            "proteina_g": 19.5
+          },
+          {
+            "titulo": "MAMÃO E LIMÃO",
+            "pagina": 87,
+            "tempo": "5 min",
+            "kcal": 253
+          },
+          {
+            "titulo": "RECEITA 045 · ABACAXI E HORTELÃ",
+            "pagina": 88,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 257,
+            "proteina_g": 20.2
+          },
+          {
+            "titulo": "RECEITA 046 · GOIABA CREMOSA",
+            "pagina": 89,
+            "tempo": "5 min",
+            "kcal": 297,
+            "proteina_g": 22.2
+          },
+          {
+            "titulo": "RECEITA 047 · MAÇÃ COM CANELA",
+            "pagina": 90,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 288,
+            "proteina_g": 21.2
+          },
+          {
+            "titulo": "RECEITA 048 · PERA E AVEIA",
+            "pagina": 91,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 331,
+            "proteina_g": 22.5
+          },
+          {
+            "titulo": "RECEITA 049 · ACEROLA E BANANA",
+            "pagina": 92,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290,
+            "proteina_g": 20.6
+          },
+          {
+            "titulo": "RECEITA 050 · MARACUJÁ IOGURTE",
+            "pagina": 93,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 263,
+            "proteina_g": 21.5
+          },
+          {
+            "titulo": "RECEITA 051 · MELÃO REFRESCANTE",
+            "pagina": 94,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 243,
+            "proteina_g": 20.1
+          },
+          {
+            "titulo": "RECEITA 052 · MELANCIA COM HORTELÃ",
+            "pagina": 95,
+            "tempo": "5 min",
+            "kcal": 258,
+            "proteina_g": 20.7
+          },
+          {
+            "titulo": "RECEITA 053 · BANANA E CACAU",
+            "pagina": 96,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 300,
+            "proteina_g": 22
+          },
+          {
+            "titulo": "RECEITA 054 · Mix DE FRUTAS",
+            "pagina": 97,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 305,
+            "proteina_g": 20.6
+          },
+          {
+            "titulo": "RECEITA 127 · BANANACOM ABACAXI",
+            "pagina": 98,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 310,
+            "proteina_g": 21.8
+          },
+          {
+            "titulo": "RECEITA 128 · MANGACOM MARACUJA",
+            "pagina": 99,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290,
+            "proteina_g": 21.1
+          },
+          {
+            "titulo": "RECEITA 129 · ABACAXI MARACUJÁ",
+            "pagina": 100,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 275,
+            "proteina_g": 21.5
+          },
+          {
+            "titulo": "RECEITA 130 · MAÇÃ COM GOIABA",
+            "pagina": 101,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290,
+            "proteina_g": 21.3
+          },
+          {
+            "titulo": "RECEITA 131 · PERA COM PÊSSEGO",
+            "pagina": 102,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 280,
+            "proteina_g": 21.4
+          },
+          {
+            "titulo": "RECEITA 132 · KIWI corti BANANA",
+            "pagina": 103,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 310,
+            "proteina_g": 22
+          },
+          {
+            "titulo": "RECEITA 133 · ABACATE corvi LIMÃO",
+            "pagina": 104,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290,
+            "proteina_g": 21.3
+          },
+          {
+            "titulo": "RECEITA 134 · MELÃO COM MORANGO",
+            "pagina": 105,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 260,
+            "proteina_g": 21.5
+          },
+          {
+            "titulo": "RECEITA 135 · MELANCIA COM ABACAXI",
+            "pagina": 106,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 275,
+            "proteina_g": 21.7
+          },
+          {
+            "titulo": "RECEITA 136 · ACEROLACOM MANGA",
+            "pagina": 107,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290
+          },
+          {
+            "titulo": "RECEITA 137 · GOIABA MARACUJÁ",
+            "pagina": 108,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 280,
+            "proteina_g": 21.7
+          },
+          {
+            "titulo": "RECEITA 138 · MAMÃO COM LARANJA",
+            "pagina": 109,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 280,
+            "proteina_g": 21.5
+          },
+          {
+            "titulo": "RECEITA 139 · BANANA AMORA",
+            "pagina": 110,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 300,
+            "proteina_g": 22.2
+          },
+          {
+            "titulo": "RECEITA 140 · FRA BOESA",
+            "pagina": 111,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 285,
+            "proteina_g": 21.4
+          },
+          {
+            "titulo": "RECEITA 141 · PÊSSEGO COM MARACUJÁ",
+            "pagina": 112,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 270,
+            "proteina_g": 21.5
+          },
+          {
+            "titulo": "RECEITA 142 · AMEIXA FRESCA COM PERA",
+            "pagina": 113,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290,
+            "proteina_g": 21.3
+          }
+        ]
+      },
+      {
+        "id": "capitulo-05-sobremesas-e-milkshake",
+        "titulo": "CAPíTULO 05 · SOBREMESAS · E MILKSHAKE",
+        "itens": [
+          {
+            "titulo": "RECEITA 055 · MILKSHAKE DE CHOCOLATE",
+            "pagina": 115,
+            "tempo": "5min",
+            "kcal": 233
+          },
+          {
+            "titulo": "RECEITA 056 · MORANGO E - CHOCOLATE",
+            "pagina": 116,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 274,
+            "proteina_g": 23.1
+          },
+          {
+            "titulo": "RECEITA 057 · CREME DE BANANA E CANELA",
+            "pagina": 117,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 361,
+            "proteina_g": 20.3
+          },
+          {
+            "titulo": "RECEITA 058 · BAUNILHA COM AVEIA",
+            "pagina": 118,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 278,
+            "proteina_g": 21.9
+          },
+          {
+            "titulo": "RECEITA 059 · SABOR PAÇOCA",
+            "pagina": 119,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 331,
+            "proteina_g": 24.6
+          },
+          {
+            "titulo": "RECEITA 060 · CHOCOLATE E AMENDOIM",
+            "pagina": 120,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 415,
+            "proteina_g": 25.3
+          },
+          {
+            "titulo": "RECEITA 061 · DOCE DE BANANA",
+            "pagina": 121,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 330,
+            "proteina_g": 22.1
+          },
+          {
+            "titulo": "RECEITA 062 · MILKSHAKE DE MORANGO",
+            "pagina": 122,
+            "porcoes": "1 garrafa",
+            "kcal": 235,
+            "proteina_g": 20.2
+          },
+          {
+            "titulo": "RECEITA 063 · MOCHA DE SOBREMESA",
+            "pagina": 123,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 310,
+            "proteina_g": 21.7
+          },
+          {
+            "titulo": "RECEITA 064 · MANGA COM BAUNILHA",
+            "pagina": 124,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 297,
+            "proteina_g": 21.2
+          },
+          {
+            "titulo": "RECEITA 065 · CHOCOLATE corvl AVEIA",
+            "pagina": 125,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 321,
+            "proteina_g": 24.5
+          },
+          {
+            "titulo": "RECEITA 066 · MELE CANELA",
+            "pagina": 126,
+            "tempo": "5min",
+            "porcoes": "1 garrafa",
+            "kcal": 329,
+            "proteina_g": 19.3
+          },
+          {
+            "titulo": "RECEITA 143 · coM coco",
+            "pagina": 127,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 300,
+            "proteina_g": 21.9
+          },
+          {
+            "titulo": "RECEITA 144 · coco coM BAUNILHA",
+            "pagina": 128,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 300,
+            "proteina_g": 20.1
+          },
+          {
+            "titulo": "RECEITA 145 · CHEESECAKE DE GOIABA",
+            "pagina": 129,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290,
+            "proteina_g": 22.9
+          },
+          {
+            "titulo": "RECEITA 146 · CHEESECAKE DE FRUAS VERMELHAS",
+            "pagina": 130,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 265,
+            "proteina_g": 22.9
+          },
+          {
+            "titulo": "RECEITA 147 · MAÇÃ COM DOCE DE LEITE",
+            "pagina": 131,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 310,
+            "proteina_g": 20.5
+          },
+          {
+            "titulo": "RECEITA 148 · BATIDA DE ARROZ-DOCE",
+            "pagina": 132,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 280,
+            "proteina_g": 20.6
+          },
+          {
+            "titulo": "RECEITA 149 · BATIDA DE CURAU",
+            "pagina": 133,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 270,
+            "proteina_g": 21.4
+          },
+          {
+            "titulo": "RECEITA 150 · ABÓBORA coM coco",
+            "pagina": 134,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 315,
+            "proteina_g": 21
+          },
+          {
+            "titulo": "RECEITA 151 · ALFARROBA coM coco",
+            "pagina": 135,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290,
+            "proteina_g": 20.3
+          },
+          {
+            "titulo": "RECEITA 152 · MORANGO COM COCO",
+            "pagina": 136,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 310,
+            "proteina_g": 20.8
+          },
+          {
+            "titulo": "RECEITA 153 · ABACAXI COM COCO",
+            "pagina": 137,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 325,
+            "proteina_g": 20.8
+          },
+          {
+            "titulo": "RECEITA 154 · MANJAR DE coco corti AMEIXA",
+            "pagina": 138,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 340,
+            "proteina_g": 20.5
+          }
+        ]
+      },
+      {
+        "id": "capitulo-06-sem-lactose",
+        "titulo": "CAPíTULO 06 · SEM LACTOSE",
+        "itens": [
+          {
+            "titulo": "RECEITA 067 · BANANA VEGETAL",
+            "pagina": 140,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 340,
+            "proteina_g": 20.1
+          },
+          {
+            "titulo": "RECEITA 068 · MORANGO VEGETAL",
+            "pagina": 141,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 292,
+            "proteina_g": 20
+          },
+          {
+            "titulo": "RECEITA 069 · CACAU VEGETAL",
+            "pagina": 142,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 289,
+            "proteina_g": 21.5
+          },
+          {
+            "titulo": "RECEITA 070 · MANGA VEGETAL",
+            "pagina": 143,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 334,
+            "proteina_g": 19.5
+          },
+          {
+            "titulo": "RECEITA 071 · CAFÉ VEGETAL",
+            "pagina": 144,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 262,
+            "proteina_g": 19.1
+          },
+          {
+            "titulo": "RECEITA 072 · MAMÃO VEGETAL",
+            "pagina": 145,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 316,
+            "proteina_g": 20
+          },
+          {
+            "titulo": "AVEIA VEGETAL",
+            "pagina": 146,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 360,
+            "proteina_g": 22.6
+          },
+          {
+            "titulo": "RECEITA 074 · AMENDOIM VEGETAL",
+            "pagina": 147,
+            "tempo": "5min",
+            "kcal": 371,
+            "proteina_g": 23.1
+          },
+          {
+            "titulo": "RECEITA 075 · ABACAXI VEGETAL",
+            "pagina": 148,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 320,
+            "proteina_g": 20.2
+          },
+          {
+            "titulo": "RECEITA 076 · MAÇÃ E CANELA VEGETAL",
+            "pagina": 149,
+            "tempo": "5 min",
+            "kcal": 318,
+            "proteina_g": 19.4
+          },
+          {
+            "titulo": "MARACUJÁ VEGETAL",
+            "pagina": 150,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 293,
+            "proteina_g": 19.7
+          },
+          {
+            "titulo": "RECEITA 078 · PERA VEGETAL",
+            "pagina": 151,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 315,
+            "proteina_g": 19.7
+          },
+          {
+            "titulo": "RECEITA 155 · CAJU LIMAO",
+            "pagina": 152,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 320,
+            "proteina_g": 20.8
+          },
+          {
+            "titulo": "RECEITA 156 · UVA ROXA CREMOSA",
+            "pagina": 153,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 335,
+            "proteina_g": 20.6
+          },
+          {
+            "titulo": "RECEITA 157 · AÇAÍ COM BANANA",
+            "pagina": 154,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 380,
+            "proteina_g": 21.2
+          },
+          {
+            "titulo": "RECEITA 158 · CUPUACUCOM BAUNILHA",
+            "pagina": 155,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 320,
+            "proteina_g": 20.5
+          },
+          {
+            "titulo": "RECEITA 159 · GRAVIOLA corvl coco",
+            "pagina": 156,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 380
+          },
+          {
+            "titulo": "RECEITA 160 · FRUTASVERMELHAS COM CHIA",
+            "pagina": 157,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 330,
+            "proteina_g": 21.7
+          },
+          {
+            "titulo": "RECEITA 161 · MANGA COM coco",
+            "pagina": 158,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 410,
+            "proteina_g": 20.8
+          },
+          {
+            "titulo": "RECEITA 162 · PERA corotf coco",
+            "pagina": 159,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 400,
+            "proteina_g": 21.1
+          },
+          {
+            "titulo": "ABACAXI ACEROLA",
+            "pagina": 160,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 330,
+            "proteina_g": 20.9
+          },
+          {
+            "titulo": "RECEITA 164 · MORANGO COM MARACUJÁ",
+            "pagina": 161,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 315,
+            "proteina_g": 20.9
+          },
+          {
+            "titulo": "RECEITA 165 · MELÃO COM MANGA",
+            "pagina": 162,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 345,
+            "proteina_g": 20.5
+          },
+          {
+            "titulo": "RECEITA 166 · PITAYA copti BANANA",
+            "pagina": 163,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 375,
+            "proteina_g": 21.3
+          },
+          {
+            "titulo": "RECEITA 167 · MACÁ COM DAMASCO",
+            "pagina": 164,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 375,
+            "proteina_g": 20.7
+          },
+          {
+            "titulo": "RECEITA 168 · AMORA COM COCO",
+            "pagina": 165,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 375,
+            "proteina_g": 21.8
+          }
+        ]
+      },
+      {
+        "id": "capitulo-07-pos-treino",
+        "titulo": "CAPíTULO 07 · PÓS-TREINO",
+        "itens": [
+          {
+            "titulo": "RECEITA 079 · BANANA, AVEIA E CACAU",
+            "pagina": 167,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 368,
+            "proteina_g": 23.9
+          },
+          {
+            "titulo": "RECEITA 080 · CHOCOLATE RÁPIDO",
+            "pagina": 168,
+            "tempo": "5min",
+            "porcoes": "1 garrafa",
+            "kcal": 226
+          },
+          {
+            "titulo": "RECEITA 081 · MORANGO E AMENDOIM",
+            "pagina": 169,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 352,
+            "proteina_g": 25.1
+          },
+          {
+            "titulo": "RECEITA 082 · MANGA E IOGURTE",
+            "pagina": 170,
+            "tempo": "5min",
+            "porcoes": "1 garrafa",
+            "kcal": 304,
+            "proteina_g": 21.2
+          },
+          {
+            "titulo": "RECEITA 083 · MOCHA coM AVEIA",
+            "pagina": 171,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 272,
+            "proteina_g": 22.4
+          },
+          {
+            "titulo": "RECEITA 084 · ACEROLA E MORANGO",
+            "pagina": 172,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 245,
+            "proteina_g": 20.4
+          },
+          {
+            "titulo": "RECEITA 085 · MAMÃO E CACAU",
+            "pagina": 173,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 295,
+            "proteina_g": 23.2
+          },
+          {
+            "titulo": "MELEAVEIA",
+            "pagina": 174,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 392
+          },
+          {
+            "titulo": "RECEITA 087 · GOIABAELIMÁO",
+            "pagina": 175,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 286,
+            "proteina_g": 21.9
+          },
+          {
+            "titulo": "RECEITA 088 · ABACAXI E GENGIBRE",
+            "pagina": 176,
+            "tempo": "5 min",
+            "kcal": 257,
+            "proteina_g": 20.2
+          },
+          {
+            "titulo": "RECEITA 089 · CAFÉ, AMENDOIM E CANELA",
+            "pagina": 177,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 374,
+            "proteina_g": 22.7
+          },
+          {
+            "titulo": "RECEITA 090 · MIX PÓS-TREINO",
+            "pagina": 178,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 331,
+            "proteina_g": 22.5
+          },
+          {
+            "titulo": "RECEITA 169 · MANGA COM CENOURA",
+            "pagina": 179,
+            "tempo": "5 min",
+            "kcal": 300
+          },
+          {
+            "titulo": "RECEITA 170 · MAMÃO COM MORANGO",
+            "pagina": 180,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 275,
+            "proteina_g": 21.7
+          },
+          {
+            "titulo": "RECEITA 171 · ABACAXI coroa BETERRABA",
+            "pagina": 181,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 275,
+            "proteina_g": 21.8
+          },
+          {
+            "titulo": "RECEITA 172 · BANANA COM COCO",
+            "pagina": 182,
+            "tempo": "5 min",
+            "kcal": 370,
+            "proteina_g": 22.2
+          },
+          {
+            "titulo": "RECEITA 173 · PÊSSEGO COM BANANA",
+            "pagina": 183,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 305,
+            "proteina_g": 21.8
+          },
+          {
+            "titulo": "LARANJACOM CENOURA",
+            "pagina": 184,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 265,
+            "proteina_g": 21.6
+          },
+          {
+            "titulo": "RECEITA 175 · ACEROLA GOIABA",
+            "pagina": 185,
+            "tempo": "5 min",
+            "kcal": 280,
+            "proteina_g": 21.9
+          },
+          {
+            "titulo": "RECEITA 176 · MANGACOM GOIABA",
+            "pagina": 186,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 310,
+            "proteina_g": 21.5
+          },
+          {
+            "titulo": "RECEITA 177 · PERA corti GENGIBRE",
+            "pagina": 187,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 280,
+            "proteina_g": 21.1
+          },
+          {
+            "titulo": "RECEITA 178 · UVA corti BANANA",
+            "pagina": 188,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 310,
+            "proteina_g": 21.7
+          },
+          {
+            "titulo": "MAÇÃ COM MANGA",
+            "pagina": 189,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 310,
+            "proteina_g": 20.9
+          },
+          {
+            "titulo": "RECEITA 180 · MAMÃO COM AMEIXA SECA",
+            "pagina": 190,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 310,
+            "proteina_g": 21.7
+          }
+        ]
+      },
+      {
+        "id": "capitulo-08-com-whey-protein",
+        "titulo": "CAPíTULO 08 · COM WHEY · PROTEIN",
+        "itens": [
+          {
+            "titulo": "RECEITA 181 · BANANA COM ABACATEEWHEY",
+            "pagina": 192,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 315,
+            "proteina_g": 31.4
+          },
+          {
+            "titulo": "KIWI IOGURTE E WHEY",
+            "pagina": 193,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 265,
+            "proteina_g": 33.6
+          },
+          {
+            "titulo": "RECEITA 183 · TANGERINACOM IOGURTE EWHEY",
+            "pagina": 194,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 255,
+            "proteina_g": 33.3
+          },
+          {
+            "titulo": "RECEITA 184 · MORANGO coM MANJERICAOEWHEY",
+            "pagina": 195,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 220,
+            "proteina_g": 30.7
+          },
+          {
+            "titulo": "RECEITA 185 · GOIABA COM MORANGOEWHW",
+            "pagina": 196,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 240,
+            "proteina_g": 31
+          },
+          {
+            "titulo": "RECEITA 186 · PÊSSEGO COM AVEIAEWHEY",
+            "pagina": 197,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290
+          },
+          {
+            "titulo": "RECEITA 187 · PERA AMÊNDOASEWffY",
+            "pagina": 198,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 330,
+            "proteina_g": 33.2
+          },
+          {
+            "titulo": "RECEITA 188 · CHOCOLATE COM AVELÃ E WHEY",
+            "pagina": 199,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 295
+          },
+          {
+            "titulo": "RECEITA 189 · BANANA COM UVAS-PASSAS E WHEY",
+            "pagina": 200,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 310,
+            "proteina_g": 31.3
+          },
+          {
+            "titulo": "RECEITA 190 · FIGO corti AMÊNDOAS E WHEY",
+            "pagina": 201,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 315,
+            "proteina_g": 33.6
+          },
+          {
+            "titulo": "RECEITA 191 · CAFÉ COM AMÊNDOASEWffY",
+            "pagina": 202,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 260
+          },
+          {
+            "titulo": "RECEITA 192 · MOCHA HORTELÃ E WHEY",
+            "pagina": 203,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 185,
+            "proteina_g": 28.2
+          },
+          {
+            "titulo": "CAFÉ",
+            "pagina": 204,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 235,
+            "proteina_g": 29.3
+          },
+          {
+            "titulo": "RECEITA 194 · CAFÉ COM NOZES, CANELAEWHEY",
+            "pagina": 205,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 270,
+            "proteina_g": 30.3
+          },
+          {
+            "titulo": "RECEITA 195 · CHEESECAKE DE LIMÃO corvi WHEY",
+            "pagina": 206,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 265,
+            "proteina_g": 36.7
+          },
+          {
+            "titulo": "RECEITA 196 · CHOCOLATE COM LAMNJAEWHEY",
+            "pagina": 207,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 225,
+            "proteina_g": 30.3
+          },
+          {
+            "titulo": "RECEITA 197 · CHOCOLATE COM AMEIXA EWHEY",
+            "pagina": 208,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 260,
+            "proteina_g": 30.3
+          },
+          {
+            "titulo": "RECEITA 198 · MILKSHAKE DE DOCE DE LEITE COM WHEY",
+            "pagina": 209,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 265,
+            "proteina_g": 31.2
+          },
+          {
+            "titulo": "RECEITA 199 · ABACATECOM MORANGOEWHEY",
+            "pagina": 210,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 280,
+            "proteina_g": 31.5
+          },
+          {
+            "titulo": "RECEITA 200 · BANANA COM BETERRABAEWHEY",
+            "pagina": 211,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 280,
+            "proteina_g": 31.4
+          }
+        ]
+      }
+    ]
+  },
+  "lista-compras": {
+    "modo": "paginas",
+    "itens": [
+      {
+        "titulo": "LISTA DE COMPRAS INTELIGENTE DE 7 DIAS",
+        "pagina": 1
+      },
+      {
+        "titulo": "SEUS 7 DIAS",
+        "pagina": 2
+      },
+      {
+        "titulo": "LISTA DE COMPRAS",
+        "pagina": 3
+      },
+      {
+        "titulo": "PREPARE SEM CORRERIA",
+        "pagina": 4
+      }
+    ]
+  },
+  "substituicoes": {
+    "modo": "paginas",
+    "itens": [
+      {
+        "titulo": "GUIA COM 30 SUBSTITUIÇÕES DE INGREDIENTES",
+        "pagina": 1
+      },
+      {
+        "titulo": "FRUTAS DO DIA A DIA",
+        "pagina": 2
+      },
+      {
+        "titulo": "FRUTAS E ACIDEZ",
+        "pagina": 3
+      },
+      {
+        "titulo": "BASES PROTEICAS",
+        "pagina": 4
+      },
+      {
+        "titulo": "TEXTURA E CREMOSIDADE",
+        "pagina": 5
+      },
+      {
+        "titulo": "SABORES E AROMAS",
+        "pagina": 6
+      },
+      {
+        "titulo": "ANTES DE SUBSTITUIR",
+        "pagina": 7
+      }
+    ]
+  },
+  "lanches-treino": {
+    "modo": "receitas",
+    "inicio": 3,
+    "fim": 22,
+    "fixas": [
+      {
+        "titulo": "20 LANCHES PROTEICOS PRÁTICOS",
+        "pagina": 1
+      },
+      {
+        "titulo": "COMO USAR",
+        "pagina": 2
+      },
+      {
+        "titulo": "OBSERVAÇÕES",
+        "pagina": 23
+      }
+    ],
+    "secoes": [
+      {
+        "id": "20-lanches-proteicos-de-pre-e-pos-treino",
+        "titulo": "20 Lanches Proteicos de Pré e Pós-Treino",
+        "itens": [
+          {
+            "titulo": "PANQUECA DE BANANA E AVEIA",
+            "pagina": 3,
+            "tempo": "12 min",
+            "porcoes": "1 porção",
+            "kcal": 384,
+            "proteina_g": 23.9
+          },
+          {
+            "titulo": "OMELETE DE FRANGO E TOMATE",
+            "pagina": 4,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 252,
+            "proteina_g": 31.7
+          },
+          {
+            "titulo": "SANDUÍCHE DE ATUM",
+            "pagina": 5,
+            "tempo": "5 min",
+            "porcoes": "1 porção",
+            "kcal": 241,
+            "proteina_g": 24.7
+          },
+          {
+            "titulo": "MUFFIN DE OVO E AVEIA",
+            "pagina": 6,
+            "tempo": "18 min",
+            "porcoes": "1 porção",
+            "kcal": 293,
+            "proteina_g": 21
+          },
+          {
+            "titulo": "IOGURTE, BANANA E AMENDOIM",
+            "pagina": 7,
+            "tempo": "5 min",
+            "porcoes": "1 porção",
+            "kcal": 365,
+            "proteina_g": 21.8
+          },
+          {
+            "titulo": "PATÊ DE SARDINHA NO PÃO",
+            "pagina": 8,
+            "tempo": "5 min",
+            "kcal": 275,
+            "proteina_g": 21.2
+          },
+          {
+            "titulo": "WRAP DE FRANGO E CENOURA",
+            "pagina": 9,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 278,
+            "proteina_g": 26.5
+          },
+          {
+            "titulo": "BOLINHO DE FRANGO E AVEIA",
+            "pagina": 10,
+            "tempo": "18 min",
+            "porcoes": "1 porção",
+            "kcal": 293,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "PÃO COM OVO E QUEIJO",
+            "pagina": 11,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 369,
+            "proteina_g": 24.6
+          },
+          {
+            "titulo": "AVEIA AMANHECIDA COM MORANGO",
+            "pagina": 12,
+            "tempo": "5 min",
+            "porcoes": "1 porção",
+            "kcal": 338,
+            "proteina_g": 22.3
+          },
+          {
+            "titulo": "CREPIOCA DE FRANGO",
+            "pagina": 13,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 288,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "GRÃO-DE-BICO COM OVO",
+            "pagina": 14,
+            "tempo": "12 min",
+            "porcoes": "1 porção",
+            "kcal": 317,
+            "proteina_g": 22
+          },
+          {
+            "titulo": "PANQUECA DE CACAU",
+            "pagina": 15,
+            "tempo": "12 min",
+            "porcoes": "1 porção",
+            "kcal": 337,
+            "proteina_g": 26.1
+          },
+          {
+            "titulo": "IOGURTE COM MAMÃO E AVEIA",
+            "pagina": 16,
+            "tempo": "5 min",
+            "porcoes": "1 porção",
+            "kcal": 338,
+            "proteina_g": 22.7
+          },
+          {
+            "titulo": "PÃO DE QUEIJO DE FRIGIDEIRA",
+            "pagina": 17,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 364,
+            "proteina_g": 21.6
+          },
+          {
+            "titulo": "CUSCUZ COM OVO E QUEIJO",
+            "pagina": 18,
+            "tempo": "15 min",
+            "porcoes": "1 porção",
+            "kcal": 379,
+            "proteina_g": 22.7
+          },
+          {
+            "titulo": "PATÊ DE FRANGO COM TORRADA",
+            "pagina": 19,
+            "tempo": "5 min",
+            "porcoes": "1 porção",
+            "kcal": 271
+          },
+          {
+            "titulo": "OVOS COM IOGURTE E TORRADA",
+            "pagina": 20,
+            "tempo": "12 min",
+            "porcoes": "1 porção",
+            "kcal": 276,
+            "proteina_g": 19.7
+          },
+          {
+            "titulo": "MINI PIZZA DE PÃO COM FRANGO",
+            "pagina": 21,
+            "tempo": "12 min",
+            "porcoes": "1 porção",
+            "kcal": 329,
+            "proteina_g": 30.6
+          },
+          {
+            "titulo": "BOWL DE BANANA E AMENDOIM",
+            "pagina": 22,
+            "tempo": "5 min",
+            "porcoes": "1 porção",
+            "kcal": 513,
+            "proteina_g": 27.1
+          }
+        ]
+      }
+    ]
+  },
+  "planner-semanal": {
+    "modo": "paginas",
+    "itens": [
+      {
+        "titulo": "PLANNER SEMANAL IMPRIMÍVEL",
+        "pagina": 1
+      },
+      {
+        "titulo": "MINHA SEMANA",
+        "pagina": 2
+      },
+      {
+        "titulo": "COMPRAS E ANOTAÇÕES",
+        "pagina": 3
+      }
+    ]
+  },
+  "batidas-express": {
+    "modo": "receitas",
+    "inicio": 3,
+    "fim": 22,
+    "fixas": [
+      {
+        "titulo": "20 BATIDAS EXPRESS DE 3 INGREDIENTES",
+        "pagina": 1
+      },
+      {
+        "titulo": "3 INGREDIENTES",
+        "pagina": 2
+      },
+      {
+        "titulo": "OBSERVAÇÕES",
+        "pagina": 23
+      }
+    ],
+    "secoes": [
+      {
+        "id": "20-batidas-express-de-3-ingredientes",
+        "titulo": "20 Batidas Express de 3 Ingredientes",
+        "itens": [
+          {
+            "titulo": "CAFÉ E COCO",
+            "pagina": 3,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 298,
+            "proteina_g": 20.1
+          },
+          {
+            "titulo": "MAÇÃ E CACAU",
+            "pagina": 4,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 278,
+            "proteina_g": 21.4
+          },
+          {
+            "titulo": "MAMÃO E AMENDOIM",
+            "pagina": 5,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 344,
+            "proteina_g": 23.5
+          },
+          {
+            "titulo": "ABACAXI E COCO",
+            "pagina": 6,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 356,
+            "proteina_g": 21.2
+          },
+          {
+            "titulo": "MARACUJÁ E BANANA",
+            "pagina": 7,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 291,
+            "proteina_g": 20.5
+          },
+          {
+            "titulo": "PERA E CANELA",
+            "pagina": 8,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 252,
+            "proteina_g": 19.7
+          },
+          {
+            "titulo": "GOIABA E MEL",
+            "pagina": 9,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 284,
+            "proteina_g": 20.2
+          },
+          {
+            "titulo": "MANGA E CACAU",
+            "pagina": 10,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 294,
+            "proteina_g": 21.5
+          },
+          {
+            "titulo": "BANANA E COCO",
+            "pagina": 11,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 376,
+            "proteina_g": 21.2
+          },
+          {
+            "titulo": "MELÃO E HORTELÃ",
+            "pagina": 12,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 243,
+            "proteina_g": 20.1
+          },
+          {
+            "titulo": "ACEROLA E AVEIA",
+            "pagina": 13,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 300,
+            "proteina_g": 22.5
+          },
+          {
+            "titulo": "CAFÉ E MEL",
+            "pagina": 14,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 236,
+            "proteina_g": 19.1
+          },
+          {
+            "titulo": "MAÇÃ E AMENDOIM",
+            "pagina": 15,
+            "tempo": "5min",
+            "porcoes": "1 garrafa",
+            "kcal": 364,
+            "proteina_g": 23.4
+          },
+          {
+            "titulo": "ABACATE E CANELA",
+            "pagina": 16,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 276,
+            "proteina_g": 20.1
+          },
+          {
+            "titulo": "MORANGO E LIMÃO",
+            "pagina": 17,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 235,
+            "proteina_g": 20.2
+          },
+          {
+            "titulo": "MAMÃO E MEL",
+            "pagina": 18,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 290,
+            "proteina_g": 20.1
+          },
+          {
+            "titulo": "PERA E AMENDOIM",
+            "pagina": 19,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 343,
+            "proteina_g": 23.1
+          },
+          {
+            "titulo": "MANGA E AVEIA",
+            "pagina": 20,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 350,
+            "proteina_g": 22.3
+          },
+          {
+            "titulo": "CACAU E COCO",
+            "pagina": 21,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 325,
+            "proteina_g": 22.5
+          },
+          {
+            "titulo": "ACEROLA E MEL",
+            "pagina": 22,
+            "tempo": "5 min",
+            "porcoes": "1 garrafa",
+            "kcal": 252,
+            "proteina_g": 19.7
+          }
+        ]
+      }
+    ]
+  },
+  "cafes": {
+    "modo": "receitas",
+    "inicio": 5,
+    "fim": 44,
+    "fixas": [
+      {
+        "titulo": "40 Cafés da Manhã Proteicos",
+        "pagina": 1
+      },
+      {
+        "titulo": "ÍNDICE",
+        "pagina": 2
+      },
+      {
+        "titulo": "Introdução",
+        "pagina": 3
+      },
+      {
+        "titulo": "Guia rápido",
+        "pagina": 4
+      },
+      {
+        "titulo": "Obrigado por fazer parte desta jornada!",
+        "pagina": 45
+      }
+    ],
+    "secoes": [
+      {
+        "id": "40-cafes-da-manha-proteicos",
+        "titulo": "40 Cafés da Manhã Proteicos",
+        "itens": [
+          {
+            "titulo": "Omelete Proteica de Frango e Queijo",
+            "pagina": 5,
+            "tempo": "15 min",
+            "porcoes": "2 porções",
+            "kcal": 290,
+            "proteina_g": 29
+          },
+          {
+            "titulo": "Ovos Mexidos Cremosos com Cottage",
+            "pagina": 6,
+            "tempo": "10 min",
+            "porcoes": "2 porções",
+            "kcal": 240,
+            "proteina_g": 20
+          },
+          {
+            "titulo": "Crepioca Proteica de Frango",
+            "pagina": 7,
+            "tempo": "15 min",
+            "porcoes": "1 porção",
+            "kcal": 320,
+            "proteina_g": 32
+          },
+          {
+            "titulo": "Tapioca com Ovo, Queijo e Frango",
+            "pagina": 8,
+            "tempo": "15 min",
+            "kcal": 320,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "Sanduíche Proteico de Ovo e Queijo",
+            "pagina": 9,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 320,
+            "proteina_g": 21
+          },
+          {
+            "titulo": "Omelete de Presunto, Queijo e Tomate",
+            "pagina": 10,
+            "tempo": "15 min",
+            "porcoes": "2 porções",
+            "kcal": 290,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Cuscuz Proteico com Ovos e Queijo",
+            "pagina": 11,
+            "tempo": "20 min",
+            "porcoes": "2 porções",
+            "kcal": 320,
+            "proteina_g": 20
+          },
+          {
+            "titulo": "Pão de Frigideira Proteico com Ovo",
+            "pagina": 12,
+            "tempo": "15 min",
+            "porcoes": "1 porção",
+            "kcal": 280,
+            "proteina_g": 22
+          },
+          {
+            "titulo": "Wrap de Ovo com Frango e Requeijão",
+            "pagina": 13,
+            "tempo": "15 min",
+            "porcoes": "2 porções",
+            "kcal": 320,
+            "proteina_g": 29
+          },
+          {
+            "titulo": "Muffin de Ovo com Frango e Queijo",
+            "pagina": 14,
+            "tempo": "35 min",
+            "porcoes": "6 porções",
+            "kcal": 150,
+            "proteina_g": 13
+          },
+          {
+            "titulo": "Panqueca Proteica de Banana e Canela",
+            "pagina": 15,
+            "tempo": "20 min",
+            "porcoes": "2 porções",
+            "kcal": 310,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Panqueca de Chocolate Proteica",
+            "pagina": 16,
+            "tempo": "15 min",
+            "porcoes": "2 porções",
+            "kcal": 320,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Panqueca de Morango com Whey",
+            "pagina": 17,
+            "tempo": "20 min",
+            "porcoes": "2 porções",
+            "kcal": 320,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "Waffle Proteico de Banana",
+            "pagina": 18,
+            "tempo": "15 min",
+            "porcoes": "2 porções",
+            "kcal": 280,
+            "proteina_g": 20
+          },
+          {
+            "titulo": "Waffle Proteico de Chocolate",
+            "pagina": 19,
+            "tempo": "15 min",
+            "porcoes": "2 porções",
+            "kcal": 320,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "French Toast Proteica",
+            "pagina": 20,
+            "tempo": "15 min",
+            "porcoes": "2 porções",
+            "kcal": 320,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Pão de Queijo Proteico",
+            "pagina": 21,
+            "tempo": "35 min",
+            "kcal": 120
+          },
+          {
+            "titulo": "Pão Proteico de Frigideira",
+            "pagina": 22,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 280,
+            "proteina_g": 22
+          },
+          {
+            "titulo": "Tostex Proteico de Frango e Queijo",
+            "pagina": 23,
+            "tempo": "15 min",
+            "porcoes": "1 porção",
+            "kcal": 320,
+            "proteina_g": 32
+          },
+          {
+            "titulo": "Mini Pizza Proteica de Café da Manhã",
+            "pagina": 24,
+            "tempo": "20 min",
+            "porcoes": "2 porções",
+            "kcal": 320,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Bowl de Iogurte Proteico com Morango",
+            "pagina": 25,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 290,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "Iogurte Proteico com Banana e Canela",
+            "pagina": 26,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 300,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Parfait Proteico de Morango",
+            "pagina": 27,
+            "tempo": "15 min",
+            "porcoes": "1 porção",
+            "kcal": 310,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "Bowl Proteico de Chocolate e Banana",
+            "pagina": 28,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 320,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "Creme Proteico de Mamão",
+            "pagina": 29,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 280,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Mousse Proteica de Morango para o Café da Manhã",
+            "pagina": 30,
+            "tempo": "15 min",
+            "porcoes": "1 porção",
+            "kcal": 290,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "Bowl Proteico de Manga com Iogurte",
+            "pagina": 31,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 300,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Iogurte Cremoso com Whey e Frutas Vermelhas",
+            "pagina": 32,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 290,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "Pudim Proteico de Chia com Morango",
+            "pagina": 33,
+            "tempo": "15 min",
+            "porcoes": "1 porção",
+            "kcal": 300,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "Creme Proteico de Banana com Cacau",
+            "pagina": 34,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 300,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Vitamina Proteica de Banana",
+            "pagina": 35,
+            "tempo": "5 min",
+            "porcoes": "1 porção",
+            "kcal": 280,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Shake Proteico de Morango",
+            "pagina": 36,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 280,
+            "proteina_g": 27
+          },
+          {
+            "titulo": "Shake de Café com Whey",
+            "pagina": 37,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 280,
+            "proteina_g": 25
+          },
+          {
+            "titulo": "Smoothie Proteico de Chocolate e Banana",
+            "pagina": 38,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 320,
+            "proteina_g": 26
+          },
+          {
+            "titulo": "Cappuccino Proteico Cremoso",
+            "pagina": 39,
+            "tempo": "10 min",
+            "porcoes": "1 porção",
+            "kcal": 220,
+            "proteina_g": 24
+          },
+          {
+            "titulo": "Bolo de Caneca Proteico de Chocolate",
+            "pagina": 40,
+            "tempo": "5 min",
+            "porcoes": "1 porção",
+            "kcal": 320,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "Bolo de Caneca Proteico de Banana",
+            "pagina": 41,
+            "tempo": "5 min",
+            "porcoes": "1 porção",
+            "kcal": 320,
+            "proteina_g": 28
+          },
+          {
+            "titulo": "Cookie Proteico de Café da Manhã",
+            "pagina": 42
+          },
+          {
+            "titulo": "Brownie Proteico de Caneca",
+            "pagina": 43,
+            "tempo": "5 min",
+            "porcoes": "1 porção",
+            "kcal": 320,
+            "proteina_g": 26
+          },
+          {
+            "titulo": "Cheesecake Proteico de Morango no Pote",
+            "pagina": 44,
+            "tempo": "15 min",
+            "porcoes": "2 porções",
+            "kcal": 280,
+            "proteina_g": 23
+          }
+        ]
+      }
+    ]
+  },
+  "air-fryer": {
+    "modo": "receitas",
+    "inicio": 5,
+    "fim": 44,
+    "fixas": [
+      {
+        "titulo": "Índice",
+        "pagina": 2
+      },
+      {
+        "titulo": "Introdução",
+        "pagina": 3
+      },
+      {
+        "titulo": "Guia rápido da Air Fryer",
+        "pagina": 4
+      },
+      {
+        "titulo": "Encerramento",
+        "pagina": 45
+      }
+    ],
+    "secoes": [
+      {
+        "id": "frango",
+        "titulo": "Receitas com frango",
+        "itens": [
+          {
+            "titulo": "Filé de Frango Empanado Proteico",
+            "pagina": 5,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 286,
+            "proteina_g": 39
+          },
+          {
+            "titulo": "Frango à Parmegiana Proteico",
+            "pagina": 6,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 312,
+            "proteina_g": 40
+          },
+          {
+            "titulo": "Iscas de Frango Crocantes com Páprica",
+            "pagina": 7,
+            "tempo": "25 min",
+            "porcoes": "4 porções",
+            "kcal": 248,
+            "proteina_g": 37
+          },
+          {
+            "titulo": "Nuggets Caseiros de Frango Proteicos",
+            "pagina": 8,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 274,
+            "proteina_g": 35
+          },
+          {
+            "titulo": "Frango Crocante com Parmesão",
+            "pagina": 9,
+            "tempo": "25 min",
+            "porcoes": "4 porções",
+            "kcal": 266,
+            "proteina_g": 38
+          },
+          {
+            "titulo": "Sobrecoxa Desossada Temperada",
+            "pagina": 10,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 298,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Espetinho de Frango com Legumes",
+            "pagina": 11,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 241,
+            "proteina_g": 35
+          },
+          {
+            "titulo": "Almôndegas de Frango Douradas",
+            "pagina": 12,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 259,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Hambúrguer Caseiro de Frango",
+            "pagina": 13,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 278,
+            "proteina_g": 35
+          },
+          {
+            "titulo": "Frango Recheado com Queijo e Espinafre",
+            "pagina": 14,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 304,
+            "proteina_g": 41
+          },
+          {
+            "titulo": "Iscas de Frango com Lemon Pepper",
+            "pagina": 25,
+            "tempo": "25 min",
+            "porcoes": "4 porções",
+            "kcal": 272,
+            "proteina_g": 37
+          },
+          {
+            "titulo": "Filé de Frango com Mostarda e Ervas",
+            "pagina": 26,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 286,
+            "proteina_g": 39
+          },
+          {
+            "titulo": "Sobrecoxa de Frango com Páprica",
+            "pagina": 27,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 312,
+            "proteina_g": 32
+          },
+          {
+            "titulo": "Nuggets de Frango Proteicos",
+            "pagina": 28,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 281,
+            "proteina_g": 35
+          },
+          {
+            "titulo": "Almôndegas de Frango na Air Fryer",
+            "pagina": 29,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 264,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Kafta de Frango com Hortelã",
+            "pagina": 30,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 258,
+            "proteina_g": 33
+          },
+          {
+            "titulo": "Espetinho de Frango com Legumes",
+            "pagina": 33,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 262,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Tirinhas de Frango ao Curry Suave",
+            "pagina": 34,
+            "tempo": "25 min",
+            "porcoes": "4 porções",
+            "kcal": 276,
+            "proteina_g": 36
+          },
+          {
+            "titulo": "Peito de Frango com Crosta de Parmesão",
+            "pagina": 35,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 289,
+            "proteina_g": 38
+          },
+          {
+            "titulo": "Hambúrguer de Frango com Aveia",
+            "pagina": 36,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 274,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Frango Recheado com Ricota e Espinafre",
+            "pagina": 43,
+            "tempo": "40 min",
+            "porcoes": "4 porções",
+            "kcal": 302,
+            "proteina_g": 40
+          },
+          {
+            "titulo": "Quibe de Frango na Air Fryer",
+            "pagina": 44,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 268,
+            "proteina_g": 33
+          }
+        ]
+      },
+      {
+        "id": "carne-bovina",
+        "titulo": "Receitas com carne bovina",
+        "itens": [
+          {
+            "titulo": "Hambúrguer de Patinho Proteico",
+            "pagina": 15,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 296,
+            "proteina_g": 33
+          },
+          {
+            "titulo": "Almôndegas de Patinho na Air Fryer",
+            "pagina": 16,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 284,
+            "proteina_g": 31
+          },
+          {
+            "titulo": "Kafta de Patinho com Ervas",
+            "pagina": 17,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 272,
+            "proteina_g": 31
+          },
+          {
+            "titulo": "Quibe Proteico Assado",
+            "pagina": 18,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 289,
+            "proteina_g": 30
+          },
+          {
+            "titulo": "Bolinho de Carne Proteico",
+            "pagina": 19,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 276,
+            "proteina_g": 29
+          },
+          {
+            "titulo": "Bife de Patinho Acebolado",
+            "pagina": 20,
+            "tempo": "25 min",
+            "porcoes": "4 porções",
+            "kcal": 248,
+            "proteina_g": 31
+          },
+          {
+            "titulo": "Espetinho de Carne com Pimentões",
+            "pagina": 21,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 258,
+            "proteina_g": 30
+          },
+          {
+            "titulo": "Carne em Tirinhas com Páprica",
+            "pagina": 22,
+            "tempo": "25 min",
+            "porcoes": "4 porções",
+            "kcal": 236,
+            "proteina_g": 31
+          },
+          {
+            "titulo": "Mini Rocambole de Carne Recheado",
+            "pagina": 23,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 301,
+            "proteina_g": 33
+          },
+          {
+            "titulo": "Polpetone Proteico Recheado com Queijo",
+            "pagina": 24,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 318,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Cubos de Patinho com Alho e Alecrim",
+            "pagina": 37,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 286,
+            "proteina_g": 32
+          },
+          {
+            "titulo": "Iscas de Patinho com Cebola Roxa",
+            "pagina": 38,
+            "tempo": "25 min",
+            "porcoes": "4 porções",
+            "kcal": 279,
+            "proteina_g": 31
+          }
+        ]
+      },
+      {
+        "id": "peixe-suina",
+        "titulo": "Receitas com peixe e carne suína",
+        "itens": [
+          {
+            "titulo": "Filé de Tilápia Crocante Proteico",
+            "pagina": 31,
+            "tempo": "25 min",
+            "porcoes": "4 porções",
+            "kcal": 248,
+            "proteina_g": 33
+          },
+          {
+            "titulo": "Lombo Suíno com Alho e Ervas",
+            "pagina": 32,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 298,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Salmão com Limão e Ervas",
+            "pagina": 39,
+            "tempo": "25 min",
+            "porcoes": "4 porções",
+            "kcal": 318,
+            "proteina_g": 30
+          },
+          {
+            "titulo": "Camarão com Páprica e Alho",
+            "pagina": 40,
+            "tempo": "20 min",
+            "porcoes": "4 porções",
+            "kcal": 214,
+            "proteina_g": 30
+          },
+          {
+            "titulo": "Filé Mignon Suíno com Mostarda",
+            "pagina": 42,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 295,
+            "proteina_g": 33
+          }
+        ]
+      },
+      {
+        "id": "lanches",
+        "titulo": "Lanches e opções proteicas",
+        "itens": [
+          {
+            "titulo": "Bolinho de Atum Proteico",
+            "pagina": 41,
+            "tempo": "30 min",
+            "porcoes": "4 porções",
+            "kcal": 246,
+            "proteina_g": 26
+          }
+        ]
+      }
+    ]
+  },
+  "marmitas": {
+    "modo": "receitas",
+    "inicio": 5,
+    "fim": 44,
+    "fixas": [
+      {
+        "titulo": "Marmitas Proteicas Congeláveis",
+        "pagina": 1
+      },
+      {
+        "titulo": "Índice",
+        "pagina": 2
+      },
+      {
+        "titulo": "Introdução",
+        "pagina": 3
+      },
+      {
+        "titulo": "Guia rápido de congelamento",
+        "pagina": 4
+      },
+      {
+        "titulo": "Agora ficou mais fácil comer bem",
+        "pagina": 45
+      }
+    ],
+    "secoes": [
+      {
+        "id": "40-marmitas-proteicas-congelaveis",
+        "titulo": "40 Marmitas Proteicas Congeláveis",
+        "itens": [
+          {
+            "titulo": "Frango Xadrez Proteico com Arroz",
+            "pagina": 5,
+            "tempo": "40 min",
+            "porcoes": "4 porções",
+            "kcal": 428,
+            "proteina_g": 38
+          },
+          {
+            "titulo": "Frango ao Molho de Tomate com Arroz e Feijão",
+            "pagina": 6,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 441,
+            "proteina_g": 39
+          },
+          {
+            "titulo": "Frango Desfiado Cremoso com Purê de Batata",
+            "pagina": 7,
+            "tempo": "50 min",
+            "porcoes": "4 porções",
+            "kcal": 462,
+            "proteina_g": 37
+          },
+          {
+            "titulo": "Frango Grelhado com Arroz e Legumes",
+            "pagina": 8,
+            "tempo": "40 min",
+            "porcoes": "4 porções",
+            "kcal": 418,
+            "proteina_g": 40
+          },
+          {
+            "titulo": "Strogonoff de Frango Proteico com Arroz",
+            "pagina": 9,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 456,
+            "proteina_g": 38
+          },
+          {
+            "titulo": "Escondidinho de Frango com Mandioca",
+            "pagina": 10,
+            "tempo": "55 min",
+            "porcoes": "4 porções",
+            "kcal": 472,
+            "proteina_g": 36
+          },
+          {
+            "titulo": "Frango Acebolado com Arroz e Feijão",
+            "pagina": 11,
+            "tempo": "40 min",
+            "porcoes": "4 porções",
+            "kcal": 438,
+            "proteina_g": 39
+          },
+          {
+            "titulo": "Frango com Creme de Milho e Arroz",
+            "pagina": 12,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 449,
+            "proteina_g": 37
+          },
+          {
+            "titulo": "Almôndegas de Frango ao Molho com Arroz",
+            "pagina": 13,
+            "tempo": "50 min",
+            "porcoes": "4 porções",
+            "kcal": 454,
+            "proteina_g": 40
+          },
+          {
+            "titulo": "Arroz de Forno Proteico com Frango e Legumes",
+            "pagina": 14,
+            "tempo": "55 min",
+            "porcoes": "4 porções",
+            "kcal": 468,
+            "proteina_g": 36
+          },
+          {
+            "titulo": "Patinho Moído com Arroz, Feijão e Cenoura",
+            "pagina": 15,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 446,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Picadinho de Carne com Legumes e Arroz",
+            "pagina": 16,
+            "tempo": "50 min",
+            "porcoes": "4 porções",
+            "kcal": 452,
+            "proteina_g": 35
+          },
+          {
+            "titulo": "Carne de Panela Desfiada com Purê de Batata",
+            "pagina": 17,
+            "tempo": "60 min",
+            "porcoes": "4 porções",
+            "kcal": 468,
+            "proteina_g": 36
+          },
+          {
+            "titulo": "Almôndegas de Patinho ao Sugo com Arroz",
+            "pagina": 18,
+            "tempo": "50 min",
+            "porcoes": "4 porções",
+            "kcal": 458,
+            "proteina_g": 37
+          },
+          {
+            "titulo": "Escondidinho de Carne Moída com Mandioca",
+            "pagina": 19,
+            "tempo": "55 min",
+            "porcoes": "4 porções",
+            "kcal": 474,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Carne Moída com Batata e Arroz",
+            "pagina": 20,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 444,
+            "proteina_g": 33
+          },
+          {
+            "titulo": "Carne Acebolada com Arroz e Feijão",
+            "pagina": 21,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 448,
+            "proteina_g": 36
+          },
+          {
+            "titulo": "Macarrão à Bolonhesa Proteico",
+            "pagina": 22,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 462,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Arroz Carreteiro Proteico com Carne Desfiada",
+            "pagina": 23,
+            "tempo": "55 min",
+            "porcoes": "4 porções",
+            "kcal": 466,
+            "proteina_g": 35
+          },
+          {
+            "titulo": "Panqueca de Carne ao Molho de Tomate",
+            "pagina": 24,
+            "tempo": "60 min",
+            "porcoes": "4 porções",
+            "kcal": 470,
+            "proteina_g": 33
+          },
+          {
+            "titulo": "Frango à Parmegiana Leve com Arroz",
+            "pagina": 25,
+            "tempo": "55 min",
+            "porcoes": "4 porções",
+            "kcal": 472
+          },
+          {
+            "titulo": "Fricassê de Frango Light com Arroz",
+            "pagina": 26,
+            "tempo": "40 min",
+            "porcoes": "4 porções",
+            "kcal": 412
+          },
+          {
+            "titulo": "Frango ao Curry Suave com Arroz",
+            "pagina": 27,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 452,
+            "proteina_g": 38
+          },
+          {
+            "titulo": "Carne Moída com Vagem e Arroz",
+            "pagina": 28,
+            "kcal": 412,
+            "proteina_g": 32
+          },
+          {
+            "titulo": "Estrogonofe de Carne Proteico com Arroz",
+            "pagina": 29,
+            "tempo": "40 min",
+            "porcoes": "4 porções",
+            "kcal": 438,
+            "proteina_g": 39
+          },
+          {
+            "titulo": "Iscas de Frango com Legumes e Purê de Batata",
+            "pagina": 30,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 412,
+            "proteina_g": 38
+          },
+          {
+            "titulo": "Bobó de Frango com Arroz",
+            "pagina": 31,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 462,
+            "proteina_g": 36
+          },
+          {
+            "titulo": "Filé de Frango ao Molho Madeira com Arroz e Ervilhas",
+            "pagina": 32,
+            "tempo": "40 min",
+            "porcoes": "4 porções",
+            "kcal": 462,
+            "proteina_g": 39
+          },
+          {
+            "titulo": "Carne de Panela com Batata e Arroz",
+            "pagina": 33,
+            "tempo": "50 min",
+            "porcoes": "4 porções",
+            "kcal": 512,
+            "proteina_g": 38
+          },
+          {
+            "titulo": "Lasanha de Abobrinha com Carne Moída",
+            "pagina": 34,
+            "tempo": "50 min",
+            "porcoes": "4 porções",
+            "kcal": 412,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Frango Desfiado com Abóbora e Arroz Integral",
+            "pagina": 35,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 428
+          },
+          {
+            "titulo": "Carne Moída com Abobrinha e Arroz",
+            "pagina": 36,
+            "tempo": "35 min",
+            "porcoes": "4 porções",
+            "kcal": 404,
+            "proteina_g": 33
+          },
+          {
+            "titulo": "Kafta Assada com Arroz e Legumes",
+            "pagina": 37,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 439,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Escondidinho de Patinho com Batata-doce",
+            "pagina": 38,
+            "tempo": "55 min",
+            "porcoes": "4 porções",
+            "kcal": 446,
+            "proteina_g": 35
+          },
+          {
+            "titulo": "Frango Cremoso com Brócolis e Arroz",
+            "pagina": 39,
+            "tempo": "40 min",
+            "porcoes": "4 porções",
+            "kcal": 421,
+            "proteina_g": 39
+          },
+          {
+            "titulo": "Almôndegas de Patinho ao Molho com Purê",
+            "pagina": 40,
+            "tempo": "55 min",
+            "porcoes": "4 porções",
+            "kcal": 452,
+            "proteina_g": 34
+          },
+          {
+            "titulo": "Frango com Lentilha e Arroz",
+            "pagina": 41,
+            "tempo": "45 min",
+            "porcoes": "4 porções",
+            "kcal": 433
+          },
+          {
+            "titulo": "Filé de Frango ao Molho de Mostarda com Arroz",
+            "pagina": 42,
+            "tempo": "40 min",
+            "porcoes": "4 porções",
+            "kcal": 438,
+            "proteina_g": 39
+          },
+          {
+            "titulo": "Quibe de Forno com Arroz e Legumes",
+            "pagina": 43,
+            "tempo": "55 min",
+            "porcoes": "4 porções",
+            "kcal": 447,
+            "proteina_g": 33
+          },
+          {
+            "titulo": "Tirinhas de Patinho com Brócolis e Arroz Integral",
+            "pagina": 44,
+            "tempo": "40 min",
+            "porcoes": "4 porções",
+            "kcal": 418,
+            "proteina_g": 39
+          }
+        ]
+      }
+    ]
+  }
+}

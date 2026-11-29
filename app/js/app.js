@@ -13,11 +13,19 @@
   const icon = name => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[name] || paths.book}"/></svg>`;
   const money = n => new Intl.NumberFormat(cfg.localidade, {style:'currency',currency:cfg.moeda}).format(n);
   const purchase = (item, label = 'Conhecer') => item.link?.trim() ? `<a class="btn pink" href="${esc(item.link)}" target="_blank" rel="noopener noreferrer">${label} ›</a>` : '';
-  let library = [], search = [], email = store.get('email', ''), granted = new Set(store.get('acessos', [])), installPrompt = null, reader = null, installTimer;
+  let sumarios = {}, library = [], search = [], email = store.get('email', ''), granted = new Set(store.get('acessos', [])), installPrompt = null, reader = null, installTimer;
   const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   const ios = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const inApp = () => /Instagram|FBAN|FBAV|WhatsApp/i.test(navigator.userAgent);
   const allowed = d => d.acesso === 'core' || granted.has(d.acesso.split(':')[1]);
+  const SMALL = new Set(['e','de','da','do','das','dos','com','sem','na','no','em','para','a','o','à','ao','ou']);
+  const fixNoise = t => String(t||'').replace(/^\s*[—–·•\-]+\s*/,'').replace(/\be\s+[—–·•\-]\s+/gi,'e ').replace(/\s[—–·•\-]\s/g,' ').replace(/\s{2,}/g,' ').trim();
+  const nice = t => { t = fixNoise(String(t||'').replace(/^RECEITA\s*\d+\s*[—–·•\-]*\s*/i,'')); if (t === t.toUpperCase() && t !== t.toLowerCase()) t = t.toLowerCase().split(' ').map((w,i)=> i>0&&SMALL.has(w)?w:w.charAt(0).toUpperCase()+w.slice(1)).join(' '); return t.replace(/^Café\s*e?\s*proffee$/i,'Café e Proffee'); };
+  const chapter = t => { const m = String(t||'').match(/CAP[ÍI]TULO\s*(\d+)\s*[—–·•\-]*\s*(.*)/i); return m ? { eyebrow:'Capítulo '+Number(m[1]), name:nice(m[2]) } : { eyebrow:'', name:nice(t) }; };
+  const recNum = it => { const m = String(it.titulo||'').match(/^RECEITA\s*(\d+)/i); return it.numero ?? (m ? Number(m[1]) : null); };
+  const meta = it => [it.tempo, it.porcoes, it.kcal ? it.kcal+' kcal' : '', it.proteina_g ? Math.round(it.proteina_g)+' g proteína' : ''].filter(Boolean).join(' · ');
+  const hasList = id => !!sumarios[id];
+  const lastRead = () => { const u = store.get('ultimo', null), d = u && getDoc(u.id); return d && allowed(d) && d.existe && u.p > 1 ? { d, p:u.p } : null; };
   const getDoc = id => library.find(d => d.id === id);
   function consumeGrants() {
     const url = new URL(location.href), value = url.searchParams.get('liberar');
@@ -37,7 +45,7 @@
   function book(d) {
     const unlocked = allowed(d), canRead = unlocked && d.existe;
     const inside = `<div class="cover">${d.thumbnail?`<img src="${d.thumbnail}" alt="${esc(d.titulo)}" loading="lazy" width="300" height="400">`:'<div class="empty">Em breve</div>'}${!unlocked?`<span class="lock">${icon('lock')}</span>`:''}</div><h3>${esc(d.titulo)}</h3><small>${d.paginas} páginas</small>${unlocked&&!d.existe?'<span class="soon">Em breve</span>':''}`;
-    return canRead ? `<a class="book" href="${BASE}/ler/${d.id}?p=${store.get('pagina:'+d.id,1)}">${inside}</a>` : !unlocked && cfg.biblioteca.link ? `<a class="book" href="${esc(cfg.biblioteca.link)}" target="_blank" rel="noopener noreferrer">${inside}</a>` : `<div class="book">${inside}</div>`;
+    return canRead ? `<a class="book" href="${hasList(d.id)?BASE+'/livro/'+d.id:BASE+'/ler/'+d.id+'?p='+store.get('pagina:'+d.id,1)}">${inside}</a>` : !unlocked && cfg.biblioteca.link ? `<a class="book" href="${esc(cfg.biblioteca.link)}" target="_blank" rel="noopener noreferrer">${inside}</a>` : `<div class="book">${inside}</div>`;
   }
   const grid = (docs, compact = false) => `<div class="books ${compact?'compact':''}">${docs.map(book).join('')}</div>`;
   function promo() {
@@ -47,12 +55,13 @@
   }
   function home() {
     const hour = new Date().getHours(), greeting = hour < 12 ? 'Bom dia!' : hour < 18 ? 'Boa tarde!' : 'Boa noite!';
-    const d = getDoc('batidas'), page = store.get('pagina:batidas', 1);
-    const principal = `<section class="section"><h2 style="margin-bottom:12px">Livro principal</h2><article class="principal"><img src="${d.thumbnail}" alt="${esc(d.titulo)}"><div><div class="eyebrow">SEU LIVRO</div><h3>${esc(d.titulo)}</h3><p>${esc(d.subtitulo)}</p><p>${d.paginas} páginas</p>${d.existe?`<a class="btn" href="${BASE}/ler/batidas?p=${page}">${icon('book')}${page>1?`Continuar da página ${page}`:'Ler agora'}</a>`:'<span class="soon">Em breve</span>'}</div></article></section>`;
+    const d = getDoc('batidas');
+    const principal = `<section class="section"><h2 style="margin-bottom:12px">Livro principal</h2><article class="principal"><img src="${d.thumbnail}" alt="${esc(d.titulo)}"><div><div class="eyebrow">SEU LIVRO</div><h3>${esc(d.titulo)}</h3><p>${esc(d.subtitulo)}</p><p>200 receitas · ${d.paginas} páginas</p>${d.existe?`<div class="actions"><a class="btn" href="${BASE}/livro/batidas">${icon('book')}Ver as 200 receitas</a><a class="btn ghost" href="${BASE}/ler/batidas?p=1">Abrir PDF inteiro</a></div>`:'<span class="soon">Em breve</span>'}</div></article></section>`;
+    const lr = lastRead(), continuar = lr ? `<section class="section"><a class="continue" href="${BASE}/ler/${lr.d.id}?p=${lr.p}"><img src="${lr.d.thumbnail}" alt=""><div><span class="eyebrow">CONTINUAR DE ONDE PAROU</span><h3>${esc(lr.d.titulo)}</h3><small>Página ${lr.p} de ${lr.d.paginas}</small></div><span class="go">${icon('play')}</span></a></section>` : '';
     const bonus = `<section class="section"><div class="section-head"><div><h2>Seus bônus</h2><p>Presentes que vieram com o seu livro.</p></div><a href="${BASE}/bonus">Ver todos ›</a></div>${grid(library.filter(d=>d.tipo==='bonus'),true)}</section>`;
     const extras = library.filter(d=>d.tipo==='extra'&&allowed(d));
     const pack = library.filter(d=>d.tipo==='colecao'&&allowed(d));
-    shell(`<button class="bell" aria-label="Notificações">${icon('bell')}</button><div class="hello">${greeting}</div><h1>Seus livros</h1><p>${esc(email)}</p><a href="${BASE}/buscar" class="searchbox">${icon('search')}<span style="font-size:12px;padding:13px 0">Buscar receita ou ingrediente...</span></a>`, '', principal + promo() + bonus + (extras.length?`<section class="section"><div class="section-head"><div><h2>Seus livros extras</h2><p>Comprados à parte, liberados para você.</p></div></div>${grid(extras,true)}</section>`:'')+(pack.length?`<section class="section"><h2>Biblioteca Completa</h2>${grid(pack)}</section>`:''), {home:true});
+    shell(`<button class="bell" aria-label="Notificações">${icon('bell')}</button><div class="hello">${greeting}</div><h1>Seus livros</h1><p>${esc(email)}</p><a href="${BASE}/buscar" class="searchbox">${icon('search')}<span style="font-size:12px;padding:13px 0">Buscar receita ou ingrediente...</span></a>`, '', principal + continuar + promo() + bonus + (extras.length?`<section class="section"><div class="section-head"><div><h2>Seus livros extras</h2><p>Comprados à parte, liberados para você.</p></div></div>${grid(extras,true)}</section>`:'')+(pack.length?`<section class="section"><h2>Biblioteca Completa</h2>${grid(pack)}</section>`:''), {home:true});
   }
   function searchPage() {
     shell('<h1>Buscar receita</h1>','Pelo nome ou por um ingrediente que você tem em casa.',`<label class="searchbox">${icon('search')}<input id="recipe-search" aria-label="Buscar receita ou ingrediente" placeholder="Ex.: banana, whey, morango..." autocomplete="off" type="search"></label><p class="search-title">Sugestões</p><div class="suggestions">${['Banana','Morango','Whey','Café','Sem lactose','Pós-treino','Chocolate','Aveia','Pasta de amendoim','Abacate'].map(s=>`<button class="chip" data-chip="${s}">${s}</button>`).join('')}</div><p class="counter" id="counter"></p><div class="results" id="results"></div>`,{narrow:true,center:true});
@@ -85,13 +94,26 @@
     if(!email){login();return;}
     const path = rel();
     if(path.startsWith('/ler/')) {openReader(decodeURIComponent(path.split('/')[2]));return;}
-    if(path==='/bonus') shell('<h1>Seus bônus</h1>','Materiais exclusivos que vieram com o seu livro.',grid(library.filter(d=>d.tipo==='bonus')));
+    if(path.startsWith('/livro/')) bookPage(decodeURIComponent(path.split('/')[2]));
+    else if(path==='/bonus') shell('<h1>Seus bônus</h1>','Materiais exclusivos que vieram com o seu livro.',grid(library.filter(d=>d.tipo==='bonus')));
     else if(path==='/buscar') searchPage();
     else if(path==='/loja'||path==='/mais'||path.startsWith('/mais/')) shop();
     else if(path==='/instalar') installPage();
     else home();
     window.scrollTo(0,0);
     startPrompts();
+  }
+  function bookPage(id) {
+    const d = getDoc(id), sm = sumarios[id];
+    if (!d || !allowed(d) || !d.existe) { go(!d || allowed(d) ? '/' : '/loja'); return; }
+    if (!sm) { go('/ler/' + id + '?p=1'); return; }
+    const lr = lastRead(), cont = lr && lr.d.id === id ? lr : null;
+    const total = sm.modo === 'receitas' ? (sm.secoes||[]).reduce((n, x) => n + x.itens.length, 0) : (sm.itens||[]).length;
+    const row = it => { const n = recNum(it), m = meta(it), t = nice(it.titulo); return `<a class="rec" data-t="${esc(normalize(t))}" href="${BASE}/ler/${d.id}?p=${it.pagina}"><b class="num">${n != null ? String(n).padStart(3,'0') : 'p.'+it.pagina}</b><div><h3>${esc(t)}</h3>${m?`<small>${esc(m)}</small>`:`<small>Página ${it.pagina}</small>`}</div><span class="chev">›</span></a>`; };
+    const secoes = sm.modo === 'receitas' ? sm.secoes.map(x => { const c = chapter(x.titulo), unica = sm.secoes.length === 1; return `<section class="sec">${unica?'':`<div class="sec-head"><div>${c.eyebrow?`<span class="eyebrow">${esc(c.eyebrow.toUpperCase())}</span>`:''}<h2>${esc(c.name)}</h2></div><small>${x.itens.length} receitas</small></div>`}<div class="recs">${x.itens.map(row).join('')}</div></section>`; }).join('') : `<section class="sec"><div class="recs">${(sm.itens||[]).map(row).join('')}</div></section>`;
+    const fixas = (sm.fixas||[]).filter(f => !/^cap[íi]tulo/i.test(f.titulo)).slice(0,4);
+    const unidade = sm.modo === 'receitas' ? 'receitas' : 'páginas';
+    shell(`<h1>${esc(d.titulo)}</h1>`, sm.modo === 'receitas' ? `${total} receitas · ${d.paginas} páginas` : `${d.paginas} páginas`, `<div class="book-actions"><a class="btn" href="${BASE}/ler/${d.id}?p=${cont?cont.p:1}">${icon('book')}${cont?'Continuar da página '+cont.p:'Abrir PDF inteiro'}</a>${cont?`<a class="btn ghost" href="${BASE}/ler/${d.id}?p=1">Abrir PDF inteiro</a>`:''}<a class="btn ghost" download="${esc(d.titulo)}.pdf" href="${d.download}">${icon('download')}Baixar PDF (${d.pdf_mb} MB)</a></div>${fixas.length?`<div class="fixas">${fixas.map(f=>`<a class="chip" href="${BASE}/ler/${d.id}?p=${f.pagina}">${esc(nice(f.titulo))}</a>`).join('')}</div>`:''}${sm.modo==='receitas'&&total>12?`<label class="searchbox book-filter">${icon('search')}<input id="book-filter" type="search" placeholder="Buscar nesta lista..." autocomplete="off" aria-label="Buscar nesta lista"></label>`:''}<p class="counter" id="book-count"></p><div id="book-list">${secoes}</div><p class="empty-filter" id="book-empty" hidden>Nenhuma receita encontrada.</p>`, {narrow:true});
   }
   function go(path) { history.pushState({},'',(path===BASE||path.startsWith(BASE+'/'))?path:BASE+path);route(); }
   function openReader(id) {
@@ -100,7 +122,7 @@
     const requested=Number(new URLSearchParams(location.search).get('p'))||store.get('pagina:'+id,1);
     reader={doc:d,page:Math.max(1,Math.min(d.paginas,requested)),mode:innerWidth<768?'page':'spread',zoom:100};
     overlay.innerHTML='';clearTimeout(installTimer);
-    app.innerHTML=`<main class="reader"><header class="reader-top"><div class="reader-head"><a class="back" href="${BASE}/" aria-label="Voltar">${icon('back')}</a><div><div class="reader-title">${esc(d.titulo)}</div><label class="page-label">Página <input id="page-number" type="number" min="1" max="${d.paginas}" aria-label="Página"><span id="spread-end"></span> de ${d.paginas}</label></div><a class="btn pink download" download="${d.id}.pdf" href="${d.download}">${icon('download')}Baixar PDF (${d.pdf_mb} MB)</a></div><div class="reader-tools" aria-label="Modos de leitura">${[['width','Largura'],['page','Página'],['spread','2 pág.'],['zoom','Zoom']].map(([key,label])=>`<button data-mode="${key}">${label}</button>`).join('')}<div class="zoom-tools"><button data-zoom="-10" aria-label="Diminuir zoom">−</button><span id="zoom-value">100%</span><button data-zoom="10" aria-label="Aumentar zoom">+</button></div></div></header><div class="viewport" id="viewport"><div class="pages" id="pages"></div></div><footer class="reader-bottom"><div class="reader-bottom-inner"><button data-turn="-1">‹ &nbsp;Anterior</button><input id="progress" type="range" min="1" max="${d.paginas}" aria-label="Progresso da leitura"><button data-turn="1">Próxima &nbsp;›</button></div></footer></main>`;
+    app.innerHTML=`<main class="reader"><header class="reader-top"><div class="reader-head"><a class="back" href="${hasList(d.id)?BASE+'/livro/'+d.id:BASE+'/'}" aria-label="Voltar">${icon('back')}</a><div><div class="reader-title">${esc(d.titulo)}</div><label class="page-label">Página <input id="page-number" type="number" min="1" max="${d.paginas}" aria-label="Página"><span id="spread-end"></span> de ${d.paginas}</label></div><a class="btn pink download" download="${d.id}.pdf" href="${d.download}">${icon('download')}Baixar PDF (${d.pdf_mb} MB)</a></div><div class="reader-tools" aria-label="Modos de leitura">${[['width','Largura'],['page','Página'],['spread','2 pág.'],['zoom','Zoom']].map(([key,label])=>`<button data-mode="${key}">${label}</button>`).join('')}<div class="zoom-tools"><button data-zoom="-10" aria-label="Diminuir zoom">−</button><span id="zoom-value">100%</span><button data-zoom="10" aria-label="Aumentar zoom">+</button></div></div></header><div class="viewport" id="viewport"><div class="pages" id="pages"></div></div><footer class="reader-bottom"><div class="reader-bottom-inner"><button data-turn="-1">‹ &nbsp;Anterior</button><input id="progress" type="range" min="1" max="${d.paginas}" aria-label="Progresso da leitura"><button data-turn="1">Próxima &nbsp;›</button></div></footer></main>`;
     drawPages();
     let touch=null;
     document.querySelector('#viewport').addEventListener('touchstart',e=>{touch=e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null;},{passive:true});
@@ -120,7 +142,7 @@
     document.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('selected',b.dataset.mode===mode);b.setAttribute('aria-pressed',String(b.dataset.mode===mode));});
     document.querySelector('[data-turn="-1"]').disabled=p===1;
     document.querySelector('[data-turn="1"]').disabled=p+count-1===d.paginas;
-    store.set('pagina:'+d.id,p);
+    store.set('pagina:'+d.id,p);store.set('ultimo',{id:d.id,p});
     history.replaceState({},'',`${BASE}/ler/${d.id}?p=${p}`);
     document.querySelector('#viewport').scrollTo(0,0);
     for(let n=Math.max(1,p-2);n<=Math.min(d.paginas,p+count+2);n++)if(n<p||n>=p+count){const im=new Image();im.src=pageUrl(d.id,n);}
@@ -168,7 +190,7 @@
     }
   });
   document.addEventListener('submit',e=>{if(e.target.id==='login-form'){e.preventDefault();email=document.querySelector('#email').value.trim();store.set('email',email);route();}});
-  document.addEventListener('input',e=>{if(e.target.id==='recipe-search')updateResults(e.target.value);if(e.target.id==='progress')setPage(e.target.value);});
+  document.addEventListener('input',e=>{if(e.target.id==='book-filter'){const q=normalize(e.target.value).trim();let n=0;document.querySelectorAll('#book-list .rec').forEach(r=>{const ok=!q||r.dataset.t.includes(q);r.hidden=!ok;if(ok)n++;});document.querySelectorAll('#book-list .sec').forEach(sec=>{sec.hidden=![...sec.querySelectorAll('.rec')].some(r=>!r.hidden);});document.querySelector('#book-empty').hidden=n>0;document.querySelector('#book-count').textContent=q?n+' resultado'+(n===1?'':'s'):'';}if(e.target.id==='recipe-search')updateResults(e.target.value);if(e.target.id==='progress')setPage(e.target.value);});
   document.addEventListener('change',e=>{if(e.target.id==='page-number')setPage(e.target.value);});
   document.addEventListener('keydown',e=>{
     if(overlay.innerHTML){if(e.key==='Escape'){if(overlay.querySelector('[data-dismiss-install]'))dismissInstall();else{overlay.innerHTML='';scheduleInstall();}}if(e.key==='Tab'){const focusable=[...overlay.querySelectorAll('button,a,input')];if(focusable.length){if(e.shiftKey&&document.activeElement===focusable[0]){e.preventDefault();focusable.at(-1).focus();}else if(!e.shiftKey&&document.activeElement===focusable.at(-1)){e.preventDefault();focusable[0].focus();}}}return;}
@@ -177,6 +199,6 @@
   });
   addEventListener('popstate',route);
   consumeGrants();
-  Promise.all([BASE+'/data/library.json',BASE+'/data/search-index.json'].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error(url);return r.json();}))).then(([docs,index])=>{library=docs.map(fixPaths);search=index;route();}).catch(()=>{app.innerHTML='<main class="empty"><h1>200 Batidas Proteicas</h1><button class="btn" onclick="location.reload()">Entrar</button></main>';});
+  Promise.all([BASE+'/data/library.json',BASE+'/data/search-index.json'].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error(url);return r.json();})).concat(fetch(BASE+'/data/sumarios.json').then(r=>r.ok?r.json():{}).catch(()=>({})))).then(([docs,index,sum])=>{sumarios=sum||{};library=docs.map(fixPaths);search=index;route();}).catch(()=>{app.innerHTML='<main class="empty"><h1>200 Batidas Proteicas</h1><button class="btn" onclick="location.reload()">Entrar</button></main>';});
   if('serviceWorker' in navigator)navigator.serviceWorker.register(BASE+'/sw.js',{scope:BASE+'/'}).catch(()=>{});
 })();

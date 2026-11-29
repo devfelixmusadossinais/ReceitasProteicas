@@ -1,7 +1,7 @@
 const BASE='/app';
-const VERSION='batidas-v2';
+const VERSION='batidas-v3';
 const SHELL=VERSION+'-app', PAGES=VERSION+'-pages';
-const APP=['/','/index.html','/css/app.css','/js/config.js','/js/app.js','/manifest.webmanifest','/data/library.json','/data/search-index.json','/files/assets/icon-192.png','/files/assets/icon-512.png','/files/assets/vitrine-cozinha-perfeita.webp'].map(p=>BASE+p);
+const APP=['/','/index.html','/css/app.css','/js/config.js','/js/app.js','/manifest.webmanifest','/data/library.json','/data/search-index.json','/data/sumarios.json','/files/assets/icon-192.png','/files/assets/icon-512.png','/files/assets/vitrine-cozinha-perfeita.webp'].map(p=>BASE+p);
 const INDEX=BASE+'/index.html';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(SHELL).then(c=>c.addAll(APP)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('batidas-')&&![SHELL,PAGES].includes(k)).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});

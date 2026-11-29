@@ -21,11 +21,11 @@
     "acesso": "core",
     "paginas": 4,
     "pdf": "Bônus 1 - Lista de Compras Inteligente de 7 Dias.pdf",
-    "existe": false,
-    "proporcao": 0.707,
-    "pdf_mb": 0,
+    "existe": true,
+    "proporcao": 0.70707,
+    "pdf_mb": 0.4,
     "thumbnail": "/files/thumbs/lista-compras.webp",
-    "download": null
+    "download": "/files/pdf/lista-compras.pdf"
   },
   {
     "id": "substituicoes",
@@ -35,11 +35,11 @@
     "acesso": "core",
     "paginas": 7,
     "pdf": "Bônus 2 - Guia com 30 Substituições de Ingredientes.pdf",
-    "existe": false,
-    "proporcao": 0.707,
-    "pdf_mb": 0,
+    "existe": true,
+    "proporcao": 0.70707,
+    "pdf_mb": 0.6,
     "thumbnail": "/files/thumbs/substituicoes.webp",
-    "download": null
+    "download": "/files/pdf/substituicoes.pdf"
   },
   {
     "id": "lanches-treino",
@@ -49,11 +49,11 @@
     "acesso": "core",
     "paginas": 23,
     "pdf": "Bônus 3 - 20 Lanches Proteicos Práticos de Pré e Pós-Treino.pdf",
-    "existe": false,
-    "proporcao": 0.707,
-    "pdf_mb": 0,
+    "existe": true,
+    "proporcao": 0.70707,
+    "pdf_mb": 4.6,
     "thumbnail": "/files/thumbs/lanches-treino.webp",
-    "download": null
+    "download": "/files/pdf/lanches-treino.pdf"
   },
   {
     "id": "planner-semanal",
@@ -63,11 +63,11 @@
     "acesso": "core",
     "paginas": 3,
     "pdf": "Bônus 4 - Planner Semanal Imprimível.pdf",
-    "existe": false,
-    "proporcao": 0.707,
-    "pdf_mb": 0,
+    "existe": true,
+    "proporcao": 0.70707,
+    "pdf_mb": 0.2,
     "thumbnail": "/files/thumbs/planner-semanal.webp",
-    "download": null
+    "download": "/files/pdf/planner-semanal.pdf"
   },
   {
     "id": "batidas-express",
@@ -77,11 +77,11 @@
     "acesso": "core",
     "paginas": 23,
     "pdf": "Bônus 5 - 20 Batidas Express de 3 Ingredientes.pdf",
-    "existe": false,
-    "proporcao": 0.707,
-    "pdf_mb": 0,
+    "existe": true,
+    "proporcao": 0.70707,
+    "pdf_mb": 4.1,
     "thumbnail": "/files/thumbs/batidas-express.webp",
-    "download": null
+    "download": "/files/pdf/batidas-express.pdf"
   },
   {
     "id": "cafes",
@@ -91,11 +91,11 @@
     "acesso": "bump:cafes",
     "paginas": 45,
     "pdf": "40 Cafes da Manha Proteicos.pdf",
-    "existe": false,
-    "proporcao": 0.707,
-    "pdf_mb": 0,
+    "existe": true,
+    "proporcao": 0.70707,
+    "pdf_mb": 11.4,
     "thumbnail": "/files/thumbs/cafes.webp",
-    "download": null
+    "download": "/files/pdf/cafes.pdf"
   },
   {
     "id": "air-fryer",
@@ -105,11 +105,11 @@
     "acesso": "bump:air-fryer",
     "paginas": 45,
     "pdf": "40 Receitas Proteicas na Air Fryer.pdf",
-    "existe": false,
-    "proporcao": 0.707,
-    "pdf_mb": 0,
+    "existe": true,
+    "proporcao": 0.70758,
+    "pdf_mb": 11.1,
     "thumbnail": "/files/thumbs/air-fryer.webp",
-    "download": null
+    "download": "/files/pdf/air-fryer.pdf"
   },
   {
     "id": "marmitas",
@@ -119,11 +119,11 @@
     "acesso": "bump:marmitas",
     "paginas": 45,
     "pdf": "Marmitas Proteicas Congelaveis 40 Receitas.pdf",
-    "existe": false,
-    "proporcao": 0.707,
-    "pdf_mb": 0,
+    "existe": true,
+    "proporcao": 0.70707,
+    "pdf_mb": 11.8,
     "thumbnail": "/files/thumbs/marmitas.webp",
-    "download": null
+    "download": "/files/pdf/marmitas.pdf"
   },
   {
     "id": "pack-smoothies",
