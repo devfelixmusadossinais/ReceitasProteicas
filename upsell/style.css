@@ -149,3 +149,4 @@ body {
 .lista li:before{content:"✓";position:absolute;left:4px;font-weight:800;color:#0b7a35}
 .sub-preco{margin:-12px 0 18px}
 #hotmart-sales-funnel{max-width:500px;margin:auto;min-height:60px}
+@media (max-width:352px){#hotmart-sales-funnel{margin:0 -16px}}
