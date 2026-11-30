@@ -128,13 +128,16 @@ h2.t em{font-style:normal;background:linear-gradient(90deg,#e11d74,#7c3aed);-web
 @media (hover:hover) and (pointer:fine){.cat:hover{transform:translateY(-3px)}}
 
 /* estrutura da receita + folha */
-.inside{display:grid;gap:22px;margin-top:26px;align-items:center}
+.inside{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px;align-items:center}
 .sheet{border-radius:20px;overflow:hidden;box-shadow:0 2px 0 #fff inset,0 24px 38px -20px #4c1d95cc,0 0 0 1px #ede9fe;max-width:400px;margin:0 auto;background:#fffdf8}
 .chain{display:flex;flex-direction:column;background:#fff;border:1px solid #ddd6fe;border-radius:20px;overflow:hidden;box-shadow:0 16px 26px -20px #5b21b6aa}
 .chain li{list-style:none;display:flex;align-items:center;gap:12px;padding:13px 16px;font-weight:700;font-size:14.5px;color:#1e1b4b;position:relative}
 .chain li+li{border-top:1px dashed #ddd6fe}
 .chain li:before{content:"";flex-shrink:0;width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#e11d74,#7c3aed);box-shadow:0 0 0 4px #ede9fe}
-@media (min-width:700px){.inside{grid-template-columns:1fr 1fr}}
+.sheet-button{display:block;width:100%;padding:0;border:0;background:none;color:#6d28d9;font-weight:700;font-size:12px}
+.sheet-button .sheet{display:block;margin-bottom:10px}
+.sheet-button:focus-visible{outline:3px solid #7c3aed;outline-offset:5px;border-radius:20px}
+@media (max-width:699px){.inside{gap:12px}.chain li{font-size:clamp(10px,3vw,13px);gap:8px;padding:10px 9px}.chain li:before{width:9px;height:9px;box-shadow:0 0 0 3px #ede9fe}.sheet{border-radius:12px}.sheet-button{font-size:11px}}
 
 /* app: celular ao lado + resumo */
 .appbox{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:16px;align-items:center;margin-top:26px;background:#fff;border:1px solid #ddd6fe;border-radius:28px;padding:20px 16px;box-shadow:0 1px 0 #fff inset,0 24px 40px -26px #5b21b6cc}
@@ -153,7 +156,8 @@ h2.t em{font-style:normal;background:linear-gradient(90deg,#e11d74,#7c3aed);-web
 .car{display:flex;gap:14px;overflow-x:auto;padding:8px 32px 22px;scrollbar-width:none;touch-action:pan-x pan-y}
 .car::-webkit-scrollbar{display:none}
 .car figure{flex:0 0 min(62%,250px);border-radius:16px;overflow:hidden;background:#fffdf8;box-shadow:0 2px 0 #fff inset,0 18px 28px -16px #4c1d95bb,0 0 0 1px #ede9fe}
-.car img{width:100%;aspect-ratio:640/855;object-fit:cover}
+.car img{width:100%;aspect-ratio:640/855;object-fit:cover;user-select:none;-webkit-user-drag:none}
+@media (hover:hover) and (pointer:fine){.car{cursor:grab}.car.dragging{cursor:grabbing;user-select:none}}
 
 /* sem decidir */
 .steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:10px;margin-top:24px}
@@ -324,6 +328,9 @@ footer a{color:#e9d5ff}
 .final .fimg{width:100%;max-width:440px;margin:18px auto 0;border-radius:22px;overflow:hidden;box-shadow:0 24px 40px -18px #000;background:#fff1f7}
 .final .fimg img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
 
+#recipeDialog{width:min(700px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:0;border-radius:16px;background:#fff}
+#recipeDialog img{width:100%;height:auto}
+#closeRecipe{position:sticky;top:8px;float:right;margin:8px 8px -48px 0;z-index:2;width:40px;height:40px;border:0;border-radius:50%;background:#1e1b4b;color:#fff;font-size:28px;line-height:1;box-shadow:0 3px 12px #0006}
 /* pop-up compacto, com entrada de "oferta especial" */
 dialog{padding:12px}
 dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn .3s ease}
@@ -630,6 +637,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
   </div>
 </footer>
 
+<dialog id="recipeDialog" aria-label="P?gina da receita ampliada"><button type="button" id="closeRecipe" aria-label="Fechar receita ampliada">?</button><img src="/pag_morango_lima.webp" width="1054" height="1492" alt="Receita de morango e lima ampliada"></dialog>
 <dialog id="up">
   <div class="up">
     <button type="button" class="x" id="upx" aria-label="Fechar">×</button>
@@ -677,11 +685,23 @@ document.documentElement.classList.add('js');
     if(!pause&&!still){var dt=ts-last;if(dt>0&&dt<80){pos+=dt*(slow?0.022:0.04);if(pos>=half())pos-=half();car.scrollLeft=pos;}}
     last=ts;requestAnimationFrame(tick);
   }
-  var stop=function(){pause=true;clearTimeout(idle);idle=setTimeout(function(){pos=car.scrollLeft;pause=!seen},2600)};
-  ['pointerdown','touchstart','wheel'].forEach(function(e){car.addEventListener(e,stop,{passive:true})});
+  var dragging=false,touching=false,startX,startScroll;
+  var stop=function(){pause=true;clearTimeout(idle);idle=setTimeout(function(){idle=null;pos=car.scrollLeft;if(!dragging&&!touching)pause=!seen},2600)};
+  car.addEventListener('touchstart',function(){touching=true;stop()},{passive:true});
+  ['touchend','touchcancel'].forEach(function(e){car.addEventListener(e,function(){touching=false;stop()},{passive:true})});
+  car.addEventListener('wheel',stop,{passive:true});
+  car.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button!==0)return;dragging=true;if(car.scrollLeft<car.clientWidth)car.scrollLeft+=half();startX=e.clientX;startScroll=car.scrollLeft;stop();car.classList.add('dragging');car.setPointerCapture(e.pointerId);e.preventDefault()});
+  car.addEventListener('pointermove',function(e){if(!dragging)return;car.scrollLeft=startScroll-(e.clientX-startX)});
+  function endDrag(){if(!dragging)return;dragging=false;car.classList.remove('dragging');stop()}
+  car.addEventListener('pointerup',endDrag);car.addEventListener('pointercancel',endDrag);car.addEventListener('lostpointercapture',endDrag);
   car.addEventListener('scroll',function(){var h=half();if(car.scrollLeft<=0){car.scrollLeft+=h;pos=car.scrollLeft}else if(car.scrollLeft>=car.scrollWidth-car.clientWidth-1){car.scrollLeft-=h;pos=car.scrollLeft}},{passive:true});
   car.scrollLeft=2;var seen=false;new IntersectionObserver(function(es){seen=es[0].isIntersecting;if(!idle||seen)pause=!seen},{threshold:.1}).observe(car);
   requestAnimationFrame(tick);
+
+  var recipeDialog=document.getElementById('recipeDialog');
+  document.getElementById('openRecipe').addEventListener('click',function(){recipeDialog.showModal()});
+  document.getElementById('closeRecipe').addEventListener('click',function(){recipeDialog.close()});
+  recipeDialog.addEventListener('click',function(e){if(e.target===recipeDialog)recipeDialog.close()});
 
   /* pop-up de upsell + avisos de link em falta */
   var up=document.getElementById('up'),toast=document.getElementById('toast'),tt;
