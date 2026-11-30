@@ -27,3 +27,8 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "DENY"
+
+[[headers]]
+  for = "/assets/perf-v1/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
