@@ -200,6 +200,8 @@ h2.t em{font-style:normal;background:linear-gradient(90deg,#e11d74,#7c3aed);-web
 .plan .was{margin-top:14px;font-size:13px;color:var(--muted)}
 .plan .was s{color:#dc2626;font-weight:700}
 .plan .big{font-size:clamp(40px,12vw,54px);font-weight:900;line-height:1.05;letter-spacing:-.03em;color:var(--green)}
+.plan .price-line{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.plan .discount{display:inline-flex;align-items:center;justify-content:center;background:#dcfce7;color:#166534;border:1px solid #86efac;border-radius:999px;padding:5px 9px;font-size:11px;line-height:1.15;font-weight:800;white-space:nowrap}
 .plan ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:9px}
 .plan li{display:flex;gap:10px;align-items:flex-start;font-size:14px}
 .plan li:before{content:"";flex-shrink:0;width:20px;height:20px;border-radius:50%;margin-top:1px;background:#dcfce7 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316a34a' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
@@ -403,7 +405,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
     <div class="pcard">
       <span class="tag">OFERTA DE HOJE</span>
       <div class="from">A partir de <b>€9,90</b></div>
-      <div class="era">Era <s>€47</s> · HOJE A PARTIR DE €9,90</div>
+      <div class="era">Era <s>€49,50</s> · HOJE A PARTIR DE €9,90</div>
       <ul>
         <li>200 receitas de batidos proteicos em 8 categorias</li>
         <li>Proteína e calorias já calculadas em cada receita</li>
@@ -564,8 +566,8 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
       <h3>Plano Premium</h3>
       <p class="psub">Os 200 batidos + 5 bónus</p>
       <div class="pkimg"><img src="/assets/perf-v1/premium-400.webp" srcset="/assets/perf-v1/premium-400.webp 400w, /assets/perf-v1/premium-720.webp 720w" sizes="(max-width: 372px) calc(100vw - 32px), 340px" width="900" height="900" loading="lazy" alt="Livro 200 Batidos Proteicos, telemóvel com as receitas e os 5 bónus"></div>
-      <p class="was">Era <s>€85,50</s></p>
-      <div class="big">€19,90</div>
+      <p class="was">Era <s>€99,50</s></p>
+      <div class="price-line"><div class="big">€19,90</div><span class="discount">80% de desconto</span></div>
       <ul>
         <li><div>200 batidos em 8 categorias + 5 bónus exclusivos<div class="bl"><span>Lista de Compras Inteligente de 7 Dias</span><span>Guia com 30 Substituições de Ingredientes</span><span>20 Lanches Proteicos Práticos de Pré e Pós-Treino</span><span>Planeador Semanal para Imprimir</span><span>20 Batidos Express de 3 Ingredientes</span></div></div></li>
         <li>No telemóvel ou em PDF para descarregar</li>
@@ -579,8 +581,8 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
     <div class="plan basic rv">
       <h3>Plano Básico</h3>
       <p class="psub">Só os 200 batidos</p>
-      <p class="was">Era <s>€47</s></p>
-      <div class="big">€9,90</div>
+      <p class="was">Era <s>€49,50</s></p>
+      <div class="price-line"><div class="big">€9,90</div><span class="discount">80% de desconto</span></div>
       <ul>
         <li>200 batidos proteicos em 8 categorias</li>
         <li>App no telemóvel + PDF</li>
