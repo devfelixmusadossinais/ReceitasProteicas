@@ -130,13 +130,14 @@ h2.t em{font-style:normal;background:linear-gradient(90deg,#e11d74,#7c3aed);-web
 /* estrutura da receita + folha */
 .inside{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px;align-items:center}
 .sheet{border-radius:20px;overflow:hidden;box-shadow:0 2px 0 #fff inset,0 24px 38px -20px #4c1d95cc,0 0 0 1px #ede9fe;max-width:400px;margin:0 auto;background:#fffdf8}
-.chain{display:flex;flex-direction:column;margin:0;padding:0;background:#fff;border:1px solid #ddd6fe;border-radius:20px;overflow:hidden;box-shadow:0 16px 26px -20px #5b21b6aa}
-.chain li{list-style:none;display:flex;align-items:center;justify-content:center;text-align:center;padding:13px 16px;font-weight:700;font-size:14.5px;color:#1e1b4b;position:relative}
-.chain li+li{border-top:1px dashed #ddd6fe}
+.chain{position:relative;display:flex;flex-direction:column;margin:0;padding:0;background:#fff;border:1px solid #ddd6fe;border-radius:20px;overflow:hidden;box-shadow:0 16px 26px -20px #5b21b6aa}
+.chain:before{content:"";position:absolute;left:21px;top:24px;bottom:24px;width:2px;background:linear-gradient(#e11d74,#7c3aed);opacity:.45}
+.chain li{list-style:none;display:flex;align-items:center;justify-content:flex-start;text-align:left;padding:13px 10px 13px 38px;font-weight:700;font-size:14.5px;color:#1e1b4b;position:relative}
+.chain li:before{content:"";position:absolute;left:17px;top:50%;width:10px;height:10px;transform:translateY(-50%);border-radius:50%;background:linear-gradient(135deg,#e11d74,#7c3aed);box-shadow:0 0 0 3px #ede9fe}
 .sheet-button{display:block;width:100%;padding:0;border:0;background:none;color:#6d28d9;font-weight:700;font-size:12px}
 .sheet-button .sheet{display:block;margin-bottom:10px}
 .sheet-button:focus-visible{outline:3px solid #7c3aed;outline-offset:5px;border-radius:20px}
-@media (max-width:699px){.inside{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:8px}.chain li{font-size:clamp(8px,2.5vw,11px);padding:11px 2px;white-space:nowrap}.sheet{border-radius:12px}.sheet-button{font-size:11px}}
+@media (max-width:699px){.inside{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.chain:before{left:10px;top:20px;bottom:20px}.chain li{font-size:clamp(7.5px,2.35vw,10.5px);padding:11px 2px 11px 20px;white-space:nowrap}.chain li:before{left:7px;width:8px;height:8px;box-shadow:0 0 0 2px #ede9fe}.sheet{border-radius:12px}.sheet-button{font-size:11px}}
 
 /* app: celular ao lado + resumo */
 .appbox{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:16px;align-items:center;margin-top:26px;background:#fff;border:1px solid #ddd6fe;border-radius:28px;padding:20px 16px;box-shadow:0 1px 0 #fff inset,0 24px 40px -26px #5b21b6cc}
