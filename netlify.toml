@@ -7,3 +7,23 @@
   from = "/app/*"
   to = "/app/index.html"
   status = 200
+
+# Cozinha Perfeita: servidor da app e bloqueio dos ficheiros internos
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/package.json"
+  to = "/404"
+  status = 404
+  force = true
+[[headers]]
+  for = "/cozinha/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"

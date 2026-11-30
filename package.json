@@ -1,0 +1,1 @@
+{"name":"batidos-proteicos","private":true,"type":"module","dependencies":{"@anthropic-ai/sdk":"1.14.0","@netlify/blobs":"11.1.12"}}
