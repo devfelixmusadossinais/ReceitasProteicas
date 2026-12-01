@@ -149,10 +149,11 @@ h2.t em{font-style:normal;background:linear-gradient(90deg,#e11d74,#7c3aed);-web
 .chain:before{content:"";position:absolute;left:21px;top:24px;bottom:24px;width:2px;background:linear-gradient(#e11d74,#7c3aed);opacity:.45}
 .chain li{list-style:none;display:flex;align-items:center;justify-content:flex-start;text-align:left;padding:13px 10px 13px 38px;font-weight:700;font-size:14.5px;color:#1e1b4b;position:relative}
 .chain li:before{content:"";position:absolute;left:17px;top:50%;width:10px;height:10px;transform:translateY(-50%);border-radius:50%;background:linear-gradient(135deg,#e11d74,#7c3aed);box-shadow:0 0 0 3px #ede9fe}
+.chain li+li{border-top:1px solid #ede9fe}
 .sheet-button{display:block;width:100%;padding:0;border:0;background:none;color:#6d28d9;font-weight:700;font-size:12px}
 .sheet-button .sheet{display:block;margin-bottom:10px}
 .sheet-button:focus-visible{outline:3px solid #7c3aed;outline-offset:5px;border-radius:20px}
-@media (max-width:699px){.inside{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.chain:before{left:10px;top:20px;bottom:20px}.chain li{font-size:clamp(7.5px,2.35vw,10.5px);padding:11px 2px 11px 20px;white-space:nowrap}.chain li:before{left:7px;width:8px;height:8px;box-shadow:0 0 0 2px #ede9fe}.sheet{border-radius:12px}.sheet-button{font-size:11px}}
+@media (max-width:699px){.inside{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:10px}.chain:before{left:11px;top:22px;bottom:22px}.chain li{font-size:clamp(10px,2.9vw,13px);line-height:1.25;padding:13px 6px 13px 23px;white-space:normal;overflow-wrap:break-word}.chain li:before{left:8px;width:8px;height:8px;box-shadow:0 0 0 2px #ede9fe}.sheet{border-radius:12px}.sheet-button{font-size:11px}}
 
 /* app: celular ao lado + resumo */
 .appbox{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:16px;align-items:center;margin-top:26px;background:#fff;border:1px solid #ddd6fe;border-radius:28px;padding:20px 16px;box-shadow:0 1px 0 #fff inset,0 24px 40px -26px #5b21b6cc}
@@ -442,22 +443,6 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
     </ul>
     <p class="truth"><strong>A verdade é que não lhe falta vontade.</strong> Falta a receita certa, pronta na hora. São 200 batidos com medidas exatas e proteína calculada: escolha, bata e leve na garrafa.</p>
     <div class="cta-wrap"><a class="cta" href="#planos">Quero bater a minha meta hoje</a></div>
-  </div>
-</section>
-
-<section class="sec rose">
-  <div class="wrap center">
-    <div class="orn"><svg viewBox="0 0 24 24"><use href="#orn"/></svg></div>
-    <h2 class="t">Benefícios do <em>produto</em></h2><span class="rule"></span>
-    <div class="grid2">
-      <div class="ben rv"><i>&#129380;</i>200 batidos proteicos organizados por objetivo</div>
-      <div class="ben rv"><i>&#129516;</i>Prote&iacute;na e calorias por receita</div>
-      <div class="ben rv"><i>&#9878;&#65039;</i>Ingredientes com medidas e substitui&ccedil;&otilde;es</div>
-      <div class="ben rv"><i>&#9201;&#65039;</i>Tempo de prepara&ccedil;&atilde;o indicado</div>
-      <div class="ben rv"><i>&#128688;</i>Op&ccedil;&otilde;es para preparar e levar na garrafa</div>
-      <div class="ben rv"><i>&#128241;</i>PDF e aplicativo visual para consultar no telem&oacute;vel</div>
-    </div>
-    <div class="cta-wrap"><a class="cta" href="#planos">Quero facilitar a minha rotina</a></div>
   </div>
 </section>
 
