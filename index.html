@@ -187,11 +187,11 @@ h2.t em{font-style:normal;background:linear-gradient(90deg,#e11d74,#7c3aed);-web
 .bcard .tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.12em;color:#fff;background:linear-gradient(90deg,#e11d74,#7c3aed);border-radius:99px;padding:3px 10px}
 .bcard h3{font-size:14.5px;font-weight:700;color:#1e1b4b;margin:6px 0 2px}
 .bcard p{font-size:12.5px;color:var(--muted);line-height:1.4}
-.bcard .pr{display:flex;align-items:center;gap:10px;margin-top:6px;font-size:12.5px}
+.bcard .pr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:6px;font-size:12.5px}
 .bcard .pr s{color:#dc2626;font-weight:700}
 .bcard .pr b{color:var(--green);font-weight:800}
 .total{margin-top:20px;text-align:center;font-weight:800;color:#3b0764;font-size:16px}
-.offer-hint{margin:20px auto 8px;padding:15px 18px;border:2px solid #22c55e;border-radius:18px;background:#f0fdf4;color:#14532d;text-align:center;font-size:15px;font-weight:700;line-height:1.45}.offer-hint strong{display:block;font-size:18px;color:#166534}.offer-hint a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.offer-hint{display:block;margin:20px auto 8px;padding:15px 18px;border:2px solid #22c55e;border-radius:18px;background:#f0fdf4;color:#14532d;text-align:center;font-size:15px;font-weight:700;line-height:1.45;text-decoration:none}.offer-hint strong{display:block;font-size:18px;color:#166534}.offer-hint a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 /* planos */
 .urg{display:inline-block;background:#fff7ed;color:#9a3412;border:1px solid #fed7aa;border-radius:99px;font-size:12.5px;font-weight:700;padding:7px 16px;margin-top:14px}
@@ -349,7 +349,7 @@ footer a{color:#e9d5ff}
 /* comentarios */
 .cm-hint{margin-top:10px;color:#6b7280;font-size:12px;font-weight:600}
 .cm{display:grid;gap:12px;margin-top:12px;text-align:left}
-.cm-row{display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y;padding:6px 2px 12px}
+.cm-row{display:flex;gap:10px;overflow-x:auto;scroll-behavior:auto;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y;padding:6px 2px 12px}
 .cm-row::-webkit-scrollbar{display:none}
 .cm-row:focus-visible{outline:2px solid #7c3aed;outline-offset:3px;border-radius:16px}
 .cm-group{display:flex;gap:10px;flex:none;align-items:center}
@@ -536,16 +536,15 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
 <section class="sec rose">
   <div class="wrap">
     <div class="center"><div class="orn"><svg viewBox="0 0 24 24"><use href="#orn"/></svg></div>
-    <h2 class="t">5 bónus que leva <em>grátis no Premium</em></h2><span class="rule"></span>
+    <h2 class="t">5 bónus <em>incluídos no Premium</em></h2><span class="rule"></span>
 </div>
-    <p class="offer-hint"><strong>O botão verde dá acesso ao Premium com 80% de desconto</strong>Veja a oferta e os planos <a href="#planos">mais abaixo</a>.</p>
-    <div class="bcard rv"><img src="/assets/perf-v1/hero-480.webp" width="1600" height="909" loading="lazy" alt="Livro 200 Batidos Proteicos e receitas no telemóvel"><div><span class="tag">PRODUTO PRINCIPAL</span><h3>200 Batidos Proteicos</h3><p>Receitas em PDF e no telemóvel, com proteína e calorias calculadas.</p><div class="pr"><s>€39,90</s><b>PLANO BÁSICO: €9,90 · 75% DE DESCONTO</b></div></div></div>
-    <div class="bcard rv"><img src="/capa_bonus_1.webp" width="900" height="900" loading="lazy" alt="Bónus 1: Lista de Compras Inteligente de 7 Dias"><div><span class="tag">BÓNUS 1</span><h3>Lista de Compras Inteligente de 7 Dias</h3><p>Vá ao supermercado já a saber o que comprar para a semana.</p><div class="pr"><s>€ 6,90</s><b>✓ GRÁTIS NO PREMIUM</b></div></div></div>
-    <div class="bcard rv"><img src="/capa_bonus_2.webp" width="900" height="900" loading="lazy" alt="Bónus 2: Guia com 30 Substituições de Ingredientes"><div><span class="tag">BÓNUS 2</span><h3>Guia com 30 Substituições de Ingredientes</h3><p>Falta um ingrediente? Troque por outro e o batido sai na mesma.</p><div class="pr"><s>€ 6,90</s><b>✓ GRÁTIS NO PREMIUM</b></div></div></div>
-    <div class="bcard rv"><img src="/capa_bonus_3.webp" width="900" height="900" loading="lazy" alt="Bónus 3: 20 Lanches Proteicos Práticos de Pré e Pós-Treino"><div><span class="tag">BÓNUS 3</span><h3>20 Lanches Proteicos Práticos de Pré e Pós-Treino</h3><p>Proteína também fora do copo, antes e depois do treino.</p><div class="pr"><s>€ 9,90</s><b>✓ GRÁTIS NO PREMIUM</b></div></div></div>
-    <div class="bcard rv"><img src="/capa_bonus_4.webp" width="900" height="900" loading="lazy" alt="Bónus 4: Planeador Semanal para Imprimir"><div><span class="tag">BÓNUS 4</span><h3>Planeador Semanal para Imprimir</h3><p>Imprima, preencha e saiba o batido de cada dia da semana.</p><div class="pr"><s>€ 5,90</s><b>✓ GRÁTIS NO PREMIUM</b></div></div></div>
-    <div class="bcard rv"><img src="/capa_bonus_5.webp" width="900" height="900" loading="lazy" alt="Bónus 5: 20 Batidos Express de 3 Ingredientes"><div><span class="tag">BÓNUS 5</span><h3>20 Batidos Express de 3 Ingredientes</h3><p>Só 3 ingredientes para os dias em que não há tempo nenhum.</p><div class="pr"><s>€ 8,90</s><b>✓ GRÁTIS NO PREMIUM</b></div></div></div>
-    <p class="total">Valor total dos bónus: €38,50, grátis no Premium</p>
+    <div class="bcard rv"><img src="/capa_bonus_1.webp" width="900" height="900" loading="lazy" alt="Bónus 1: Lista de Compras Inteligente de 7 Dias"><div><span class="tag">BÓNUS 1</span><h3>Lista de Compras Inteligente de 7 Dias</h3><p>Vá ao supermercado já a saber o que comprar para a semana.</p><div class="pr"><span>Valor atribuído: € 16,90</span><b>✓ INCLUÍDO NO PREMIUM</b></div></div></div>
+    <div class="bcard rv"><img src="/capa_bonus_2.webp" width="900" height="900" loading="lazy" alt="Bónus 2: Guia com 30 Substituições de Ingredientes"><div><span class="tag">BÓNUS 2</span><h3>Guia com 30 Substituições de Ingredientes</h3><p>Falta um ingrediente? Troque por outro e o batido sai na mesma.</p><div class="pr"><span>Valor atribuído: € 16,90</span><b>✓ INCLUÍDO NO PREMIUM</b></div></div></div>
+    <div class="bcard rv"><img src="/capa_bonus_3.webp" width="900" height="900" loading="lazy" alt="Bónus 3: 20 Lanches Proteicos Práticos de Pré e Pós-Treino"><div><span class="tag">BÓNUS 3</span><h3>20 Lanches Proteicos Práticos de Pré e Pós-Treino</h3><p>Proteína também fora do copo, antes e depois do treino.</p><div class="pr"><span>Valor atribuído: € 21,90</span><b>✓ INCLUÍDO NO PREMIUM</b></div></div></div>
+    <div class="bcard rv"><img src="/capa_bonus_4.webp" width="900" height="900" loading="lazy" alt="Bónus 4: Planeador Semanal para Imprimir"><div><span class="tag">BÓNUS 4</span><h3>Planeador Semanal para Imprimir</h3><p>Imprima, preencha e saiba o batido de cada dia da semana.</p><div class="pr"><span>Valor atribuído: € 14,90</span><b>✓ INCLUÍDO NO PREMIUM</b></div></div></div>
+    <div class="bcard rv"><img src="/capa_bonus_5.webp" width="900" height="900" loading="lazy" alt="Bónus 5: 20 Batidos Express de 3 Ingredientes"><div><span class="tag">BÓNUS 5</span><h3>20 Batidos Express de 3 Ingredientes</h3><p>Só 3 ingredientes para os dias em que não há tempo nenhum.</p><div class="pr"><span>Valor atribuído: € 19,00</span><b>✓ INCLUÍDO NO PREMIUM</b></div></div></div>
+    <p class="total">Valor atribuído aos 5 bónus: €89,60<br>Produto Básico: €9,90 + bónus: €89,60 = €99,50<br>Premium por €19,90 · 80% abaixo do valor atribuído ao conjunto</p>
+    <a class="offer-hint" href="#planos"><strong>Se o botão de compra do Acesso Premium estiver verde, você ganha 80% de desconto.</strong>Confira a oferta abaixo ↓</a>
   </div>
 </section>
 
@@ -560,7 +559,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
       <h3>Plano Premium</h3>
       <p class="psub">Os 200 batidos + 5 bónus</p>
       <div class="pkimg"><img src="/assets/perf-v1/premium-400.webp" srcset="/assets/perf-v1/premium-400.webp 400w, /assets/perf-v1/premium-720.webp 720w" sizes="(max-width: 372px) calc(100vw - 32px), 340px" width="900" height="900" loading="lazy" alt="Livro 200 Batidos Proteicos, telemóvel com as receitas e os 5 bónus"></div>
-      <p class="was">Era <s>€99,50</s></p>
+      <p class="was">Valor atribuído ao conjunto: <s>€99,50</s></p>
       <div class="price-line"><div class="big">€19,90</div><span class="discount">80% de desconto</span></div>
       <ul>
         <li><div>200 batidos em 8 categorias + 5 bónus exclusivos<div class="bl"><span>Lista de Compras Inteligente de 7 Dias</span><span>Guia com 30 Substituições de Ingredientes</span><span>20 Lanches Proteicos Práticos de Pré e Pós-Treino</span><span>Planeador Semanal para Imprimir</span><span>20 Batidos Express de 3 Ingredientes</span></div></div></li>
@@ -584,7 +583,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
         <li class="no">5 bónus</li>
         <li class="no">Preço Premium com desconto</li>
       </ul>
-      <button type="button" class="cta ghost" id="openUp">Só quero os 200 batidos</button>
+      <button type="button" class="cta" id="openUp">Só quero os 200 batidos</button>
     </div>
   </div>
 </section>
@@ -673,7 +672,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
     <div class="pimg"><img src="/assets/perf-v1/premium-400.webp" srcset="/assets/perf-v1/premium-400.webp 400w, /assets/perf-v1/premium-720.webp 720w" sizes="(max-width: 372px) calc(100vw - 32px), 340px" width="900" height="900" alt="Plano Premium: livro, telemóvel e 5 bónus"></div>
     <ul>
       <li>Os 200 batidos, o app e o PDF</li>
-      <li>+ 5 bónus que valem €38,50</li>
+      <li>+ 5 bónus incluídos no Premium</li>
       <li>+ 40 receitas extra: lanches e batidos express</li>
     </ul>
     <div class="pb"><small>Era <s>€19,90</s> · hoje por</small><b>€14,90</b><em>Só mais €5 do que o Básico</em></div>
@@ -735,7 +734,7 @@ document.documentElement.classList.add('js');
     function resume(){if(!visible||reduced.matches||running)return;running=true;last=0;requestAnimationFrame(tick)}
     function tick(ts){
       if(!visible||reduced.matches){running=false;last=0;return}
-      if(!drag&&!touch&&!hover&&!focused&&!idle){if(last&&ts-last<80){position=wrap(position+(ts-last)*0.025*direction);row.scrollLeft=position}}
+      if(!drag&&!touch&&!hover&&!focused&&!idle){if(last){position=wrap(position+Math.min(ts-last,64)*0.04*direction);row.scrollLeft=position}}
       last=ts;requestAnimationFrame(tick)
     }
     function pause(){clearTimeout(idle);idle=setTimeout(function(){position=wrap(row.scrollLeft);idle=null;resume()},2600)}
