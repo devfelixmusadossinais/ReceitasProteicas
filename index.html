@@ -170,10 +170,10 @@ h2.t em{font-style:normal;background:linear-gradient(90deg,#e11d74,#7c3aed);-web
 .carwrap:before{left:0;background:linear-gradient(90deg,#fff 10%,#fff0)}
 .carwrap:after{right:0;background:linear-gradient(270deg,#fff 10%,#fff0)}
 .car{display:flex;gap:14px;overflow-x:auto;padding:8px 32px 22px;scrollbar-width:none;touch-action:pan-x pan-y}
-#car:empty{min-height:calc(min(62vw, 250px) * 1.33594 + 30px)}
+#car:empty{min-height:calc(min(78vw, 360px) * 1.415625 + 30px)}
 .car::-webkit-scrollbar{display:none}
-.car figure{flex:0 0 min(62%,250px);border-radius:16px;overflow:hidden;background:#fffdf8;box-shadow:0 2px 0 #fff inset,0 18px 28px -16px #4c1d95bb,0 0 0 1px #ede9fe}
-.car img{width:100%;aspect-ratio:640/855;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.car figure{flex:0 0 min(78vw,360px);border-radius:16px;overflow:hidden;background:#fffdf8;box-shadow:0 2px 0 #fff inset,0 18px 28px -16px #4c1d95bb,0 0 0 1px #ede9fe}
+.car img{width:100%;aspect-ratio:640/906;object-fit:contain;user-select:none;-webkit-user-drag:none}
 @media (hover:hover) and (pointer:fine){.car{cursor:grab}.car.dragging{cursor:grabbing;user-select:none}}
 
 /* sem decidir */
@@ -519,7 +519,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
   <div class="wrap">
     <div class="center"><div class="orn"><svg viewBox="0 0 24 24"><use href="#orn"/></svg></div>
     <h2 class="t">Sem ter de decidir tudo <em>na correria do dia.</em></h2><span class="rule"></span>
-    <p class="lead">Sem precisar de decidir todos os dias como atingir a sua meta de proteína.</p></div>
+</div>
     <ol class="steps">
       <li class="rv">Escolha uma receita.</li>
       <li class="rv">Separe os ingredientes.</li>
@@ -527,7 +527,6 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
       <li class="rv">Coloque na garrafa ou no shaker.</li>
       <li class="rv">Quando indicado, guarde no frigorífico para consumir mais tarde.</li>
     </ol>
-    <p class="lead center" style="color:var(--ink);font-weight:600">Tenha uma opção prática, pronta a encaixar na sua rotina.</p>
     <div class="cta-wrap"><a class="cta" href="#planos">Quero atingir a minha meta</a></div>
   </div>
 </section>
@@ -536,7 +535,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
   <div class="wrap">
     <div class="center"><div class="orn"><svg viewBox="0 0 24 24"><use href="#orn"/></svg></div>
     <h2 class="t">5 bónus que leva <em>grátis no Premium</em></h2><span class="rule"></span>
-    <p class="lead">Valem €38,50 à parte. No Premium não paga nada.</p></div>
+</div>
     <div class="bcard rv"><img src="/capa_bonus_1.webp" width="900" height="900" loading="lazy" alt="Bónus 1: Lista de Compras Inteligente de 7 Dias"><div><span class="tag">BÓNUS 1</span><h3>Lista de Compras Inteligente de 7 Dias</h3><p>Vá ao supermercado já a saber o que comprar para a semana.</p><div class="pr"><s>€ 6,90</s><b>✓ GRÁTIS NO PREMIUM</b></div></div></div>
     <div class="bcard rv"><img src="/capa_bonus_2.webp" width="900" height="900" loading="lazy" alt="Bónus 2: Guia com 30 Substituições de Ingredientes"><div><span class="tag">BÓNUS 2</span><h3>Guia com 30 Substituições de Ingredientes</h3><p>Falta um ingrediente? Troque por outro e o batido sai na mesma.</p><div class="pr"><s>€ 6,90</s><b>✓ GRÁTIS NO PREMIUM</b></div></div></div>
     <div class="bcard rv"><img src="/capa_bonus_3.webp" width="900" height="900" loading="lazy" alt="Bónus 3: 20 Lanches Proteicos Práticos de Pré e Pós-Treino"><div><span class="tag">BÓNUS 3</span><h3>20 Lanches Proteicos Práticos de Pré e Pós-Treino</h3><p>Proteína também fora do copo, antes e depois do treino.</p><div class="pr"><s>€ 9,90</s><b>✓ GRÁTIS NO PREMIUM</b></div></div></div>
@@ -700,7 +699,7 @@ document.documentElement.classList.add('js');
 
   /* Inicializa o carrossel quando estiver proximo do ecra. */
   function setupCarousel(){
-  var imgs=[['/pag_morango_lima_mini.webp',780,1104],['/pag_cafe_aveia_mini.webp',780,1104],['/pag_milkshake_banana_mini.webp',780,1104],['/pag_espinafres_kiwi_mini.webp',780,1104],['/pag_manga_vegetal_pt_mini.webp',780,1104]];
+  var imgs=[['/assets/perf-v1/car-pag_morango_lima_mini.webp',640,906],['/assets/perf-v1/car-pag_cafe_aveia_mini.webp',640,906],['/assets/perf-v1/car-pag_milkshake_banana_mini.webp',640,906],['/assets/perf-v1/car-pag_espinafres_kiwi_mini.webp',640,906],['/assets/perf-v1/car-pag_manga_vegetal_pt_mini.webp',640,906]];
   var car=document.getElementById('car'),html=imgs.map(function(a){return '<figure><img src="'+a[0]+'" width="'+a[1]+'" height="'+a[2]+'" loading="lazy" alt="Página de uma receita"></figure>'}).join('');
   car.innerHTML=html+html+html+html;
   var still=false,slow=matchMedia('(prefers-reduced-motion: reduce)').matches,pause=true,last=0,idle,pos=2,seen=false,running=false;
@@ -723,7 +722,7 @@ document.documentElement.classList.add('js');
   car.scrollLeft=2;if('IntersectionObserver' in window){new IntersectionObserver(function(es){seen=es[0].isIntersecting;if(!seen)pause=true;else {if(!idle&&!dragging&&!touching)pause=false;if(!running){running=true;requestAnimationFrame(tick)}}},{threshold:.1}).observe(car)}else{seen=true;pause=false;running=true;requestAnimationFrame(tick)}
 
   }
-  if('IntersectionObserver' in window){var carInit=new IntersectionObserver(function(es){if(es[0].isIntersecting){carInit.disconnect();setupCarousel()}},{rootMargin:'600px 0px'});carInit.observe(document.getElementById('car'))}else{setupCarousel()}
+  if('IntersectionObserver' in window){var carInit=new IntersectionObserver(function(es){if(es[0].isIntersecting){carInit.disconnect();setupCarousel()}},{rootMargin:'1800px 0px'});carInit.observe(document.getElementById('car'))}else{setupCarousel()}
   /* Depoimentos: duas faixas com arrasto e pausa ao interagir. */
   document.querySelectorAll('.cm-row').forEach(function(row){
     var group=row.querySelector('.cm-group'),reduced=matchMedia('(prefers-reduced-motion: reduce)'),direction=Number(row.dataset.direction),visible=false,running=false,last=0,drag=false,touch=false,hover=false,focused=false,idle=null,startX,startScroll,position=0,copy=null;
