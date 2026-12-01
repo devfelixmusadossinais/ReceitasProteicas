@@ -346,10 +346,16 @@ footer a{color:#e9d5ff}
 .plan .bl span{font-size:12px}
 
 /* comentarios */
-.cm{display:grid;gap:10px;margin-top:20px;text-align:left}
-.cm figure{background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px 12px;box-shadow:0 14px 22px -18px #be185d99;margin:0;overflow:hidden}
-.cm img{width:100%;height:auto}
-@media (min-width:700px){.cm{grid-template-columns:1fr 1fr}}
+.cm-hint{margin-top:10px;color:#6b7280;font-size:12px;font-weight:600}
+.cm{display:grid;gap:12px;margin-top:12px;text-align:left}
+.cm-row{display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y;padding:6px 2px 12px}
+.cm-row::-webkit-scrollbar{display:none}
+.cm-row:focus-visible{outline:2px solid #7c3aed;outline-offset:3px;border-radius:16px}
+.cm-group{display:flex;gap:10px;flex:none;align-items:center}
+.cm figure{flex:0 0 min(76vw,340px);width:min(76vw,340px);background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px 12px;box-shadow:0 14px 22px -18px #be185d99;margin:0;overflow:hidden}
+.cm img{width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.cm figure:active{transform:none;box-shadow:0 14px 22px -18px #be185d99}
+@media (hover:hover) and (pointer:fine){.cm-row{cursor:grab}.cm-row.dragging{cursor:grabbing;user-select:none}.cm figure:hover{transform:none;box-shadow:0 14px 22px -18px #be185d99}}
 
 /* ultima chamada: foto inteira, sem cortar */
 .final .fimg{width:100%;max-width:440px;margin:18px auto 0;border-radius:22px;overflow:hidden;box-shadow:0 24px 40px -18px #000;background:#fff1f7}
@@ -584,17 +590,26 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
   <div class="wrap center">
     <div class="orn"><svg viewBox="0 0 24 24"><use href="#orn"/></svg></div>
     <h2 class="t">Comentários de quem já recebeu <em>os nossos materiais</em></h2><span class="rule"></span>
+    <p class="cm-hint">Deslize para ver mais coment&#225;rios</p>
     <div class="cm">
-      <figure class="rv"><img src="/v1/img/c1.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
-      <figure class="rv"><img src="/v1/img/c2.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
-      <figure class="rv"><img src="/v1/img/c3.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
-      <figure class="rv"><img src="/v1/img/c4.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
-      <figure class="rv"><img src="/v1/img/c5.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
-      <figure class="rv"><img src="/v1/img/c6.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
-      <figure class="rv"><img src="/v1/img/c7.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
-      <figure class="rv"><img src="/v1/img/c8.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
-      <figure class="rv"><img src="/v1/img/c9.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
-      <figure class="rv"><img src="/v1/img/c10.webp" loading="lazy" alt="Comentário de uma cliente"></figure>
+      <div class="cm-row" tabindex="0" role="region" aria-label="Primeira fila de coment&#225;rios, arraste para ver mais" data-direction="1">
+       <div class="cm-group">
+        <figure><img src="/v1/img/c1.webp" loading="lazy" width="640" alt="Coment&#225;rio de uma cliente" draggable="false"></figure>
+        <figure><img src="/v1/img/c2.webp" loading="lazy" width="640" alt="Coment&#225;rio de uma cliente" draggable="false"></figure>
+        <figure><img src="/v1/img/c3.webp" loading="lazy" width="640" alt="Coment&#225;rio de uma cliente" draggable="false"></figure>
+        <figure><img src="/v1/img/c4.webp" loading="lazy" width="640" alt="Coment&#225;rio de uma cliente" draggable="false"></figure>
+        <figure><img src="/v1/img/c5.webp" loading="lazy" width="640" alt="Coment&#225;rio de uma cliente" draggable="false"></figure>
+       </div>
+      </div>
+      <div class="cm-row" tabindex="0" role="region" aria-label="Segunda fila de coment&#225;rios, arraste para ver mais" data-direction="-1">
+       <div class="cm-group">
+        <figure><img src="/v1/img/c6.webp" loading="lazy" width="640" alt="Coment&#225;rio de uma cliente" draggable="false"></figure>
+        <figure><img src="/v1/img/c7.webp" loading="lazy" width="640" alt="Coment&#225;rio de uma cliente" draggable="false"></figure>
+        <figure><img src="/v1/img/c8.webp" loading="lazy" width="640" alt="Coment&#225;rio de uma cliente" draggable="false"></figure>
+        <figure><img src="/v1/img/c9.webp" loading="lazy" width="640" alt="Coment&#225;rio de uma cliente" draggable="false"></figure>
+        <figure><img src="/v1/img/c10.webp" loading="lazy" width="640" alt="Coment&#225;rio de uma cliente" draggable="false"></figure>
+       </div>
+      </div>
     </div>
   </div>
 </section>
@@ -709,6 +724,32 @@ document.documentElement.classList.add('js');
 
   }
   if('IntersectionObserver' in window){var carInit=new IntersectionObserver(function(es){if(es[0].isIntersecting){carInit.disconnect();setupCarousel()}},{rootMargin:'600px 0px'});carInit.observe(document.getElementById('car'))}else{setupCarousel()}
+  /* Depoimentos: duas faixas com arrasto e pausa ao interagir. */
+  document.querySelectorAll('.cm-row').forEach(function(row){
+    var group=row.querySelector('.cm-group'),reduced=matchMedia('(prefers-reduced-motion: reduce)'),direction=Number(row.dataset.direction),visible=false,running=false,last=0,drag=false,touch=false,hover=false,focused=false,idle=null,startX,startScroll,position=0,copy=null;
+    function cycle(){return group.getBoundingClientRect().width+10}
+    function wrap(value){var span=cycle();return span>0?((value%span)+span)%span:value}
+    function resume(){if(!visible||reduced.matches||running)return;running=true;last=0;requestAnimationFrame(tick)}
+    function tick(ts){
+      if(!visible||reduced.matches){running=false;last=0;return}
+      if(!drag&&!touch&&!hover&&!focused&&!idle){if(last&&ts-last<80){position=wrap(position+(ts-last)*0.025*direction);row.scrollLeft=position}}
+      last=ts;requestAnimationFrame(tick)
+    }
+    function pause(){clearTimeout(idle);idle=setTimeout(function(){position=wrap(row.scrollLeft);idle=null;resume()},2600)}
+    function addCopy(){if(copy||reduced.matches)return;copy=group.cloneNode(true);copy.setAttribute('aria-hidden','true');copy.setAttribute('inert','');row.appendChild(copy);if(direction<0){position=cycle()-1;row.scrollLeft=position}}
+    row.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button!==0)return;drag=true;startX=e.clientX;startScroll=row.scrollLeft;row.classList.add('dragging');row.setPointerCapture(e.pointerId);pause();e.preventDefault()});
+    row.addEventListener('pointermove',function(e){if(drag){row.scrollLeft=startScroll-(e.clientX-startX);position=row.scrollLeft}});
+    function endDrag(){if(drag){drag=false;row.classList.remove('dragging');pause()}}
+    row.addEventListener('pointerup',endDrag);row.addEventListener('pointercancel',endDrag);row.addEventListener('lostpointercapture',endDrag);
+    row.addEventListener('touchstart',function(){touch=true;pause()},{passive:true});
+    ['touchend','touchcancel'].forEach(function(e){row.addEventListener(e,function(){touch=false;pause()},{passive:true})});
+    row.addEventListener('wheel',pause,{passive:true});row.addEventListener('keydown',pause);
+    row.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hover=true});row.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'){hover=false;pause()}});
+    row.addEventListener('focusin',function(){focused=true});row.addEventListener('focusout',function(){focused=false;pause()});
+    row.addEventListener('scroll',function(){if(drag||touch||focused)position=row.scrollLeft},{passive:true});
+    if('IntersectionObserver' in window){new IntersectionObserver(function(entries){visible=entries[0].isIntersecting;if(visible){addCopy();position=wrap(row.scrollLeft);resume()}},{rootMargin:'100px 0px'}).observe(row)}else{visible=true;addCopy();resume()}
+    if(reduced.addEventListener)reduced.addEventListener('change',function(){if(!reduced.matches){addCopy();position=wrap(row.scrollLeft);resume()}});
+  });
   var recipeDialog=document.getElementById('recipeDialog');
   document.getElementById('openRecipe').addEventListener('click',function(){var img=recipeDialog.querySelector('img');if(!img.getAttribute('src'))img.src=img.dataset.src;recipeDialog.showModal()});
   document.getElementById('closeRecipe').addEventListener('click',function(){recipeDialog.close()});
