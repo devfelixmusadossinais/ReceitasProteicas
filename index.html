@@ -20,6 +20,13 @@
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="909">
 <meta name="theme-color" content="#e11d74">
+<link rel="preconnect" href="https://connect.facebook.net">
+<link rel="preconnect" href="https://www.facebook.com">
+<script>/* Pixel da Meta: dispara o mais cedo possivel (antes dos outros scripts). Nao carrega para quem desativou os cookies no rodape. */
+(function(){var K='batidos_cookies_v1',o=null;try{o=localStorage.getItem(K)}catch(e){}
+if(o==='nao'){['_fbp','_fbc'].forEach(function(n){var f=n+'=; Max-Age=0; path=/';document.cookie=f;document.cookie=f+'; domain='+location.hostname;document.cookie=f+'; domain=.'+location.hostname});return}
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','29354940757494774');fbq('track','PageView')})();</script>
 <link rel="preload" href="/assets/perf-v1/poppins-latin-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="dns-prefetch" href="https://pay.hotmart.com">
 <link rel="preload" as="image" href="/assets/perf-v1/hero-800.avif" imagesrcset="/assets/perf-v1/hero-480.avif 480w, /assets/perf-v1/hero-800.avif 800w, /assets/perf-v1/hero-1200.avif 1200w" imagesizes="(max-width: 752px) calc(100vw - 32px), 720px" type="image/avif" fetchpriority="high">
@@ -668,7 +675,7 @@ dialog::backdrop{background:#1e0b3acc;backdrop-filter:blur(3px);animation:fadeIn
     <span class="spec">🎁 Oferta especial desbloqueada</span>
     <h3>ESPERA! Surgiu uma oferta especial.</h3>
     <p class="ap">Por só mais €5, ganha acesso a todos os bónus.</p>
-    <div class="pimg"><img src="/assets/perf-v1/premium-400.webp" srcset="/assets/perf-v1/premium-400.webp 400w, /assets/perf-v1/premium-720.webp 720w" sizes="(max-width: 372px) calc(100vw - 32px), 340px" width="900" height="900" alt="Plano Premium: livro, telemóvel e 5 bónus"></div>
+    <div class="pimg"><img src="/assets/perf-v1/premium-400.webp" srcset="/assets/perf-v1/premium-400.webp 400w, /assets/perf-v1/premium-720.webp 720w" sizes="(max-width: 372px) calc(100vw - 32px), 340px" width="900" height="900" loading="lazy" decoding="async" alt="Plano Premium: livro, telemóvel e 5 bónus"></div>
     <ul>
       <li>200 batidos proteicos no app e em PDF</li>
       <li>Lista de Compras Inteligente de 7 Dias</li>
@@ -775,6 +782,10 @@ document.documentElement.classList.add('js');
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
-<script defer src="/consentimento.js?v=2"></script>
+<script>/* Link do rodape: ativar/desativar os cookies da Meta */
+(function(){var K='batidos_cookies_v1',l=document.getElementById('abrir-cookies');if(!l)return;
+function r(){try{return localStorage.getItem(K)}catch(e){return null}}
+l.textContent=r()==='nao'?'Ativar cookies da Meta':'Desativar cookies da Meta';
+l.addEventListener('click',function(e){e.preventDefault();try{if(r()==='nao')localStorage.setItem(K,'sim');else{localStorage.setItem(K,'nao');['_fbp','_fbc'].forEach(function(n){var f=n+'=; Max-Age=0; path=/';document.cookie=f;document.cookie=f+'; domain='+location.hostname;document.cookie=f+'; domain=.'+location.hostname})}}catch(x){}location.reload()})})();</script>
 </body>
 </html>
